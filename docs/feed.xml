@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:07:05 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 13:14:42 +0000</lastBuildDate>
+  <item>
+    <title>ZSA launches Wireless Voyager; Work Louder releases Creator Micro Snow White</title>
+    <link>https://mailchi.mp/zsa/the-ergo-98?e=7862a946ac|ZSA|ZSA</link>
+    <guid isPermaLink="false">email-1a2224d7e1166761</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Group Buys &amp; Vendors</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
+    <description>ZSA announced the Wireless Voyager split keyboard and Oryx firmware updates, while Work Louder released the Creator Micro in Snow White and new AI plugins. — ✉ Gmail</description>
+  </item>
   <item>
     <title>Show HN: Clacketier – Cherry MX sounds for any macOS terminal</title>
     <link>https://twitter.com/vipulgupta2048/status/2126313196743266511</link>
@@ -2119,16 +2130,6 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>2 pts · 2 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Show HN: Browser based tool for programming ch57x macro-pads</title>
-    <link>https://pollrobots.com/cheese-tax.html</link>
-    <guid isPermaLink="false">hn-48662242</guid>
-    <pubDate>Thu, 25 Jun 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>3 pts · 0 comments · Hacker News</description>
   </item>
 </channel>
 </rss>
