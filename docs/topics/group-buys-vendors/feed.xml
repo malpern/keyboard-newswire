@@ -6,7 +6,19 @@
   <atom:link href="https://keyboard-newswire.com/topics/group-buys-vendors/feed.xml" rel="self" type="application/rss+xml"/>
   <description>GB announcements and updates, vendor drops and sales, restock alerts, vendor news, marketplace discussion.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:16:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 13:06:35 +0000</lastBuildDate>
+  <item>
+    <title>Which aluminum case shape would you pick, A or B?</title>
+    <link>https://geekhack.org/index.php?topic=127371.0</link>
+    <guid isPermaLink="false">geekhack-127371</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
+    <description>Hi, I’m Tao from PandaKB. We’re working on a split keyboard based on the Sofle layout, tentatively called Sofle Mod. We started with A. After we shared the designs on Discord, a friend said they preferred B, so I figured I’d ask here before settling on the case shape. - A — Curved top edge. One continuous arc gives the case a rounder outline. - B — Angled top edge. The edge follows the PCB outline and the stagger of the keys. The left half has an 8-color, low-power Sharp Memory LCD and a 5-way switch. The right half has a trackpad and a rotary encoder. The board also has adjustable tenting and — 13 pts · Geekhack · Interest Checks</description>
+  </item>
   <item>
     <title>ZSA launches Wireless Voyager; Work Louder releases Creator Micro Snow White</title>
     <link>https://mailchi.mp/zsa/the-ergo-98</link>
@@ -2171,17 +2183,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
     <description>SWG Heartbreaker &lt;/3 GB starts 7/20/2026! IC Form https://forms.gle/ftcvRrTLhQ4od4816 Inspo pink stuff and &lt;/3 and rouge and windbreaker and peppabeit and divina papaya and nervewrecker and combobreaker and panels and handarbeit and hangulbeit and Specs Manufacturer: SWG Material: ABS (Doubleshot) and some front printing Profile: Cherry Kits: 3 Colors More Kitting More Renders Collabs Vendors US: Bowl CN and KR: Swagkeys EU: Delta UK: Prototypist CA: Keybay TH: Aiglatson SEA: KTechs Pricing Base: $65 USD Extensions: $18 USD Numpad: $12 USD GB Start Date 7/20/2026 start, 8/3/2026 end Estimated — 31153 pts · 14 comments · Geekhack · Interest Checks</description>
-  </item>
-  <item>
-    <title>(GB) KŌBŌ ISSHI  Exploring Stone as a 65% Keyboard</title>
-    <link>https://geekhack.org/index.php?topic=126866.0</link>
-    <guid isPermaLink="false">geekhack-126866</guid>
-    <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
-    <description>Hello Everyone, What began as a simple curiosity with stone evolved into a two year-long obsession. Today, I’m proud to present the KOSANJI case — a 65% exploration into marble as a keyboard. Available in both Carrara White and India Green. ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Specifications 仕様 Layout Compatible with most 65% PCBs and plates, including KDFans’ DZ65 and YMD-65% ZJ68 by YMDK Dimensions 340 × 145 mm Typing Angle 6° Front Height ~20 m — 20354 pts · 1 comments · Geekhack · Group Buys</description>
   </item>
 </channel>
 </rss>

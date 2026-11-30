@@ -6,7 +6,19 @@
   <atom:link href="https://keyboard-newswire.com/groupbuys/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Live group buys and interest checks from Geekhack and partner vendors.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:16:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 13:06:35 +0000</lastBuildDate>
+  <item>
+    <title>Which aluminum case shape would you pick, A or B?</title>
+    <link>https://geekhack.org/index.php?topic=127371.0</link>
+    <guid isPermaLink="false">geekhack-127371</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
+    <description>Hi, I’m Tao from PandaKB. We’re working on a split keyboard based on the Sofle layout, tentatively called Sofle Mod. We started with A. After we shared the designs on Discord, a friend said they preferred B, so I figured I’d ask here before settling on the case shape. - A — Curved top edge. One continuous arc gives the case a rounder outline. - B — Angled top edge. The edge follows the PCB outline and the stagger of the keys. The left half has an 8-color, low-power Sharp Memory LCD and a 5-way switch. The right half has a trackpad and a rotary encoder. The board also has adjustable tenting and — 13 pts · Geekhack · Interest Checks</description>
+  </item>
   <item>
     <title>[GB] GMK Just Beachy - Now Delivering!</title>
     <link>https://geekhack.org/index.php?topic=125359.0</link>

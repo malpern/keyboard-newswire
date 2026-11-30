@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "geekhack-127371",
+      "title": "Which aluminum case shape would you pick, A or B?",
+      "url": "https://geekhack.org/index.php?topic=127371.0",
+      "discussion_url": "https://geekhack.org/index.php?topic=127371.0",
+      "source": "geekhack",
+      "subreddit": null,
+      "via": "Geekhack · Interest Checks",
+      "score": 13,
+      "comments": null,
+      "category": "breaking",
+      "takeaway": "Hi, I’m Tao from PandaKB. We’re working on a split keyboard based on the Sofle layout, tentatively called Sofle Mod. We started with A. After we shared the designs on Discord, a friend said they preferred B, so I figured I’d ask here before settling on the case shape. - A — Curved top edge. One continuous arc gives the case a rounder outline. - B — Angled top edge. The edge follows the PCB outline and the stagger of the keys. The left half has an 8-color, low-power Sharp Memory LCD and a 5-way switch. The right half has a trackpad and a rotary encoder. The board also has adjustable tenting and",
+      "topics": [
+        "group-buys-vendors",
+        "splits-ergo",
+        "builds-hardware"
+      ],
+      "images_remote": [
+        "https://geekhack.org/index.php?PHPSESSID=520sf29k8eqms5udv7u12h13opu653po&action=dlattach;topic=127371.0;attach=318838;image",
+        "https://geekhack.org/index.php?PHPSESSID=520sf29k8eqms5udv7u12h13opu653po&action=dlattach;topic=127371.0;attach=318840;image",
+        "https://geekhack.org/index.php?PHPSESSID=520sf29k8eqms5udv7u12h13opu653po&action=dlattach;topic=127371.0;attach=318842;image",
+        "https://geekhack.org/index.php?PHPSESSID=520sf29k8eqms5udv7u12h13opu653po&action=dlattach;topic=127371.0;attach=318844;image",
+        "https://geekhack.org/index.php?PHPSESSID=520sf29k8eqms5udv7u12h13opu653po&action=dlattach;topic=127371.0;attach=318846;image"
+      ],
+      "tags": [
+        "split-keyboard",
+        "pcb-design",
+        "3d-modeling",
+        "sofle"
+      ],
+      "images": [
+        "img/geekhack-127371-0.jpg",
+        "img/geekhack-127371-1.jpg",
+        "img/geekhack-127371-2.jpg",
+        "img/geekhack-127371-3.jpg",
+        "img/geekhack-127371-4.jpg"
+      ],
+      "image": "img/geekhack-127371-0.jpg"
+    }
+  ]
+}
