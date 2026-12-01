@@ -109,6 +109,31 @@
         "img/geekhack-127372-5.jpg"
       ],
       "image": "img/geekhack-127372-0.jpg"
+    },
+    {
+      "id": "reddit-1y9wbq3",
+      "title": "User builds physical matrix tester for ZMK debugging",
+      "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1y9wbq3/zmk_has_no_physical_matrix_tester_so_i_built_one/",
+      "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1y9wbq3/zmk_has_no_physical_matrix_tester_so_i_built_one/",
+      "source": "reddit",
+      "subreddit": "ErgoMechKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "User built a physical matrix tester to distinguish between pressed switches and output keycodes, addressing a gap in ZMK's standard debugging tools.",
+      "topics": [
+        "firmware",
+        "tools-software"
+      ],
+      "tags": [
+        "zmk",
+        "matrix-scanning",
+        "diy-build",
+        "custom-firmware"
+      ],
+      "original_title": "ZMK has no physical matrix tester — so I built one.",
+      "title_rewritten": true,
+      "title_rewrite_reason": "First-person framing and subjective gap claim"
     }
   ]
 }
