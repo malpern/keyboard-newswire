@@ -322,73 +322,73 @@
             "vendor": "Oblotzky (Lead)",
             "url": "https://oblotzky.industries/",
             "host": "oblotzky.industries",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007592+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768541+00:00"
           },
           {
             "vendor": "Prototypist",
             "url": "https://prototypist.net/",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007599+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768549+00:00"
           },
           {
             "vendor": "NovelKeys",
             "url": "https://novelkeys.com/",
             "host": "novelkeys.com",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007606+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768556+00:00"
           },
           {
             "vendor": "DeskHero",
             "url": "https://www.deskhero.ca/",
             "host": "www.deskhero.ca",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007613+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768563+00:00"
           },
           {
             "vendor": "Geonworks",
             "url": "https://geon.works/",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007619+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768571+00:00"
           },
           {
             "vendor": "KBDFans",
             "url": "https://kbdfans.com/",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007626+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768579+00:00"
           },
           {
             "vendor": "Yushakobo",
             "url": "https://shop.yushakobo.jp/en",
             "host": "shop.yushakobo.jp",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007633+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768587+00:00"
           },
           {
             "vendor": "SwitchKeys",
             "url": "https://www.switchkeys.com.au/",
             "host": "www.switchkeys.com.au",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007640+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768595+00:00"
           },
           {
             "vendor": "iLumkb",
             "url": "https://ilumkb.com/",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007646+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768602+00:00"
           },
           {
             "vendor": "NeoMacro",
             "url": "https://neomacro.in/",
             "host": "neomacro.in",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007653+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768610+00:00"
           },
           {
             "vendor": "Rationalkeys",
             "url": "https://rationalkeys.com.tr/",
             "host": "rationalkeys.com.tr",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007659+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768623+00:00"
           },
           {
             "vendor": "https://nopunin10did.com/gmk-prussian-blue/",
             "url": "https://nopunin10did.com/gmk-prussian-blue/",
             "host": "nopunin10did.com",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007667+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768631+00:00"
           }
         ],
         "vendor_regions": [
@@ -525,13 +525,13 @@
             "vendor": "WEBSITE",
             "url": "https://www.captain-sterling.com/dinojungle",
             "host": "www.captain-sterling.com",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007675+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768689+00:00"
           },
           {
             "vendor": "Twitch",
             "url": "https://www.twitch.tv/thecaptainsterling",
             "host": "www.twitch.tv",
-            "metadata_fetched_at": "2026-11-30T13:07:33.007682+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:36.768697+00:00"
           }
         ],
         "designer": "the"
@@ -587,7 +587,7 @@
             "vendor": "https://ktechs.store/products/rf-8x",
             "url": "https://ktechs.store/products/rf-8x",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-11-30T13:07:33.877845+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:37.557159+00:00",
             "price_low": 45500,
             "price_high": 46800,
             "currency": "SGD",
@@ -597,7 +597,7 @@
             "vendor": "https://torokeeb.store/products/rf-8x-housings",
             "url": "https://torokeeb.store/products/rf-8x-housings",
             "host": "torokeeb.store",
-            "metadata_fetched_at": "2026-11-30T13:07:34.024360+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:37.705423+00:00",
             "price_low": 54000,
             "price_high": 55500,
             "currency": "EUR",
@@ -607,13 +607,13 @@
             "vendor": "https://omnitype.com/collections/rf-8x",
             "url": "https://omnitype.com/collections/rf-8x",
             "host": "omnitype.com",
-            "metadata_fetched_at": "2026-11-30T13:07:34.024655+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:37.705520+00:00"
           },
           {
             "vendor": "https://coffeekeys.eu/en/collections/group-buys/products/rf-8x-keyboard-kit-eng",
             "url": "https://coffeekeys.eu/en/collections/group-buys/products/rf-8x-keyboard-kit-eng",
             "host": "coffeekeys.eu",
-            "metadata_fetched_at": "2026-11-30T13:07:34.248743+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:37.872239+00:00",
             "price_low": 31000,
             "price_high": 32000,
             "available": false
@@ -622,13 +622,13 @@
             "vendor": "https://geon.works/collections/rf-8x",
             "url": "https://geon.works/collections/rf-8x",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-11-30T13:07:34.248908+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:37.872312+00:00"
           },
           {
             "vendor": "https://prototypist.net/products/group-buy-rf-8x-keyboard-kit",
             "url": "https://prototypist.net/products/group-buy-rf-8x-keyboard-kit",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-11-30T13:07:34.389327+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:38.046365+00:00",
             "price_low": 26417,
             "price_high": 27167,
             "currency": "GBP",
@@ -638,7 +638,7 @@
             "vendor": "https://kbdfans.com/products/rf-8x",
             "url": "https://kbdfans.com/products/rf-8x",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2026-11-30T13:07:34.548532+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:38.189157+00:00",
             "price_low": 35000,
             "price_high": 36000,
             "currency": "USD",
@@ -648,7 +648,7 @@
             "vendor": "https://mokbstore.com/gb-rf-8x-keyboard-case",
             "url": "https://mokbstore.com/gb-rf-8x-keyboard-case",
             "host": "mokbstore.com",
-            "metadata_fetched_at": "2026-11-30T13:07:34.548574+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:38.189254+00:00"
           }
         ],
         "price_low": 4000,

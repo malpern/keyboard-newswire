@@ -141,13 +141,13 @@
             "vendor": "NovelKeys",
             "url": "https://novelkeys.com/products/dcs-mudbeam-keycapst",
             "host": "novelkeys.com",
-            "metadata_fetched_at": "2026-11-30T13:07:30.954039+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:34.819380+00:00"
           },
           {
             "vendor": "KBDFans",
             "url": "https://kbdfans.com/products/dcs-mudbeam",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2026-11-30T13:07:31.118994+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:34.962474+00:00",
             "price_low": 17500,
             "currency": "USD",
             "available": false
@@ -156,7 +156,7 @@
             "vendor": "Proto[Typist]",
             "url": "https://prototypist.net/products/group-buy-dcs-mudbeam",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-11-30T13:07:31.274676+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:35.120006+00:00",
             "price_low": 11000,
             "currency": "GBP",
             "available": false
@@ -165,7 +165,7 @@
             "vendor": "iLumkb",
             "url": "https://ilumkb.com/products/group-buy-dcs-mudbeam/",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-11-30T13:07:31.426127+00:00",
+            "metadata_fetched_at": "2026-12-01T13:07:35.281123+00:00",
             "price_low": 20500,
             "currency": "SGD",
             "available": false
@@ -174,7 +174,7 @@
             "vendor": "Oblotzky",
             "url": "https://oblotzky.industries/",
             "host": "oblotzky.industries",
-            "metadata_fetched_at": "2026-11-30T13:07:31.426235+00:00"
+            "metadata_fetched_at": "2026-12-01T13:07:35.281199+00:00"
           }
         ],
         "starts_at": "2026-06-17",
