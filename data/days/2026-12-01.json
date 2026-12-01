@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "geekhack-101077",
+      "title": "[GB] GMK Denim R2",
+      "url": "https://geekhack.org/index.php?topic=101077.0",
+      "discussion_url": "https://geekhack.org/index.php?topic=101077.0",
+      "source": "geekhack",
+      "subreddit": null,
+      "via": "Geekhack · Group Buys",
+      "score": 76006,
+      "comments": 49,
+      "category": "breaking",
+      "takeaway": "Hello everyone and welcome to GMK Denim GB! As the name states GMK Denim features Denim theme which explains the colorway. Also if i think about Denim - then Jeans is the first thing which comes into my mind. I personally have never seen Jeans without leather patches and manufacturers logotypes. Thus GMK Denim does feature leather patch accent keys with logotypes of very well known and iconic brands (GMK and Cherry) related to our hobby. So far GMK Denim offers only one base kit which is capable to cover most basic layouts. The group buy for GMK Denim is hosted on Originativeco.com and the pri",
+      "topics": [
+        "group-buys-vendors",
+        "keycaps-aesthetics"
+      ],
+      "type": "GB",
+      "images_remote": [
+        "https://i.imgur.com/jCoUyjb.png",
+        "https://i.imgur.com/UjzBd1R.jpg",
+        "https://i.imgur.com/PNdiaAd.jpg",
+        "https://i.imgur.com/sazyd2S.jpg",
+        "https://i.imgur.com/4ikuEQP.jpg",
+        "https://i.imgur.com/VIdULky.jpg",
+        "https://i.imgur.com/xP5DRxm.jpg",
+        "https://i.imgur.com/TQmeDOy.jpg",
+        "https://i.imgur.com/UvR4w8k.jpg",
+        "https://i.imgur.com/X3fySjp.jpg",
+        "https://i.imgur.com/olD3oTR.jpg",
+        "https://i.imgur.com/iSMxFLS.png"
+      ],
+      "gb": {
+        "vendor_links": [
+          {
+            "vendor": "US GB PAGE",
+            "url": "https://originative.co/",
+            "host": "originative.co"
+          },
+          {
+            "vendor": "EU GB PAGE",
+            "url": "https://mykeyboard.eu/catalogue/gmk-denim_1053/",
+            "host": "mykeyboard.eu"
+          },
+          {
+            "vendor": "ASIA GB PAGE",
+            "url": "http://www.zfrontier.com/m/5487",
+            "host": "www.zfrontier.com"
+          }
+        ]
+      },
+      "tags": [
+        "keycap-design",
+        "group-buy"
+      ],
+      "images": [
+        "img/geekhack-101077-0.jpg",
+        "img/geekhack-101077-1.jpg",
+        "img/geekhack-101077-2.jpg",
+        "img/geekhack-101077-3.jpg",
+        "img/geekhack-101077-4.jpg",
+        "img/geekhack-101077-5.jpg"
+      ],
+      "image": "img/geekhack-101077-0.jpg"
+    },
+    {
+      "id": "geekhack-127372",
+      "title": "[IC] Horizon TKL | Leaf-Spring Top Mount, V-Grooved Bottom Case & Poron Gasket",
+      "url": "https://geekhack.org/index.php?topic=127372.0",
+      "discussion_url": "https://geekhack.org/index.php?topic=127372.0",
+      "source": "geekhack",
+      "subreddit": null,
+      "via": "Geekhack · Interest Checks",
+      "score": 2846,
+      "comments": 1,
+      "category": "breaking",
+      "takeaway": "Horizon TKL Specs at a glance Layout: TKL Typing angle: 8° Front height: 17.5 mm Mounting: leaf-spring top mount or Poron strip gasket mount PCB compatibility: H80-style PCB with an ai03 daughterboard Plate options shown in the original preview include an aluminum half plate and a polypropylene (PP) plate Inside the case A series of continuous 1.5 mm V-grooves runs across the inside floor of the bottom case. The idea is to reduce the hollow resonance the case can add and keep the assembled board closer to the sound of the plate and PCB on their own. The other part of the acoustic design is the",
+      "topics": [
+        "group-buys-vendors",
+        "builds-hardware",
+        "keycaps-aesthetics"
+      ],
+      "type": "IC",
+      "images_remote": [
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318872;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318874;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318876;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318878;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318880;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318882;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318884;image",
+        "https://geekhack.org/index.php?PHPSESSID=s7r3pbf04skerlh8itt8oo5db7daovh1&action=dlattach;topic=127372.0;attach=318886;image"
+      ],
+      "tags": [
+        "sound-effects",
+        "mechanical-keyboard",
+        "pcb-design",
+        "group-buy"
+      ],
+      "images": [
+        "img/geekhack-127372-0.jpg",
+        "img/geekhack-127372-3.jpg",
+        "img/geekhack-127372-4.jpg",
+        "img/geekhack-127372-5.jpg"
+      ],
+      "image": "img/geekhack-127372-0.jpg"
+    }
+  ]
+}

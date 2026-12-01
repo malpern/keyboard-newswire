@@ -6,7 +6,30 @@
   <atom:link href="https://keyboard-newswire.com/topics/group-buys-vendors/feed.xml" rel="self" type="application/rss+xml"/>
   <description>GB announcements and updates, vendor drops and sales, restock alerts, vendor news, marketplace discussion.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 30 Nov 2026 13:17:09 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 13:06:46 +0000</lastBuildDate>
+  <item>
+    <title>[GB] GMK Denim R2</title>
+    <link>https://geekhack.org/index.php?topic=101077.0</link>
+    <guid isPermaLink="false">geekhack-101077</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
+    <description>Hello everyone and welcome to GMK Denim GB! As the name states GMK Denim features Denim theme which explains the colorway. Also if i think about Denim - then Jeans is the first thing which comes into my mind. I personally have never seen Jeans without leather patches and manufacturers logotypes. Thus GMK Denim does feature leather patch accent keys with logotypes of very well known and iconic brands (GMK and Cherry) related to our hobby. So far GMK Denim offers only one base kit which is capable to cover most basic layouts. The group buy for GMK Denim is hosted on Originativeco.com and the pri — 76006 pts · 49 comments · Geekhack · Group Buys</description>
+  </item>
+  <item>
+    <title>[IC] Horizon TKL | Leaf-Spring Top Mount, V-Grooved Bottom Case &amp; Poron Gasket</title>
+    <link>https://geekhack.org/index.php?topic=127372.0</link>
+    <guid isPermaLink="false">geekhack-127372</guid>
+    <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Builds &amp; Hardware</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
+    <description>Horizon TKL Specs at a glance Layout: TKL Typing angle: 8° Front height: 17.5 mm Mounting: leaf-spring top mount or Poron strip gasket mount PCB compatibility: H80-style PCB with an ai03 daughterboard Plate options shown in the original preview include an aluminum half plate and a polypropylene (PP) plate Inside the case A series of continuous 1.5 mm V-grooves runs across the inside floor of the bottom case. The idea is to reduce the hollow resonance the case can add and keep the assembled board closer to the sound of the plate and PCB on their own. The other part of the acoustic design is the — 2846 pts · 1 comments · Geekhack · Interest Checks</description>
+  </item>
   <item>
     <title>Which aluminum case shape would you pick, A or B?</title>
     <link>https://geekhack.org/index.php?topic=127371.0</link>
@@ -2161,28 +2184,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
     <description>Inspiration? GMK Obon draws inspiration from Japan's most sentimental festival, three summer days where lantern light guides beloved spirits home and it becomes celebration. Vendors(Soon!): Colors: RAL 010 30 44 RAL 020 60 40 RAL 3015 Discord Server - for more updates and suggestions about the future of the project. IC Form - complete if you are interested in this project or you'd like any changes to it Kits: Base Kit Using Custom Hiragana from GMK Inukuma. Novelties Kit Several icons which are related to the theme of spirits, fire and lanterns. Spacebar Kit Your regular spacebar kit. Numpad K — 1855 pts · 10 comments · Geekhack · Interest Checks</description>
-  </item>
-  <item>
-    <title>KBDfans opens Tofu TKL R2 group buy</title>
-    <link>https://malpern.github.io/keyboard-wire/email/19f7d6c16c8ecbcc/</link>
-    <guid isPermaLink="false">email-19f7d6c16c8ecbcc</guid>
-    <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ M</source>
-    <description>KBDfans has opened a group buy for the Tofu TKL R2 keyboard, running from July 15 to August 15, 2026. — ✉ M</description>
-  </item>
-  <item>
-    <title>[GB] Enso-E by Clever | Dec 8 - 22</title>
-    <link>https://geekhack.org/index.php?topic=126155.0</link>
-    <guid isPermaLink="false">geekhack-126155</guid>
-    <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Splits &amp; Ergo</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
-    <description>THE ENSO-E GROUP BUY DECEMBER 8 – 22, 2025 A sculptural, semi-transparent split keyboard blending CNC precision with organic form. WHAT IS ENSO-E? Enso-E is a split, sculptural keyboard inspired by Zen minimalism and the concept of the ensō — a hand-drawn circle symbolizing balance, simplicity, and enlightenment. Designed for comfort and clarity, it blends organic curves with precision-milled geometry to create a natural typing experience that feels both grounding and refined. Every detail, from the smooth top contour to the subtle symmetry between halves, reflects a pursuit of functional harm — 5307 pts · 8 comments · Geekhack · Group Buys</description>
   </item>
 </channel>
 </rss>
