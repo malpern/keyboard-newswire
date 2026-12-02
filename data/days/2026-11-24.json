@@ -61,7 +61,7 @@
             "vendor": "Novelkeys",
             "url": "https://novelkeys.com/products/cyl-zombie",
             "host": "novelkeys.com",
-            "metadata_fetched_at": "2026-12-01T13:06:58.021898+00:00",
+            "metadata_fetched_at": "2026-12-02T13:06:08.115900+00:00",
             "price_low": 3500,
             "price_high": 15500,
             "currency": "USD",
@@ -71,7 +71,7 @@
             "vendor": "Oblotzky",
             "url": "https://oblotzky.industries/products/gmk-cyl-zombie",
             "host": "oblotzky.industries",
-            "metadata_fetched_at": "2026-12-01T13:06:58.233430+00:00",
+            "metadata_fetched_at": "2026-12-02T13:06:08.459834+00:00",
             "price_low": 3200,
             "price_high": 14900,
             "currency": "EUR",
@@ -81,7 +81,7 @@
             "vendor": "Prototypist",
             "url": "https://prototypist.net/products/group-buy-gmk-cyl-zombie",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-01T13:06:58.386622+00:00",
+            "metadata_fetched_at": "2026-12-02T13:06:08.639965+00:00",
             "price_low": 2667,
             "price_high": 11750,
             "currency": "GBP",
@@ -91,7 +91,7 @@
             "vendor": "KBDFans",
             "url": "https://kbdfans.com/products/gmk-cyl-zombie",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2026-12-01T13:06:58.654348+00:00",
+            "metadata_fetched_at": "2026-12-02T13:06:08.801781+00:00",
             "price_low": 3500,
             "price_high": 16000,
             "currency": "USD",
@@ -101,19 +101,19 @@
             "vendor": "Geon",
             "url": "https://geon.works/products/group-buy-gmk-cyl-zombie",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-12-01T13:06:58.820323+00:00"
+            "metadata_fetched_at": "2026-12-02T13:06:08.984949+00:00"
           },
           {
             "vendor": "iLumkb",
             "url": "https://ilumkb.com/products/group-buy-gmk-cyl-zombie",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-12-01T13:06:59.014934+00:00"
+            "metadata_fetched_at": "2026-12-02T13:06:09.145585+00:00"
           },
           {
             "vendor": "Keebzncables",
             "url": "https://www.keebzncables.com/products/gmk-cyl-zombie",
             "host": "www.keebzncables.com",
-            "metadata_fetched_at": "2026-12-01T13:06:59.162020+00:00"
+            "metadata_fetched_at": "2026-12-02T13:06:09.327196+00:00"
           }
         ],
         "related_threads": [
