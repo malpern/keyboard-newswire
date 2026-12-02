@@ -6,7 +6,17 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 13:16:43 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 13:03:27 +0000</lastBuildDate>
+  <item>
+    <title>Show HN: KeyTone – Native macOS mechanical keyboard sound app</title>
+    <link>https://keytone.ravixstudio.com/</link>
+    <guid isPermaLink="false">hn-50727749</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>1 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>User builds physical matrix tester for ZMK debugging</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1y9wbq3/zmk_has_no_physical_matrix_tester_so_i_built_one/</link>
@@ -2119,16 +2129,6 @@
     <category>breaking</category>
     <category>Splits &amp; Ergo</category>
     <category>Firmware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>KBD.news</description>
-  </item>
-  <item>
-    <title>Dual Blades</title>
-    <link>https://kbd.news/Dual-Blades-2877.html</link>
-    <guid isPermaLink="false">kbdnews-2877</guid>
-    <pubDate>Tue, 30 Jun 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
     <description>KBD.news</description>
   </item>

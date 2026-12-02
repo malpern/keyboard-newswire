@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "hn-50727749",
+      "title": "Show HN: KeyTone – Native macOS mechanical keyboard sound app",
+      "url": "https://keytone.ravixstudio.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50727749",
+      "source": "hn",
+      "subreddit": null,
+      "score": 1,
+      "comments": 0,
+      "category": "evergreen",
+      "takeaway": "",
+      "topics": [
+        "tools-software"
+      ],
+      "tags": [
+        "macos-utilities",
+        "sound-effects",
+        "mechanical-keyboard"
+      ],
+      "image": "img/hn-50727749.jpg"
+    }
+  ]
+}
