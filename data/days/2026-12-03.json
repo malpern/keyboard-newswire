@@ -117,6 +117,55 @@
         "img/geekhack-123008-5.jpg"
       ],
       "image": "img/geekhack-123008-0.jpg"
+    },
+    {
+      "id": "email-1a2385bc1608f3a3",
+      "title": "Wells Workshop opens pre-orders for AirWriter dot-matrix printer",
+      "url": "https://shop.wells.ee/products/airwriter/?code=WUPJRB3CJ8",
+      "discussion_url": "https://shop.wells.ee/products/airwriter/?code=WUPJRB3CJ8",
+      "source": "email",
+      "subreddit": null,
+      "via": "Wells",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Wells Workshop is pre-ordering a limited batch of 40 AirWriter devices, a $139 hardware gadget that enables AirPrint to dot-matrix printers and features an LED matrix display.",
+      "sender": "Wells Workshop <shop@wells.ee>",
+      "topics": [
+        "group-buys-vendors",
+        "tools-software"
+      ],
+      "tags": [
+        "vendor-practices",
+        "pricing",
+        "macos-utilities",
+        "restock"
+      ],
+      "image": "img/email-1a2385bc1608f3a3.jpg"
+    },
+    {
+      "id": "email-1a237f0a66b2c8b4",
+      "title": "Mode Designs releases Prologue Black Sesame Edition",
+      "url": "https://modedesigns.com/products/prologue?variant=42736024879186",
+      "discussion_url": "https://modedesigns.com/products/prologue?variant=42736024879186",
+      "source": "email",
+      "subreddit": null,
+      "via": "Modedesigns",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Mode Designs has launched the Prologue Black Sesame Edition, featuring a charcoal top, matte black bottom, and satin black accents, with pre-orders shipping in December.",
+      "sender": "Mode Designs <support@modedesigns.com>",
+      "topics": [
+        "group-buys-vendors",
+        "keycaps-aesthetics"
+      ],
+      "tags": [
+        "vendor-practices",
+        "keycap-design",
+        "mechanical-keyboard"
+      ],
+      "image": "img/email-1a237f0a66b2c8b4.jpg"
     }
   ]
 }
