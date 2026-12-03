@@ -68,31 +68,31 @@
             "vendor": "updates",
             "url": "https://omnitype.com/blogs/timelines/gmk-thinkcaps",
             "host": "omnitype.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.123663+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:26.406241+00:00"
           },
           {
             "vendor": "Dixie Mech",
             "url": "https://dixiemech.store/collections/gmk-thinkcaps",
             "host": "dixiemech.store",
-            "metadata_fetched_at": "2026-12-02T13:06:47.123686+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:26.406266+00:00"
           },
           {
             "vendor": "CandyKeys",
             "url": "https://candykeys.com/group-buys/ThinkCaps",
             "host": "candykeys.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.123702+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:26.406276+00:00"
           },
           {
             "vendor": "Deskhero",
             "url": "https://www.deskhero.ca/products/gmk-thinkcaps",
             "host": "www.deskhero.ca",
-            "metadata_fetched_at": "2026-12-02T13:06:47.282784+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:26.572282+00:00"
           },
           {
             "vendor": "Daily Clack",
             "url": "https://dailyclack.com/collections/group-buys/products/gmk-thinkcaps",
             "host": "dailyclack.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.460832+00:00",
+            "metadata_fetched_at": "2026-12-03T13:07:26.726731+00:00",
             "price_low": 3499,
             "price_high": 25000,
             "currency": "AUD",
@@ -102,25 +102,25 @@
             "vendor": "zFrontier (EN)",
             "url": "https://en.zfrontier.com/collections/gmk/products/gmk-thinkcaps",
             "host": "en.zfrontier.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.613464+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:26.877469+00:00"
           },
           {
             "vendor": "zFrontier (CN)",
             "url": "https://www.zfrontier.com/app/mch/BpV267ZGQqxl",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.613612+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:26.877529+00:00"
           },
           {
             "vendor": "IlumKB",
             "url": "https://ilumkb.com/products/gb-gmk-thinkcaps",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.755812+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.007424+00:00"
           },
           {
             "vendor": "ThinkPad",
             "url": "http://www.thinkwiki.org/wiki/ThinkPad_History",
             "host": "www.thinkwiki.org",
-            "metadata_fetched_at": "2026-12-02T13:06:47.756031+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.007479+00:00"
           }
         ],
         "related_threads": [
@@ -191,13 +191,13 @@
             "vendor": "DCS Good Morning",
             "url": "https://www.basilkeys.com/dcs-good-morning",
             "host": "www.basilkeys.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.756085+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.007497+00:00"
           },
           {
             "vendor": "Buy from Yushakobo here",
             "url": "https://shop.yushakobo.jp/products/11918?srsltid=AfmBOor_6STY9CEzv-wzyst8TUkbrZZXyd6j-D8TnCVtXTF8if3N-RA4",
             "host": "shop.yushakobo.jp",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906845+00:00",
+            "metadata_fetched_at": "2026-12-03T13:07:27.182837+00:00",
             "price_low": 22000,
             "price_high": 2200000,
             "currency": "JPY",
@@ -207,7 +207,7 @@
             "vendor": "Buy from TypistClub here",
             "url": "https://item.taobao.com/item.htm?ft=t&id=1019884573957&spm=a21dvs.23580594.0.0.6ffb645eIlGxvH",
             "host": "item.taobao.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906931+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182882+00:00"
           }
         ],
         "status": "ended"
@@ -269,67 +269,67 @@
             "vendor": "DeltaKeyCo",
             "url": "https://deltakeyco.com/",
             "host": "deltakeyco.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906949+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182895+00:00"
           },
           {
             "vendor": "Monacokeys",
             "url": "https://monacokeys.de/",
             "host": "monacokeys.de",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906960+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182904+00:00"
           },
           {
             "vendor": "Divinikey",
             "url": "https://divinikey.com/",
             "host": "divinikey.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906970+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182911+00:00"
           },
           {
             "vendor": "Proto[Typist]",
             "url": "https://prototypist.net/",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906979+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182918+00:00"
           },
           {
             "vendor": "KeebzNCables",
             "url": "https://www.keebzncables.com/",
             "host": "www.keebzncables.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906989+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182926+00:00"
           },
           {
             "vendor": "Zfrontier",
             "url": "https://www.zfrontier.com/",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.906998+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182933+00:00"
           },
           {
             "vendor": "Geon",
             "url": "https://geon.works/",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-12-02T13:06:47.907008+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182940+00:00"
           },
           {
             "vendor": "Ktechs.store",
             "url": "https://ktechs.store/",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-02T13:06:47.907017+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182947+00:00"
           },
           {
             "vendor": "Unikeys",
             "url": "https://unikeyboards.com/",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.907026+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182954+00:00"
           },
           {
             "vendor": "Keykobo",
             "url": "https://www.keykobo.com/",
             "host": "www.keykobo.com",
-            "metadata_fetched_at": "2026-12-02T13:06:47.907035+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182961+00:00"
           },
           {
             "vendor": "Khor",
             "url": "https://khor.store/",
             "host": "khor.store",
-            "metadata_fetched_at": "2026-12-02T13:06:47.907044+00:00"
+            "metadata_fetched_at": "2026-12-03T13:07:27.182968+00:00"
           }
         ],
         "status": "ended"
