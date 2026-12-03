@@ -3,6 +3,107 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "id": "geekhack-123008",
+          "title": "[GB] GMK Dragon Witch [COMPLETED]",
+          "url": "https://geekhack.org/index.php?topic=123008.0",
+          "discussion_url": "https://geekhack.org/index.php?topic=123008.0",
+          "source": "geekhack",
+          "subreddit": null,
+          "via": "Geekhack · Group Buys",
+          "score": 34553,
+          "comments": 27,
+          "category": "breaking",
+          "takeaway": "GMK Dragon Witch Hello everybody and welcome to the GB for GMK Dragon Witch. GMK Dragon Witch is inspired by a certain vengeful witch. Fate must have brought you are here so please do go have a look around. GB Date May 20, 2024 - June 30, 2024 Estimated fulfillment: Q4 2024-Q1 2025 Pricing Base Kit: $130 USD (250 MOQ) Hiragana Kit: $55 USD (100 MOQ) Novelties Kit: $50 USD (150 MOQ) Vendors US - Mekibo Canada - DeskHero SA - Fancy Customs EU - Oblotzky Industries UK - Prototypist SEA/Asia- Kibou OCE - DailyClack Discord Server Kits Base Kit Hiragana Alphas kit Novelties kit Renders VengeurTKL b",
+          "topics": [
+            "group-buys-vendors",
+            "keycaps-aesthetics"
+          ],
+          "type": "GB",
+          "images_remote": [
+            "https://imgur.com/7tSYW1j.png",
+            "https://imgur.com/Dn9YmsH.png",
+            "https://imgur.com/YpuATIZ.png",
+            "https://imgur.com/jbH3sJC.png",
+            "https://imgur.com/N9BiH0U.png",
+            "https://imgur.com/B2Q2b4r.png",
+            "https://imgur.com/rFpf6OS.png",
+            "https://imgur.com/d8DJvm6.png",
+            "https://imgur.com/hS1GuVB.png"
+          ],
+          "gb": {
+            "vendor_links": [
+              {
+                "vendor": "Mekibo",
+                "url": "https://mekibo.com/products/gmk-dragon-witch",
+                "host": "mekibo.com"
+              },
+              {
+                "vendor": "DeskHero",
+                "url": "https://www.deskhero.ca/products/gmk-cyl-dragon-witch-group-buy",
+                "host": "www.deskhero.ca"
+              },
+              {
+                "vendor": "Fancy Customs",
+                "url": "https://fancycustoms.com/products/gmk-cyl-dragon-witch",
+                "host": "fancycustoms.com"
+              },
+              {
+                "vendor": "Oblotzky Industries",
+                "url": "https://oblotzky.industries/",
+                "host": "oblotzky.industries"
+              },
+              {
+                "vendor": "Prototypist",
+                "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-gmk-cyl-dragon-witch",
+                "host": "prototypist.net"
+              },
+              {
+                "vendor": "Kibou",
+                "url": "https://kibou.store/products/group-buy-gmk-cyl-dragon-witch",
+                "host": "kibou.store"
+              },
+              {
+                "vendor": "DailyClack",
+                "url": "https://dailyclack.com/products/gmk-dragon-witch",
+                "host": "dailyclack.com"
+              }
+            ],
+            "moq": 250,
+            "price_low": 5500,
+            "price_high": 13000,
+            "vendor_regions": [
+              {
+                "region": "US",
+                "name": "Mekibo Canada - DeskHero SA - Fancy Customs"
+              },
+              {
+                "region": "EU",
+                "name": "Oblotzky Industries"
+              }
+            ]
+          },
+          "tags": [
+            "group-buy",
+            "keycap-design",
+            "pricing",
+            "vendor-practices"
+          ],
+          "images": [
+            "img/geekhack-123008-0.jpg",
+            "img/geekhack-123008-1.jpg",
+            "img/geekhack-123008-2.jpg",
+            "img/geekhack-123008-3.jpg",
+            "img/geekhack-123008-4.jpg",
+            "img/geekhack-123008-5.jpg"
+          ],
+          "image": "img/geekhack-123008-0.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "items": [
         {
