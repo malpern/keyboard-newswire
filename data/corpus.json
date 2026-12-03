@@ -170,6 +170,34 @@
             "mechanical-keyboard"
           ],
           "image": "img/email-1a237f0a66b2c8b4.jpg"
+        },
+        {
+          "id": "kbdnews-2943",
+          "title": "Roming22 XS18: ultra-compact unibody angled ergonomic keyboard",
+          "url": "https://kbd.news/XS18-2943.html",
+          "discussion_url": "https://kbd.news/XS18-2943.html",
+          "source": "kbdnews",
+          "subreddit": null,
+          "via": "KBD.news",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "An ultra-compact unibody angled ergonomic keyboard: XS18 by Roming22.",
+          "image_hint": "https://kbd.news/pic/2026/220/480/2943.jpg",
+          "topics": [
+            "splits-ergo",
+            "builds-hardware"
+          ],
+          "tags": [
+            "mechanical-keyboard",
+            "ergonomic-keyboard",
+            "compact-keyboard",
+            "diy-build"
+          ],
+          "original_title": "XS18",
+          "title_rewritten": true,
+          "title_rewrite_reason": "vague subject; added manufacturer and descriptor from takeaway",
+          "image": "img/kbdnews-2943.jpg"
         }
       ]
     },

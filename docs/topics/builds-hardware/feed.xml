@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/builds-hardware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>DIY builds and build logs, custom PCBs, hot-swap, switches and switch development, hardware design, 3D-printed cases.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 13:16:56 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 13:20:16 +0000</lastBuildDate>
+  <item>
+    <title>Roming22 XS18: ultra-compact unibody angled ergonomic keyboard</title>
+    <link>https://kbd.news/XS18-2943.html</link>
+    <guid isPermaLink="false">kbdnews-2943</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>An ultra-compact unibody angled ergonomic keyboard: XS18 by Roming22. — KBD.news</description>
+  </item>
   <item>
     <title>Lazy Dragon 64: 64-key split keyboard with RP2040s and QMK</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1y7bupr/introducing_the_lazy_dragon_64/</link>
