@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/topics/group-buys-vendors/feed.xml" rel="self" type="application/rss+xml"/>
   <description>GB announcements and updates, vendor drops and sales, restock alerts, vendor news, marketplace discussion.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 13:07:44 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 13:15:56 +0000</lastBuildDate>
   <item>
     <title>[GB] TMK Alps64 - 60% PCB for Alps</title>
     <link>https://geekhack.org/index.php?topic=69740.0</link>
@@ -17,6 +17,16 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
     <description>Alps64 PCB with Type-C is available in this thread.(2025-02) : https://geekhack.org/index.php?topic=91843.0 TMK Alps64 PCB supports Alps switches[ SKCM/SKCL , SKBL/SKBM , Matias and Clones ] and various key layouts including old vintage keyboards, such as Apple Extended Keyboard, Dell/SGI 101 and more. You can harvest switches, keycaps and stabilizers from the old keyboards. And the PCB can be screwed down into de facto Poker compatible cases. WIth this PCB you can make 60% keyboard from your favorite ALPS switches. This is my Alps64 with SKCM orange switches and AEK keycaps. Original and tech — 1599808 pts · 49 comments · Geekhack · Group Buys</description>
+  </item>
+  <item>
+    <title>ProtoTypist opens Skidolcha, Pilot, Denim R2, and Koyo group buys</title>
+    <link>https://prototypist.net/_t/c/v3/AACY8Vs81Jy8tm0AZytOhUX4FATALydOHnkLLzOIYCDze-boRac9Ua3m1nB4Slm7_jFcIRNZIlThEJK1rhJkA6w2iPWCDVxtiDksE7jgGjIcUcN6d3ZQKZ7e9rCXuuFHWB4pQAh085VLyo4I2A79k-Zh6Oc5S4yk7MhRxYkYh_XlJ4T7nXV1WjM-xTIghgg8jPs07SwtS61pwlwFbsaDY0222Cjz4j875GwtxTyJldJo7JTZUXFjGmgBY7-piBzqZ-0Qb5bVKdDj0lOK-DpIIjKe05kIMLJRDQzCwmgY75Ceu_Rn3fvineURru9z7-MrSbhY2z95uJUMx4P74pt3qJBbjVBVleZEjo-0dyUsUiE6oIpaTubDWySDBNC6IsxT0A5A-vslSC0mpaVhav2uz3sg1kBZ9pBPEO1bEwK50-5-TXxbEAH8U2EKglRghmE-YccraXMrSm0UatUMhR6aUebmjOQe4ipYp6cI7KM6</link>
+    <guid isPermaLink="false">email-1a24083deecff613</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Prototypist</source>
+    <description>ProtoTypist announces four new group buys including Skidolcha, Pilot, Denim R2, and Koyo, while noting that Dasher, Smurve80 ISO, and +84 rests are closing soon. — ✉ Prototypist</description>
   </item>
   <item>
     <title>[GB] GMK Dragon Witch [COMPLETED]</title>
@@ -2173,17 +2183,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
     <description>DCS Jewel of the Jungle IC Form Link Flipping through the good ole color chip binder. The Color VEL has been a chip that, time and time again, makes me do a double take. I really don't have anything else to say, VEL is a star with an entourage. Kit Renders Color Chips Vendors US: SaberKeebs Board Renders Show some love on Instagram — 1737 pts · 7 comments · Geekhack · Interest Checks</description>
-  </item>
-  <item>
-    <title>[GB] GMK Foundation - Shipping to Vendors Soon</title>
-    <link>https://geekhack.org/index.php?topic=113538.0</link>
-    <guid isPermaLink="false">geekhack-113538</guid>
-    <pubDate>Thu, 23 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
-    <description>July 1st to August 1st, 2021 Estimated shipping: Q3, 2022 By HungHingdaiLo &amp; Swishy IC page here. Vendors USA: Cannonkeys CAN: Deskhero EU: Candykeys UK: Proto[typist] Asia: zFrontier China: zFrontier CHN SEA: Monokei KOR: SWAGKeys OCE: Dailyclack A set using only GMK stock colors, with R1 GMK relegendables and non-graphical novelties as child kits. Base Kit: $134.99 UK: £115 • EU: €130 • CAN:$176 • AS: $160/¥948 • SG: $183 • KOR: ₩168,000 • AU: $196 Relegendables: $27.99 UK: £24 • EU: €27 • CAN:$36 • AS: $31/¥190 • SG: $38 • KOR: ₩35,000 • AU: $41 Novelties: $61.99 UK: £53 • EU: €60 • CAN:$80 — 71782 pts · 49 comments · Geekhack · Group Buys</description>
   </item>
 </channel>
 </rss>
