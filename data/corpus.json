@@ -3,6 +3,164 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "id": "geekhack-69740",
+          "title": "[GB] TMK Alps64 - 60% PCB for Alps",
+          "url": "https://geekhack.org/index.php?topic=69740.0",
+          "discussion_url": "https://geekhack.org/index.php?topic=69740.0",
+          "source": "geekhack",
+          "subreddit": null,
+          "via": "Geekhack · Group Buys",
+          "score": 1599808,
+          "comments": 49,
+          "category": "breaking",
+          "takeaway": "Alps64 PCB with Type-C is available in this thread.(2025-02) : https://geekhack.org/index.php?topic=91843.0 TMK Alps64 PCB supports Alps switches[ SKCM/SKCL , SKBL/SKBM , Matias and Clones ] and various key layouts including old vintage keyboards, such as Apple Extended Keyboard, Dell/SGI 101 and more. You can harvest switches, keycaps and stabilizers from the old keyboards. And the PCB can be screwed down into de facto Poker compatible cases. WIth this PCB you can make 60% keyboard from your favorite ALPS switches. This is my Alps64 with SKCM orange switches and AEK keycaps. Original and tech",
+          "topics": [
+            "group-buys-vendors",
+            "builds-hardware"
+          ],
+          "type": "GB",
+          "images_remote": [
+            "http://i.imgur.com/dROBVcOh.jpg?2",
+            "http://i.imgur.com/mZJXFFMh.jpg",
+            "http://i.imgur.com/USXxjN2.jpg",
+            "http://i.imgur.com/s9YDucJ.png",
+            "http://i.imgur.com/NXgaUvb.png",
+            "http://i.imgur.com/fvhVJQD.png",
+            "http://i.imgur.com/mTrTmou.png",
+            "http://i.imgur.com/OpA0eeG.png",
+            "http://i.imgur.com/HIhCzNv.png",
+            "http://i.imgur.com/u9nYiUil.png",
+            "http://i.imgur.com/oaxZmrBl.jpg",
+            "http://i.imgur.com/mhQrQXkh.jpg",
+            "http://i.imgur.com/nHHqDlLl.jpg",
+            "http://i.imgur.com/d8weULJ.png"
+          ],
+          "gb": {
+            "vendor_links": [
+              {
+                "vendor": "SKCM/SKCL",
+                "url": "https://deskthority.net/wiki/Alps_SKCL/SKCM_series",
+                "host": "deskthority.net"
+              },
+              {
+                "vendor": "SKBL/SKBM",
+                "url": "https://deskthority.net/wiki/Alps_SKBL/SKBM_series",
+                "host": "deskthority.net"
+              },
+              {
+                "vendor": "Matias",
+                "url": "https://deskthority.net/wiki/Matias_switch",
+                "host": "deskthority.net"
+              },
+              {
+                "vendor": "Clones",
+                "url": "https://deskthority.net/wiki/Alps_clone",
+                "host": "deskthority.net"
+              },
+              {
+                "vendor": "FR-4",
+                "url": "https://en.wikipedia.org/wiki/FR-4",
+                "host": "en.wikipedia.org"
+              },
+              {
+                "vendor": "OK",
+                "url": "http://deskthority.net/photos-f62/blue-alps-60-t11446.html#p250710",
+                "host": "deskthority.net"
+              },
+              {
+                "vendor": "laserboost.com",
+                "url": "http://laserboost.com",
+                "host": "laserboost.com"
+              },
+              {
+                "vendor": "lasergist.com",
+                "url": "http://lasergist.com",
+                "host": "lasergist.com"
+              },
+              {
+                "vendor": "sendcutsend",
+                "url": "https://sendcutsend.com/",
+                "host": "sendcutsend.com"
+              },
+              {
+                "vendor": "many other shops",
+                "url": "https://www.keebtalk.com/t/list-of-laser-cutting-services/2500",
+                "host": "www.keebtalk.com"
+              },
+              {
+                "vendor": "AEK layout",
+                "url": "http://www.keyboard-layout-editor.com/##@@=~%0A%60&=!%0A1&=%2F@%0A2&=%23%0A3&=$%0A4&=%25%0A5&=%5E%0A6&=%2F&%0A7&=*%0A8&=(%0A9&=)%0A0&=%2F_%0A-&=+%0A%2F=&_w:2%3B&=%0Adelete%3B&@_w:1.5%3B&=%0Atab&=Q&=W&=E&=R&=T&=Y&=U&=I&=O&=P&=%7B%0A%5B&=%7D%0A%5D&_w:1.5%3B&=%7C%0A%5C%3B&@_w:1.75%3B&=%0Alock%0A%0A%0A%0A%0Acaps&=A&=S&=D&=F&=G&=H&=J&=K&=L&=%2F:%0A%2F%3B&=%22%0A'&_w:2.25%3B&=%0Areturn%3B&@_w:2.25%3B&=%0Ashift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:2.75%3B&=%0Ashift%3B&@_w:1.5%3B&=%0Acontrol&_w:1.25%3B&=alt%0Aoption&_w:1.25&w2:1.5%3B&=%0A%E2%8C%98&_x:0.25&a:7&w:6.5%3B&=&_a:4&w:1.5%3B&=%0A%E2%8C%98&_w:1.25%3B&=alt%0Aoption&_w:1.5%3B&=%0Acontrol",
+                "host": "www.keyboard-layout-editor.com"
+              },
+              {
+                "vendor": "http://builder.swillkb.com/",
+                "url": "http://builder.swillkb.com/",
+                "host": "builder.swillkb.com"
+              }
+            ],
+            "related_threads": [
+              {
+                "type": "",
+                "title": "[TMK] Alps64 - 60% PCB for Alps",
+                "url": "https://geekhack.org/index.php?topic=91843.0",
+                "topic_id": "91843"
+              },
+              {
+                "type": "",
+                "title": "TMK Alps64 - 60% PCB with AEK and old Alps keyboard layout support",
+                "url": "https://geekhack.org/index.php?topic=69666.0",
+                "topic_id": "69666"
+              },
+              {
+                "type": "",
+                "title": "[TMK] Shipping from Japan",
+                "url": "https://geekhack.org/index.php?topic=105442.0",
+                "topic_id": "105442"
+              },
+              {
+                "type": "GB",
+                "title": "TMK Alps64 - 60% PCB for Alps",
+                "url": "https://geekhack.org/index.php?topic=69740.msg1739154#msg1739154",
+                "topic_id": "69740"
+              },
+              {
+                "type": "",
+                "title": "Open Source 60% Alps Plates",
+                "url": "https://geekhack.org/index.php?topic=82916.msg2201282#msg2201282",
+                "topic_id": "82916"
+              },
+              {
+                "type": "GB",
+                "title": "Alps Party 60% - Hannibal at the Gates",
+                "url": "https://geekhack.org/index.php?topic=75491.msg1991884#msg1991884",
+                "topic_id": "75491"
+              },
+              {
+                "type": "",
+                "title": "Aqua Key Test",
+                "url": "https://geekhack.org/index.php?topic=34670.msg641440#msg641440",
+                "topic_id": "34670"
+              }
+            ]
+          },
+          "tags": [
+            "group-buy",
+            "pcb-design",
+            "diy-build",
+            "mechanical-keyboard"
+          ],
+          "images": [
+            "img/geekhack-69740-1.jpg",
+            "img/geekhack-69740-2.jpg"
+          ],
+          "image": "img/geekhack-69740-1.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "items": [
         {

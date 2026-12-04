@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/groupbuys/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Live group buys and interest checks from Geekhack and partner vendors.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 13:20:16 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 13:06:42 +0000</lastBuildDate>
+  <item>
+    <title>[GB] TMK Alps64 - 60% PCB for Alps</title>
+    <link>https://geekhack.org/index.php?topic=69740.0</link>
+    <guid isPermaLink="false">geekhack-69740</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
+    <description>Alps64 PCB with Type-C is available in this thread.(2025-02) : https://geekhack.org/index.php?topic=91843.0 TMK Alps64 PCB supports Alps switches[ SKCM/SKCL , SKBL/SKBM , Matias and Clones ] and various key layouts including old vintage keyboards, such as Apple Extended Keyboard, Dell/SGI 101 and more. You can harvest switches, keycaps and stabilizers from the old keyboards. And the PCB can be screwed down into de facto Poker compatible cases. WIth this PCB you can make 60% keyboard from your favorite ALPS switches. This is my Alps64 with SKCM orange switches and AEK keycaps. Original and tech — 1599808 pts · 49 comments · Geekhack · Group Buys</description>
+  </item>
   <item>
     <title>[GB] GMK Dragon Witch [COMPLETED]</title>
     <link>https://geekhack.org/index.php?topic=123008.0</link>
