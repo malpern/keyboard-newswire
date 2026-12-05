@@ -3,6 +3,63 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "id": "geekhack-127380",
+          "title": "[IC] 80Retros X EOE | A New ABS Double-shot Keycap Brand & First Keycap Release",
+          "url": "https://geekhack.org/index.php?topic=127380.0",
+          "discussion_url": "https://geekhack.org/index.php?topic=127380.0",
+          "source": "geekhack",
+          "subreddit": null,
+          "via": "Geekhack · Interest Checks",
+          "score": 3454,
+          "comments": 1,
+          "category": "breaking",
+          "takeaway": "Hello everyone! Today I’d like to introduce Enter Or Escape, EOE , a new keycap brand. For its debut, EOE has officially teamed up with 80Retros to revisit one of 80Retros’ designs. The PS1994 R2 Keycap Set, which is made using EOE's new ABS Double-shot molding, is going to be EOE's first keycap release. EOE’s Debut The main keycaps are doubleshot using ABS+ , a blend of ABS and acrylic powder, with a thickness of 1.5 mm . The acrylic powder is intended to give the keycaps a finer, smoother texture and a crisper sound profile as you type. The blend also performed better in the factory’s wear t",
+          "topics": [
+            "group-buys-vendors",
+            "keycaps-aesthetics"
+          ],
+          "type": "IC",
+          "images_remote": [
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318907;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318905;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318909;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318911;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318913;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318915;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318918;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318920;image",
+            "https://geekhack.org/index.php?PHPSESSID=j1qmbccmjd7euhq9mfqc0m5cf606t7jl&action=dlattach;topic=127380.0;attach=318922;image"
+          ],
+          "gb": {
+            "vendor_links": [
+              {
+                "vendor": "https://unikeyboards.com/",
+                "url": "https://unikeyboards.com/",
+                "host": "unikeyboards.com"
+              }
+            ]
+          },
+          "tags": [
+            "keycap-design",
+            "group-buy",
+            "sound-effects"
+          ],
+          "images": [
+            "img/geekhack-127380-0.jpg",
+            "img/geekhack-127380-1.jpg",
+            "img/geekhack-127380-2.jpg",
+            "img/geekhack-127380-3.jpg",
+            "img/geekhack-127380-4.jpg",
+            "img/geekhack-127380-5.jpg"
+          ],
+          "image": "img/geekhack-127380-0.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "items": [
         {

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/groupbuys/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Live group buys and interest checks from Geekhack and partner vendors.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 13:17:26 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:06:32 +0000</lastBuildDate>
+  <item>
+    <title>[IC] 80Retros X EOE | A New ABS Double-shot Keycap Brand &amp; First Keycap Release</title>
+    <link>https://geekhack.org/index.php?topic=127380.0</link>
+    <guid isPermaLink="false">geekhack-127380</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
+    <description>Hello everyone! Today I’d like to introduce Enter Or Escape, EOE , a new keycap brand. For its debut, EOE has officially teamed up with 80Retros to revisit one of 80Retros’ designs. The PS1994 R2 Keycap Set, which is made using EOE's new ABS Double-shot molding, is going to be EOE's first keycap release. EOE’s Debut The main keycaps are doubleshot using ABS+ , a blend of ABS and acrylic powder, with a thickness of 1.5 mm . The acrylic powder is intended to give the keycaps a finer, smoother texture and a crisper sound profile as you type. The blend also performed better in the factory’s wear t — 3454 pts · 1 comments · Geekhack · Interest Checks</description>
+  </item>
   <item>
     <title>[GB] TMK Alps64 - 60% PCB for Alps</title>
     <link>https://geekhack.org/index.php?topic=69740.0</link>
@@ -2190,17 +2201,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
     <description>GMK Gregory 2 by chamelemon_64 and pancake Greetings Greg Gang. He has returned. Available from May 1st to 29th. Estimated fulfillment date – Q3 2026 Vendors US: NovelKeys UK: Proto[Typist] EU: Oblotzky Industries KR: GEONWORKS CN: KBDfans SG: iLumkb Kits Base – $135, Novelties – $45, Deskpad – $25 Deskpad Dimensions – 836×380mm Renders Photos Special thanks to you, Nephlock, FreshFromTheGrave, and garry. — 9942 pts · 11 comments · Geekhack · Group Buys</description>
-  </item>
-  <item>
-    <title>[IC]YuRui HE Switch</title>
-    <link>https://geekhack.org/index.php?topic=126673.0</link>
-    <guid isPermaLink="false">geekhack-126673</guid>
-    <pubDate>Tue, 12 May 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
-    <description>Hello, this is Moyu.studio ﻿ This time, we bring you a lightweight, high-performance magnetic switch - Yurui HE switch Yurui HE switch specification Top Housing: PC Bottom Housing: Nylon Stem: POM Spring: 20mm Total Travel: 3.6±0.2mm Operating Force: 37±2g Bottom-out Force: 42±2g Bottom-out Magnetic Flux: 630±40GS Lubed At the beginning of the design, we aimed to create a high-performance, long-lasting HE switch with a high level of appearance and cost-effectiveness. After trying several springs, we chose to customize this 42g extended spring. The design of the extended spring can make the swi — 1067 pts · 2 comments · Geekhack · Interest Checks</description>
   </item>
 </channel>
 </rss>
