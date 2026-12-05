@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 05 Dec 2026 13:07:29 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:21:04 +0000</lastBuildDate>
+  <item>
+    <title>Womier WD75 HE review</title>
+    <link>https://kbd.news/Womier-WD75-HE-review-2944.html</link>
+    <guid isPermaLink="false">kbdnews-2944</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>The wireless magnetic Womier WD75 HE pairs the organic warmth of natural wood grain with the bold, forged-carbon aesthetic. — KBD.news</description>
+  </item>
   <item>
     <title>ProtoTypist opens Skidolcha, Pilot, Denim R2, and Koyo group buys</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a24083deecff613/</link>
@@ -2121,16 +2132,6 @@
     <pubDate>Tue, 07 Jul 2026 12:00:00 +0000</pubDate>
     <category>breaking</category>
     <category>Community</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>KBD.news</description>
-  </item>
-  <item>
-    <title>Aphelo30 v2</title>
-    <link>https://kbd.news/Aphelo30-v2-2883.html</link>
-    <guid isPermaLink="false">kbdnews-2883</guid>
-    <pubDate>Tue, 07 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
     <description>KBD.news</description>
   </item>

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/sound-effects/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Sound Effects.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 05 Dec 2026 13:07:29 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:21:04 +0000</lastBuildDate>
+  <item>
+    <title>Womier WD75 HE review</title>
+    <link>https://kbd.news/Womier-WD75-HE-review-2944.html</link>
+    <guid isPermaLink="false">kbdnews-2944</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>The wireless magnetic Womier WD75 HE pairs the organic warmth of natural wood grain with the bold, forged-carbon aesthetic. — KBD.news</description>
+  </item>
   <item>
     <title>Show HN: KeyTone – Native macOS mechanical keyboard sound app</title>
     <link>https://keytone.ravixstudio.com/</link>
