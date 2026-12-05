@@ -34,7 +34,8 @@
           {
             "vendor": "https://unikeyboards.com/",
             "url": "https://unikeyboards.com/",
-            "host": "unikeyboards.com"
+            "host": "unikeyboards.com",
+            "metadata_fetched_at": "2026-12-05T13:06:41.881061+00:00"
           }
         ]
       },
