@@ -44,7 +44,8 @@
           {
             "vendor": "CannonKeys",
             "url": "https://cannonkeys.com/",
-            "host": "cannonkeys.com"
+            "host": "cannonkeys.com",
+            "metadata_fetched_at": "2026-12-06T13:06:56.867895+00:00"
           }
         ]
       },
