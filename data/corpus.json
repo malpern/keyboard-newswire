@@ -110,6 +110,88 @@
             "img/geekhack-127383-5.jpg"
           ],
           "image": "img/geekhack-127383-1.jpg"
+        },
+        {
+          "id": "reddit-1ydvmaj",
+          "title": "zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life",
+          "url": "https://reddit.com/r/olkb/comments/1ydvmaj/zmkoledbrightness_v04_smooth_oled_dimming_down_to/",
+          "discussion_url": "https://reddit.com/r/olkb/comments/1ydvmaj/zmkoledbrightness_v04_smooth_oled_dimming_down_to/",
+          "source": "reddit",
+          "subreddit": "olkb",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Release of v0.4 for zmk-oled-brightness featuring smooth dimming to 1% and improved battery life.",
+          "topics": [
+            "firmware"
+          ],
+          "tags": [
+            "zmk",
+            "custom-firmware",
+            "open-source"
+          ]
+        },
+        {
+          "id": "reddit-1yduu8p",
+          "title": "zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yduu8p/zmkoledbrightness_v04_smooth_oled_dimming_down_to/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yduu8p/zmkoledbrightness_v04_smooth_oled_dimming_down_to/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Update to the zmk-oled-brightness branch enabling smooth brightness scaling down to 1% without display shutdown.",
+          "topics": [
+            "firmware"
+          ],
+          "tags": [
+            "zmk",
+            "custom-firmware",
+            "open-source"
+          ]
+        },
+        {
+          "id": "reddit-1ydon0c",
+          "title": "Introducing Lokey: A firmware framework for input devices",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ydon0c/introducing_lokey_a_firmware_framework_for_input/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ydon0c/introducing_lokey_a_firmware_framework_for_input/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Announcement of Lokey, a new open-source Rust framework for building input device and keyboard firmware.",
+          "topics": [
+            "firmware",
+            "tools-software"
+          ],
+          "tags": [
+            "open-source",
+            "custom-firmware",
+            "ide"
+          ]
+        },
+        {
+          "id": "reddit-1ydivdm",
+          "title": "Vibemap 2.0 released! A Linux alternative to Keymapp, now available for Hyprland, Plasma and Gnome.",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ydivdm/vibemap_20_released_a_linux_alternative_to/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ydivdm/vibemap_20_released_a_linux_alternative_to/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Vibemapp 2.0 release adding support for KDE Plasma and GNOME as a Linux alternative to Keymapp.",
+          "topics": [
+            "remapping-layouts",
+            "tools-software"
+          ],
+          "tags": [
+            "linux-utilities",
+            "key-remapping",
+            "open-source"
+          ]
         }
       ]
     },

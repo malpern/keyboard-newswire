@@ -6,7 +6,49 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 13:07:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:10:43 +0000</lastBuildDate>
+  <item>
+    <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
+    <link>https://reddit.com/r/olkb/comments/1ydvmaj/zmkoledbrightness_v04_smooth_oled_dimming_down_to/</link>
+    <guid isPermaLink="false">reddit-1ydvmaj</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Release of v0.4 for zmk-oled-brightness featuring smooth dimming to 1% and improved battery life. — r/olkb</description>
+  </item>
+  <item>
+    <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yduu8p/zmkoledbrightness_v04_smooth_oled_dimming_down_to/</link>
+    <guid isPermaLink="false">reddit-1yduu8p</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Update to the zmk-oled-brightness branch enabling smooth brightness scaling down to 1% without display shutdown. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Introducing Lokey: A firmware framework for input devices</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ydon0c/introducing_lokey_a_firmware_framework_for_input/</link>
+    <guid isPermaLink="false">reddit-1ydon0c</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Announcement of Lokey, a new open-source Rust framework for building input device and keyboard firmware. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Vibemap 2.0 released! A Linux alternative to Keymapp, now available for Hyprland, Plasma and Gnome.</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ydivdm/vibemap_20_released_a_linux_alternative_to/</link>
+    <guid isPermaLink="false">reddit-1ydivdm</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Vibemapp 2.0 release adding support for KDE Plasma and GNOME as a Linux alternative to Keymapp. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Womier WD75 HE review</title>
     <link>https://kbd.news/Womier-WD75-HE-review-2944.html</link>
@@ -2093,47 +2135,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
     <description>A Sofle-inspired unibody split keyboard: Dkuni by darkhandz. — KBD.news</description>
-  </item>
-  <item>
-    <title>Meletrix ZOOM TKL DYNA back in stock with 3-day discount</title>
-    <link>https://malpern.github.io/keyboard-wire/email/19f517d67afc303d/</link>
-    <guid isPermaLink="false">email-19f517d67afc303d</guid>
-    <pubDate>Sun, 12 Jul 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Meletrix</source>
-    <description>Meletrix restocked the ZOOM TKL DYNA keyboard with a $10 discount using code DYNARESTOCK and ships within 3 days. — ✉ Meletrix</description>
-  </item>
-  <item>
-    <title>MoeeTech Glitter65 L01 review</title>
-    <link>https://kbd.news/MoeeTech-Glitter65-L01-review-2885.html</link>
-    <guid isPermaLink="false">kbdnews-2885</guid>
-    <pubDate>Fri, 10 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Builds &amp; Hardware</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>KBD.news</description>
-  </item>
-  <item>
-    <title>Caeseura</title>
-    <link>https://kbd.news/Caeseura-2886.html</link>
-    <guid isPermaLink="false">kbdnews-2886</guid>
-    <pubDate>Fri, 10 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>KBD.news</description>
-  </item>
-  <item>
-    <title>Best-selling keyboard switches of June 2026</title>
-    <link>https://kbd.news/Best-selling-keyboard-switches-of-June-2026-2884.html</link>
-    <guid isPermaLink="false">kbdnews-2884</guid>
-    <pubDate>Tue, 07 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Community</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>KBD.news</description>
   </item>
 </channel>
 </rss>

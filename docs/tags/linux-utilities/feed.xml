@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/linux-utilities/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Linux Utilities.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 13:07:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:10:43 +0000</lastBuildDate>
+  <item>
+    <title>Vibemap 2.0 released! A Linux alternative to Keymapp, now available for Hyprland, Plasma and Gnome.</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ydivdm/vibemap_20_released_a_linux_alternative_to/</link>
+    <guid isPermaLink="false">reddit-1ydivdm</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Vibemapp 2.0 release adding support for KDE Plasma and GNOME as a Linux alternative to Keymapp. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Sysdeck: Raycast for Linux and BSD</title>
     <link>https://xn--gckvb8fzb.com/sysdeck-raycast-for-linux-bsd</link>

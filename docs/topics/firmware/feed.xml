@@ -6,7 +6,38 @@
   <atom:link href="https://keyboard-newswire.com/topics/firmware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>On-board keyboard firmware: QMK, ZMK, KMK, custom firmware development, matrix scanning, encoders, RGB, BLE, controllers.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 13:07:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:10:43 +0000</lastBuildDate>
+  <item>
+    <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
+    <link>https://reddit.com/r/olkb/comments/1ydvmaj/zmkoledbrightness_v04_smooth_oled_dimming_down_to/</link>
+    <guid isPermaLink="false">reddit-1ydvmaj</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Release of v0.4 for zmk-oled-brightness featuring smooth dimming to 1% and improved battery life. — r/olkb</description>
+  </item>
+  <item>
+    <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yduu8p/zmkoledbrightness_v04_smooth_oled_dimming_down_to/</link>
+    <guid isPermaLink="false">reddit-1yduu8p</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Update to the zmk-oled-brightness branch enabling smooth brightness scaling down to 1% without display shutdown. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Introducing Lokey: A firmware framework for input devices</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ydon0c/introducing_lokey_a_firmware_framework_for_input/</link>
+    <guid isPermaLink="false">reddit-1ydon0c</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Announcement of Lokey, a new open-source Rust framework for building input device and keyboard firmware. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>User builds physical matrix tester for ZMK debugging</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1y9wbq3/zmk_has_no_physical_matrix_tester_so_i_built_one/</link>

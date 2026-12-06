@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/ide/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Ide.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 13:07:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:10:43 +0000</lastBuildDate>
+  <item>
+    <title>Introducing Lokey: A firmware framework for input devices</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ydon0c/introducing_lokey_a_firmware_framework_for_input/</link>
+    <guid isPermaLink="false">reddit-1ydon0c</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Announcement of Lokey, a new open-source Rust framework for building input device and keyboard firmware. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Work Louder releases Creator Micro in Snow White and new AI plugins</title>
     <link>https://solo.to/worklouder</link>
