@@ -205,25 +205,25 @@
             "vendor": "Mechs & Co",
             "url": "https://mechsandco.com/products/gb-gmk-iconographic",
             "host": "mechsandco.com",
-            "metadata_fetched_at": "2026-12-07T13:06:51.302506+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:00.782748+00:00"
           },
           {
             "vendor": "MyKeyboard",
             "url": "https://mykeyboard.eu/catalogue/category/group-buys/gmk-iconographic_394/",
             "host": "mykeyboard.eu",
-            "metadata_fetched_at": "2026-12-07T13:06:51.302587+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:00.782819+00:00"
           },
           {
             "vendor": "Dailyclack",
             "url": "https://dailyclack.com/products/gmk-iconographic/",
             "host": "dailyclack.com",
-            "metadata_fetched_at": "2026-12-07T13:06:51.449871+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:00.875931+00:00"
           },
           {
             "vendor": "Monokei",
             "url": "https://monokei.co/collections/current/products/gmk-iconographic/",
             "host": "monokei.co",
-            "metadata_fetched_at": "2026-12-07T13:06:51.591392+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:01.085952+00:00"
           },
           {
             "vendor": "Deskhero",
@@ -232,20 +232,20 @@
             "price_low": 3300,
             "price_high": 19100,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:51.764960+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:01.190677+00:00",
             "currency": "CAD"
           },
           {
             "vendor": "Zfrontier EN",
             "url": "https://en.zfrontier.com/products/gmk-iconographic",
             "host": "en.zfrontier.com",
-            "metadata_fetched_at": "2026-12-07T13:06:51.899404+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:01.285086+00:00"
           },
           {
             "vendor": "Zfrontier CN",
             "url": "https://www.zfrontier.com/app/mch/lZ2N9dv5Mr6l",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2026-12-07T13:06:51.899476+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:01.285147+00:00"
           }
         ]
       }
@@ -302,19 +302,19 @@
             "vendor": "ktechs (lead)",
             "url": "https://ktechs.store/",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-07T13:06:51.899489+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:01.285212+00:00"
           },
           {
             "vendor": "prototypist",
             "url": "https://prototypist.net/",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-07T13:06:51.899498+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:01.285224+00:00"
           },
           {
             "vendor": "toro studios",
             "url": "https://www.torokeeb.store/",
             "host": "www.torokeeb.store",
-            "metadata_fetched_at": "2026-12-07T13:06:51.899505+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:01.285232+00:00"
           }
         ]
       }
@@ -482,7 +482,7 @@
             "host": "saberkeebs.com",
             "price_low": 11000,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:52.051814+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:01.390370+00:00",
             "currency": "USD"
           },
           {
@@ -491,14 +491,14 @@
             "host": "prototypist.net",
             "price_low": 8833,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:52.182638+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:01.801259+00:00",
             "currency": "GBP"
           },
           {
             "vendor": "Keeb.Supply",
             "url": "https://keeb.supply/products/dss-distortion-40s",
             "host": "keeb.supply",
-            "metadata_fetched_at": "2026-12-07T13:06:52.492143+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:02.833133+00:00"
           },
           {
             "vendor": "Keebz N Cables",
@@ -506,7 +506,7 @@
             "host": "www.keebzncables.com",
             "price_low": 17500,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:52.701626+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:02.932361+00:00",
             "currency": "AUD"
           }
         ],
@@ -616,7 +616,7 @@
             "vendor": "https://touhou-project.news/news/16738/",
             "url": "https://touhou-project.news/news/16738/",
             "host": "touhou-project.news",
-            "metadata_fetched_at": "2026-12-07T13:06:52.701669+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:02.932424+00:00"
           },
           {
             "vendor": "CannonKeys",
@@ -624,7 +624,7 @@
             "host": "cannonkeys.com",
             "price_low": 9000,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:53.002402+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.041829+00:00",
             "currency": "USD"
           },
           {
@@ -633,20 +633,20 @@
             "host": "shop.yushakobo.jp",
             "price_low": 1408000,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:53.156660+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.141933+00:00",
             "currency": "JPY"
           },
           {
             "vendor": "zFrontier",
             "url": "https://www.zfrontier.com/app/mch/BbdPaL80ZW8D",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2026-12-07T13:06:53.156717+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:03.141993+00:00"
           },
           {
             "vendor": "FAQ",
             "url": "https://cannonkeys.com/pages/FAQs",
             "host": "cannonkeys.com",
-            "metadata_fetched_at": "2026-12-07T13:06:53.156736+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:03.142009+00:00"
           }
         ],
         "photo_credit": "keima"
@@ -730,7 +730,7 @@
             "price_low": 300,
             "price_high": 10000,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:53.311289+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.239826+00:00",
             "currency": "USD"
           },
           {
@@ -740,7 +740,7 @@
             "price_low": 400,
             "price_high": 13000,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:53.542527+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.410800+00:00",
             "currency": "USD"
           },
           {
@@ -750,14 +750,14 @@
             "price_low": 650,
             "price_high": 14900,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:53.691820+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.503412+00:00",
             "currency": "USD"
           },
           {
             "vendor": "Typist Club",
             "url": "https://item.taobao.com/item.htm?id=1046621159604&mi_id=0000Hxc0wLncnmKsmYKEpV0uoO23uP8Ch0_5cI9hsPpkfBI&spm=a21xtw.29178619.0.0&xxc=shop",
             "host": "item.taobao.com",
-            "metadata_fetched_at": "2026-12-07T13:06:53.691920+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:03.503471+00:00"
           },
           {
             "vendor": "Proto[Typist]",
@@ -766,7 +766,7 @@
             "price_low": 417,
             "price_high": 10667,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:53.842719+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.608770+00:00",
             "currency": "GBP"
           },
           {
@@ -776,7 +776,7 @@
             "price_low": 850,
             "price_high": 15750,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:53.996757+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.725066+00:00",
             "currency": "SGD"
           },
           {
@@ -786,7 +786,7 @@
             "price_low": 536,
             "price_high": 12976,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:54.142469+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:03.841248+00:00"
           }
         ]
       }
@@ -877,7 +877,7 @@
             "price_low": 6500,
             "price_high": 18500,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:54.347348+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:03.950109+00:00",
             "currency": "USD"
           },
           {
@@ -887,7 +887,7 @@
             "price_low": 2000,
             "price_high": 10250,
             "available": false,
-            "metadata_fetched_at": "2026-12-07T13:06:54.907223+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:04.744660+00:00",
             "currency": "GBP"
           },
           {
@@ -897,7 +897,7 @@
             "price_low": 3500,
             "price_high": 13900,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:55.045368+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:04.840807+00:00",
             "currency": "EUR"
           },
           {
@@ -907,7 +907,7 @@
             "price_low": 2500,
             "price_high": 13500,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:55.181576+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:04.939737+00:00",
             "currency": "USD"
           },
           {
@@ -917,7 +917,7 @@
             "price_low": 2500,
             "price_high": 19500,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:55.334513+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:05.035865+00:00",
             "currency": "USD"
           },
           {
@@ -927,7 +927,7 @@
             "price_low": 3600,
             "price_high": 18900,
             "available": true,
-            "metadata_fetched_at": "2026-12-07T13:06:55.476820+00:00",
+            "metadata_fetched_at": "2026-12-08T13:08:05.128686+00:00",
             "currency": "SGD"
           }
         ],
@@ -988,7 +988,7 @@
             "vendor": "Moyu.studio",
             "url": "https://moyustudio.world/",
             "host": "moyustudio.world",
-            "metadata_fetched_at": "2026-12-07T13:06:55.477027+00:00"
+            "metadata_fetched_at": "2026-12-08T13:08:05.128743+00:00"
           }
         ]
       }

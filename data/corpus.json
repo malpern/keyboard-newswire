@@ -68,42 +68,50 @@
               {
                 "vendor": "Omnitype",
                 "url": "https://omnitype.com/",
-                "host": "omnitype.com"
+                "host": "omnitype.com",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595182+00:00"
               },
               {
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/",
-                "host": "www.deskhero.ca"
+                "host": "www.deskhero.ca",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595453+00:00"
               },
               {
                 "vendor": "Oblotzky",
                 "url": "https://oblotzky.industries/",
-                "host": "oblotzky.industries"
+                "host": "oblotzky.industries",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595460+00:00"
               },
               {
                 "vendor": "KBDfans",
                 "url": "https://kbdfans.com/",
-                "host": "kbdfans.com"
+                "host": "kbdfans.com",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595463+00:00"
               },
               {
                 "vendor": "Geon",
                 "url": "https://geon.works/",
-                "host": "geon.works"
+                "host": "geon.works",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595466+00:00"
               },
               {
                 "vendor": "Yushakobo",
                 "url": "https://shop.yushakobo.jp/",
-                "host": "shop.yushakobo.jp"
+                "host": "shop.yushakobo.jp",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595468+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/",
-                "host": "prototypist.net"
+                "host": "prototypist.net",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595473+00:00"
               },
               {
                 "vendor": "Keebz n Cables",
                 "url": "https://www.keebzncables.com/",
-                "host": "www.keebzncables.com"
+                "host": "www.keebzncables.com",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595476+00:00"
               }
             ],
             "designer": "pre-ordering this set"
@@ -160,12 +168,14 @@
               {
                 "vendor": "WEBSITE",
                 "url": "https://www.captain-sterling.com/kkbgoldenoracle",
-                "host": "www.captain-sterling.com"
+                "host": "www.captain-sterling.com",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595480+00:00"
               },
               {
                 "vendor": "Twitch",
                 "url": "https://www.twitch.tv/thecaptainsterling",
-                "host": "www.twitch.tv"
+                "host": "www.twitch.tv",
+                "metadata_fetched_at": "2026-12-08T13:07:08.595483+00:00"
               }
             ],
             "designer": "the"
@@ -282,7 +292,7 @@
                 "vendor": "CannonKeys",
                 "url": "https://cannonkeys.com/",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328582+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595492+00:00"
               }
             ]
           },
@@ -465,7 +475,7 @@
                 "vendor": "https://unikeyboards.com/",
                 "url": "https://unikeyboards.com/",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328603+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595497+00:00"
               }
             ]
           },
@@ -552,73 +562,73 @@
                 "vendor": "SKCM/SKCL",
                 "url": "https://deskthority.net/wiki/Alps_SKCL/SKCM_series",
                 "host": "deskthority.net",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328611+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595501+00:00"
               },
               {
                 "vendor": "SKBL/SKBM",
                 "url": "https://deskthority.net/wiki/Alps_SKBL/SKBM_series",
                 "host": "deskthority.net",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328616+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595505+00:00"
               },
               {
                 "vendor": "Matias",
                 "url": "https://deskthority.net/wiki/Matias_switch",
                 "host": "deskthority.net",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328619+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595509+00:00"
               },
               {
                 "vendor": "Clones",
                 "url": "https://deskthority.net/wiki/Alps_clone",
                 "host": "deskthority.net",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328622+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595511+00:00"
               },
               {
                 "vendor": "FR-4",
                 "url": "https://en.wikipedia.org/wiki/FR-4",
                 "host": "en.wikipedia.org",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328625+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595514+00:00"
               },
               {
                 "vendor": "OK",
                 "url": "http://deskthority.net/photos-f62/blue-alps-60-t11446.html#p250710",
                 "host": "deskthority.net",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328630+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595519+00:00"
               },
               {
                 "vendor": "laserboost.com",
                 "url": "http://laserboost.com",
                 "host": "laserboost.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328634+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595522+00:00"
               },
               {
                 "vendor": "lasergist.com",
                 "url": "http://lasergist.com",
                 "host": "lasergist.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328637+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595525+00:00"
               },
               {
                 "vendor": "sendcutsend",
                 "url": "https://sendcutsend.com/",
                 "host": "sendcutsend.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328640+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595528+00:00"
               },
               {
                 "vendor": "many other shops",
                 "url": "https://www.keebtalk.com/t/list-of-laser-cutting-services/2500",
                 "host": "www.keebtalk.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328644+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595531+00:00"
               },
               {
                 "vendor": "AEK layout",
                 "url": "http://www.keyboard-layout-editor.com/##@@=~%0A%60&=!%0A1&=%2F@%0A2&=%23%0A3&=$%0A4&=%25%0A5&=%5E%0A6&=%2F&%0A7&=*%0A8&=(%0A9&=)%0A0&=%2F_%0A-&=+%0A%2F=&_w:2%3B&=%0Adelete%3B&@_w:1.5%3B&=%0Atab&=Q&=W&=E&=R&=T&=Y&=U&=I&=O&=P&=%7B%0A%5B&=%7D%0A%5D&_w:1.5%3B&=%7C%0A%5C%3B&@_w:1.75%3B&=%0Alock%0A%0A%0A%0A%0Acaps&=A&=S&=D&=F&=G&=H&=J&=K&=L&=%2F:%0A%2F%3B&=%22%0A'&_w:2.25%3B&=%0Areturn%3B&@_w:2.25%3B&=%0Ashift&=Z&=X&=C&=V&=B&=N&=M&=%3C%0A,&=%3E%0A.&=%3F%0A%2F%2F&_w:2.75%3B&=%0Ashift%3B&@_w:1.5%3B&=%0Acontrol&_w:1.25%3B&=alt%0Aoption&_w:1.25&w2:1.5%3B&=%0A%E2%8C%98&_x:0.25&a:7&w:6.5%3B&=&_a:4&w:1.5%3B&=%0A%E2%8C%98&_w:1.25%3B&=alt%0Aoption&_w:1.5%3B&=%0Acontrol",
                 "host": "www.keyboard-layout-editor.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328649+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595536+00:00"
               },
               {
                 "vendor": "http://builder.swillkb.com/",
                 "url": "http://builder.swillkb.com/",
                 "host": "builder.swillkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.328652+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.595539+00:00"
               }
             ],
             "related_threads": [
@@ -739,7 +749,7 @@
                 "vendor": "Mekibo",
                 "url": "https://mekibo.com/products/gmk-dragon-witch",
                 "host": "mekibo.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.529570+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:08.730449+00:00",
                 "price_low": 5700,
                 "price_high": 16000,
                 "available": false
@@ -748,13 +758,13 @@
                 "vendor": "DeskHero",
                 "url": "https://www.deskhero.ca/products/gmk-cyl-dragon-witch-group-buy",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:05.699535+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:08.863555+00:00"
               },
               {
                 "vendor": "Fancy Customs",
                 "url": "https://fancycustoms.com/products/gmk-cyl-dragon-witch",
                 "host": "fancycustoms.com",
-                "metadata_fetched_at": "2026-12-07T13:06:05.988491+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:09.010540+00:00",
                 "price_low": 4999000,
                 "price_high": 12999000,
                 "available": false
@@ -763,13 +773,13 @@
                 "vendor": "Oblotzky Industries",
                 "url": "https://oblotzky.industries/",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:05.988546+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:09.010603+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-gmk-cyl-dragon-witch",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:06.193240+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:09.144524+00:00",
                 "price_low": 4083,
                 "price_high": 10583,
                 "currency": "GBP",
@@ -779,13 +789,13 @@
                 "vendor": "Kibou",
                 "url": "https://kibou.store/products/group-buy-gmk-cyl-dragon-witch",
                 "host": "kibou.store",
-                "metadata_fetched_at": "2026-12-07T13:06:06.454596+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:09.309260+00:00"
               },
               {
                 "vendor": "DailyClack",
                 "url": "https://dailyclack.com/products/gmk-dragon-witch",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:06.654866+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:09.424403+00:00",
                 "price_low": 10800,
                 "price_high": 26000,
                 "currency": "AUD",
@@ -967,19 +977,19 @@
                 "vendor": "US GB PAGE",
                 "url": "https://originative.co/",
                 "host": "originative.co",
-                "metadata_fetched_at": "2026-12-07T13:06:06.654914+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:09.424473+00:00"
               },
               {
                 "vendor": "EU GB PAGE",
                 "url": "https://mykeyboard.eu/catalogue/gmk-denim_1053/",
                 "host": "mykeyboard.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:06.654927+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:09.424486+00:00"
               },
               {
                 "vendor": "ASIA GB PAGE",
                 "url": "http://www.zfrontier.com/m/5487",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:06.654936+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:09.424495+00:00"
               }
             ]
           },
@@ -1267,13 +1277,13 @@
                 "vendor": "Keebz N Cables",
                 "url": "https://www.keebzncables.com/products/group-buy-gmk-beachy-keycaps",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:06.886226+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:09.553465+00:00"
               },
               {
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/products/gmk-just-beachy-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:07.063827+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:09.685833+00:00",
                 "price_low": 3000,
                 "price_high": 16000,
                 "available": true
@@ -1282,7 +1292,7 @@
                 "vendor": "Unikeys",
                 "url": "https://unikeyboards.com/products/gmk-cyl-just-beachy-keycap-set-gb",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:07.242366+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:09.829212+00:00",
                 "price_low": 3900,
                 "price_high": 14300,
                 "available": false
@@ -1291,7 +1301,7 @@
                 "vendor": "Eloquent Clicks",
                 "url": "https://eloquentclicks.com/products/gmk-cyl-just-beachy",
                 "host": "eloquentclicks.com",
-                "metadata_fetched_at": "2026-12-07T13:06:07.441532+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:09.965311+00:00",
                 "price_low": 4800,
                 "price_high": 15000,
                 "available": true
@@ -1300,7 +1310,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-gmk-just-beachy",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:07.622437+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:10.268178+00:00",
                 "price_low": 3000,
                 "price_high": 10667,
                 "currency": "GBP",
@@ -1310,7 +1320,7 @@
                 "vendor": "Ktechs Store",
                 "url": "https://ktechs.store/products/gmk-cyl-just-beachy",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:07.799995+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:10.408917+00:00",
                 "price_low": 5600,
                 "price_high": 19500,
                 "currency": "SGD",
@@ -1320,7 +1330,7 @@
                 "vendor": "KBDfans",
                 "url": "https://kbdfans.com/products/gmk-cyl-just-beachy",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:07.990605+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:10.539453+00:00",
                 "price_low": 4950,
                 "price_high": 15950,
                 "currency": "USD",
@@ -1330,7 +1340,7 @@
                 "vendor": "KLC Playground",
                 "url": "https://klc-playground.com/products/gb-gmk-cyl-beachy",
                 "host": "klc-playground.com",
-                "metadata_fetched_at": "2026-12-07T13:06:08.184406+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:10.666789+00:00"
               }
             ],
             "designer": "inspired",
@@ -1947,7 +1957,7 @@
                 "vendor": "Novelkeys",
                 "url": "https://novelkeys.com/products/cyl-zombie",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:08.338629+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:10.795047+00:00",
                 "price_low": 3500,
                 "price_high": 15500,
                 "currency": "USD",
@@ -1957,7 +1967,7 @@
                 "vendor": "Oblotzky",
                 "url": "https://oblotzky.industries/products/gmk-cyl-zombie",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:08.518543+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:10.952765+00:00",
                 "price_low": 3200,
                 "price_high": 14900,
                 "currency": "EUR",
@@ -1967,7 +1977,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-gmk-cyl-zombie",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:08.659198+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:11.402247+00:00",
                 "price_low": 2667,
                 "price_high": 11750,
                 "currency": "GBP",
@@ -1977,7 +1987,7 @@
                 "vendor": "KBDFans",
                 "url": "https://kbdfans.com/products/gmk-cyl-zombie",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:08.994185+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:11.565216+00:00",
                 "price_low": 3500,
                 "price_high": 16000,
                 "currency": "USD",
@@ -1987,19 +1997,19 @@
                 "vendor": "Geon",
                 "url": "https://geon.works/products/group-buy-gmk-cyl-zombie",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:09.171075+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:11.732823+00:00"
               },
               {
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/products/group-buy-gmk-cyl-zombie",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:09.341528+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:11.871905+00:00"
               },
               {
                 "vendor": "Keebzncables",
                 "url": "https://www.keebzncables.com/products/gmk-cyl-zombie",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:09.487560+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:12.003942+00:00"
               }
             ],
             "related_threads": [
@@ -2140,13 +2150,13 @@
                 "vendor": "severe.design/project/ursus",
                 "url": "https://severe.design/project/ursus",
                 "host": "severe.design",
-                "metadata_fetched_at": "2026-12-07T13:06:09.487669+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:12.004161+00:00"
               },
               {
                 "vendor": "https://severe.design",
                 "url": "https://severe.design",
                 "host": "severe.design",
-                "metadata_fetched_at": "2026-12-07T13:06:09.487700+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:12.004181+00:00"
               }
             ]
           },
@@ -2359,13 +2369,13 @@
                 "vendor": "https://caps-unlocked.com/gmk-doom/",
                 "url": "https://caps-unlocked.com/gmk-doom/",
                 "host": "caps-unlocked.com",
-                "metadata_fetched_at": "2026-12-07T13:06:09.487740+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:12.004208+00:00"
               },
               {
                 "vendor": "https://cartel.ltd/gmk-doom/",
                 "url": "https://cartel.ltd/gmk-doom/",
                 "host": "cartel.ltd",
-                "metadata_fetched_at": "2026-12-07T13:06:09.487760+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:12.004218+00:00"
               }
             ]
           },
@@ -2421,7 +2431,7 @@
                 "vendor": "BowlKeyboards",
                 "url": "https://bowlkeyboards.com/products/gb-swg-nightshift",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:09.646732+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:12.142746+00:00",
                 "price_low": 1900,
                 "price_high": 6700,
                 "currency": "USD",
@@ -2431,7 +2441,7 @@
                 "vendor": "Deltakeyco",
                 "url": "https://deltakeyco.com/products/swg-nightshift",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:09.834511+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:12.287035+00:00",
                 "price_low": 1650,
                 "price_high": 8000,
                 "available": true
@@ -2440,7 +2450,7 @@
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-swg-nightshift",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:09.976926+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:12.514454+00:00",
                 "price_low": 1167,
                 "price_high": 5167,
                 "currency": "GBP",
@@ -2450,7 +2460,7 @@
                 "vendor": "Unikeys",
                 "url": "https://unikeyboards.com/products/swg-nightshift-abs-doubleshot-keycap-set",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:10.160495+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:12.608992+00:00",
                 "price_low": 1500,
                 "price_high": 6700,
                 "available": false
@@ -2459,7 +2469,7 @@
                 "vendor": "KTechs",
                 "url": "https://ktechs.store/products/swg-nightshift",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:10.313698+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:12.712387+00:00",
                 "price_low": 1950,
                 "price_high": 8500,
                 "currency": "SGD",
@@ -2469,7 +2479,7 @@
                 "vendor": "Aiglatson",
                 "url": "https://aiglatsonstudio.com/products/swg-nightshift/",
                 "host": "aiglatsonstudio.com",
-                "metadata_fetched_at": "2026-12-07T13:06:10.578909+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:12.881654+00:00",
                 "price_low": 60000,
                 "price_high": 255000,
                 "available": true
@@ -2478,25 +2488,25 @@
                 "vendor": "MOKB",
                 "url": "https://mokbstore.com/swg-nightshift-keycap-set",
                 "host": "mokbstore.com",
-                "metadata_fetched_at": "2026-12-07T13:06:10.579041+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:12.881711+00:00"
               },
               {
                 "vendor": "Swagkeys",
                 "url": "https://swagkeys.com/products/group-buy-swg-nightshift/",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:10.738393+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.028954+00:00"
               },
               {
                 "vendor": "KR",
                 "url": "https://www.swagkey.kr/235/?idx=1963",
                 "host": "www.swagkey.kr",
-                "metadata_fetched_at": "2026-12-07T13:06:10.738556+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.029015+00:00"
               },
               {
                 "vendor": "Project page",
                 "url": "https://bord.design/swgnightshift",
                 "host": "bord.design",
-                "metadata_fetched_at": "2026-12-07T13:06:10.738596+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.029032+00:00"
               }
             ],
             "starts_at": "2026-10-30",
@@ -2681,13 +2691,13 @@
                 "vendor": "GMK",
                 "url": "https://www.gmk.net/shop/en/gmk-cyl-neon-vice-keycaps-pre-order/fptk2573",
                 "host": "www.gmk.net",
-                "metadata_fetched_at": "2026-12-07T13:06:10.738918+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.029061+00:00"
               },
               {
                 "vendor": "NovelKeys",
                 "url": "https://novelkeys.com/products/gmk-cyl-neon-vice-keycaps",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:10.885260+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.123018+00:00",
                 "price_low": 4500,
                 "price_high": 16900,
                 "currency": "USD",
@@ -2697,7 +2707,7 @@
                 "vendor": "Omnitype",
                 "url": "https://omnitype.com/products/gmk-neon-vice-cyl",
                 "host": "omnitype.com",
-                "metadata_fetched_at": "2026-12-07T13:06:11.065751+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.262329+00:00",
                 "price_low": 4500,
                 "price_high": 16900,
                 "available": true
@@ -2706,19 +2716,19 @@
                 "vendor": "Geonworks",
                 "url": "https://geonworks.kr/surl/P/764",
                 "host": "geonworks.kr",
-                "metadata_fetched_at": "2026-12-07T13:06:11.065807+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.262385+00:00"
               },
               {
                 "vendor": "zFrontier",
                 "url": "https://www.zfrontier.com/app/mch/lV6bO56DPkyK",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:11.065821+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.262397+00:00"
               },
               {
                 "vendor": "https://www.gmk.net/shop/en/black-weeks",
                 "url": "https://www.gmk.net/shop/en/black-weeks",
                 "host": "www.gmk.net",
-                "metadata_fetched_at": "2026-12-07T13:06:11.065830+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.262412+00:00"
               }
             ],
             "vendor_regions": [
@@ -2980,7 +2990,7 @@
                 "vendor": "Website",
                 "url": "https://www.keynex.cc",
                 "host": "www.keynex.cc",
-                "metadata_fetched_at": "2026-12-07T13:06:11.065856+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:13.262432+00:00"
               }
             ],
             "designer": "Keynex Studio Hi every keyboard fans"
@@ -3127,7 +3137,7 @@
                 "vendor": "Saber Keebs",
                 "url": "https://saberkeebs.com/products/group-buy-dcs-blurplish",
                 "host": "saberkeebs.com",
-                "metadata_fetched_at": "2026-12-07T13:06:11.282558+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.386548+00:00",
                 "price_low": 9000,
                 "currency": "USD",
                 "available": true
@@ -3386,7 +3396,7 @@
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/products/swg-retroguardia-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:11.429396+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.486457+00:00",
                 "price_low": 1300,
                 "price_high": 7000,
                 "available": false
@@ -3395,7 +3405,7 @@
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com/products/swg-retroguardia",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:11.583695+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.597512+00:00",
                 "price_low": 1500,
                 "price_high": 6750,
                 "available": true
@@ -3404,7 +3414,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/swg-retroguardia-keycap-set-group-buy",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:11.722027+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.691538+00:00",
                 "price_low": 1000,
                 "price_high": 5333,
                 "currency": "GBP",
@@ -3414,7 +3424,7 @@
                 "vendor": "KeyBay.tech",
                 "url": "https://keybay.tech/products/gb-swg-retroguardia-abs-keycaps",
                 "host": "keybay.tech",
-                "metadata_fetched_at": "2026-12-07T13:06:11.899901+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.807225+00:00",
                 "price_low": 1900,
                 "price_high": 9900,
                 "available": false
@@ -3423,7 +3433,7 @@
                 "vendor": "Qwertyqop",
                 "url": "https://qwertyqop.com/products/swg-retroguardia-keycaps",
                 "host": "qwertyqop.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.229725+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:13.924527+00:00",
                 "price_low": 2100,
                 "price_high": 10200,
                 "available": false
@@ -3432,7 +3442,7 @@
                 "vendor": "Switchkeys",
                 "url": "https://www.switchkeys.com.au/products/swg-retroguardia",
                 "host": "www.switchkeys.com.au",
-                "metadata_fetched_at": "2026-12-07T13:06:12.435999+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:14.066621+00:00",
                 "price_low": 2500,
                 "price_high": 10499,
                 "available": true
@@ -3441,7 +3451,7 @@
                 "vendor": "Swagkeys",
                 "url": "https://swagkeys.com/products/group-buy-swg-retroguardia",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568622+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:14.159932+00:00",
                 "price_low": 1300,
                 "price_high": 7000,
                 "available": true
@@ -3450,13 +3460,13 @@
                 "vendor": "KR",
                 "url": "https://www.swagkey.kr/235/?idx=1970",
                 "host": "www.swagkey.kr",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568711+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.159997+00:00"
               },
               {
                 "vendor": "raz.wtf",
                 "url": "https://raz.wtf/projects/swg-retroguardia",
                 "host": "raz.wtf",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568740+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160014+00:00"
               }
             ],
             "related_threads": [
@@ -3593,31 +3603,31 @@
                 "vendor": "protoTypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568779+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160040+00:00"
               },
               {
                 "vendor": "Oblotzky",
                 "url": "https://oblotzky.industries/",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568801+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160050+00:00"
               },
               {
                 "vendor": "NovelKeys",
                 "url": "https://novelkeys.com/",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568820+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160058+00:00"
               },
               {
                 "vendor": "GeonWorks",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568839+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160066+00:00"
               },
               {
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com/",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568856+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160073+00:00"
               }
             ],
             "related_threads": [
@@ -3903,7 +3913,7 @@
                 "vendor": "Archetype",
                 "url": "https://archetypemade.com/evolv-is-here/",
                 "host": "archetypemade.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568890+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160094+00:00"
               }
             ]
           },
@@ -4052,31 +4062,31 @@
                 "vendor": "protoTypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568912+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160109+00:00"
               },
               {
                 "vendor": "Oblotzky",
                 "url": "https://oblotzky.industries/",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568929+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160118+00:00"
               },
               {
                 "vendor": "NovelKeys",
                 "url": "https://novelkeys.com/",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568946+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160126+00:00"
               },
               {
                 "vendor": "GeonWorks",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568964+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160133+00:00"
               },
               {
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com/",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.568982+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160140+00:00"
               }
             ]
           },
@@ -4148,13 +4158,13 @@
                 "vendor": "kai.kbd",
                 "url": "https://kaikbd.com/",
                 "host": "kaikbd.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569001+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160148+00:00"
               },
               {
                 "vendor": "Website",
                 "url": "https://kaikbd.com/botanica",
                 "host": "kaikbd.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569021+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160156+00:00"
               }
             ]
           },
@@ -4406,49 +4416,49 @@
                 "vendor": "Join the interest check",
                 "url": "https://mugen.cat/projects/zoltraak/ic",
                 "host": "mugen.cat",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569056+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160207+00:00"
               },
               {
                 "vendor": "Project Website",
                 "url": "https://mugen.cat/projects/zoltraak",
                 "host": "mugen.cat",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569075+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160217+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569093+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160225+00:00"
               },
               {
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com/",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569111+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160232+00:00"
               },
               {
                 "vendor": "Bowl Keyboards",
                 "url": "https://bowlkeyboards.com/",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569128+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160239+00:00"
               },
               {
                 "vendor": "UniKeys",
                 "url": "https://unikeyboards.com/",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569146+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160246+00:00"
               },
               {
                 "vendor": "MilkyWay",
                 "url": "https://mwkeys.com/",
                 "host": "mwkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569433+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160253+00:00"
               },
               {
                 "vendor": "PantheonKeys",
                 "url": "https://pantheonkeys.com/",
                 "host": "pantheonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569527+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160260+00:00"
               }
             ],
             "designer": "me and MW Keys"
@@ -4742,7 +4752,7 @@
                 "vendor": "Zfrontier",
                 "url": "https://www.zfrontier.com/app/user/Kjj16AnAGbxL2k",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569572+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160282+00:00"
               }
             ],
             "designer": "ises"
@@ -4785,7 +4795,7 @@
                 "vendor": "NyxKeys Official Website",
                 "url": "https://www.nyxkeys.com/",
                 "host": "www.nyxkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.569595+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:14.160291+00:00"
               }
             ],
             "status": "live"
@@ -5094,7 +5104,7 @@
                 "vendor": "https://divinikey.com/collections/new-arrivals/products/mw-meteor-dreams-keycaps",
                 "url": "https://divinikey.com/collections/new-arrivals/products/mw-meteor-dreams-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:12.700067+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:14.635847+00:00",
                 "price_low": 1900,
                 "price_high": 11000,
                 "available": true
@@ -5103,7 +5113,7 @@
                 "vendor": "https://www.deskhero.ca/products/mw-meteor-dreams-keycaps",
                 "url": "https://www.deskhero.ca/products/mw-meteor-dreams-keycaps",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:12.868577+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:14.737125+00:00",
                 "price_low": 2500,
                 "price_high": 14800,
                 "currency": "CAD",
@@ -5113,7 +5123,7 @@
                 "vendor": "https://monacokeys.de/products/mw-meteor-dreams-abs-double-shot-keycap-set",
                 "url": "https://monacokeys.de/products/mw-meteor-dreams-abs-double-shot-keycap-set",
                 "host": "monacokeys.de",
-                "metadata_fetched_at": "2026-12-07T13:06:13.253473+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:14.887091+00:00",
                 "price_low": 1500,
                 "price_high": 9500,
                 "available": false
@@ -5122,7 +5132,7 @@
                 "vendor": "https://ktechs.store/collections/group-buy/products/mw-meteor-dreams",
                 "url": "https://ktechs.store/collections/group-buy/products/mw-meteor-dreams",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:13.415284+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:14.986709+00:00",
                 "price_low": 1850,
                 "price_high": 12300,
                 "currency": "SGD",
@@ -5132,7 +5142,7 @@
                 "vendor": "https://prototypist.net/products/group-buy-mw-meteor-dreams",
                 "url": "https://prototypist.net/products/group-buy-mw-meteor-dreams",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:13.570480+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:15.090137+00:00",
                 "price_low": 1167,
                 "price_high": 7167,
                 "currency": "GBP",
@@ -5142,19 +5152,19 @@
                 "vendor": "https://en.zfrontier.com/products/group-buy-mw-meteor-dreams",
                 "url": "https://en.zfrontier.com/products/group-buy-mw-meteor-dreams",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:13.727163+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:15.228775+00:00"
               },
               {
                 "vendor": "https://torokeeb.store/products/gb-mw-meteor-dreams",
                 "url": "https://torokeeb.store/products/gb-mw-meteor-dreams",
                 "host": "torokeeb.store",
-                "metadata_fetched_at": "2026-12-07T13:06:13.892794+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:15.353418+00:00"
               },
               {
                 "vendor": "https://klc-playground.com/products/gb-mw-meteor-dreams",
                 "url": "https://klc-playground.com/products/gb-mw-meteor-dreams",
                 "host": "klc-playground.com",
-                "metadata_fetched_at": "2026-12-07T13:06:14.039675+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:15.459882+00:00"
               }
             ],
             "related_threads": [
@@ -5237,7 +5247,7 @@
                 "vendor": "Cannon Keys",
                 "url": "https://cannonkeys.com/products/gmk-rainy-day-r3?variant=41415127761007",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:14.224420+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:15.573877+00:00",
                 "price_low": 1800,
                 "price_high": 13500,
                 "currency": "USD",
@@ -5247,7 +5257,7 @@
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/products/gmk-cyl-rainy-day-r3-keycaps",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:14.382404+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:15.882944+00:00",
                 "price_low": 4500,
                 "price_high": 21400,
                 "currency": "CAD",
@@ -5257,7 +5267,7 @@
                 "vendor": "CoffeeKeys",
                 "url": "https://coffeekeys.eu/en-us/products/group-buy-gmk-rainy-day-r3-eng?_su_rec=FNus6QlUTarBjKyOE4W5gIoutqQG9IQqvc7jr5Ir2BEz0CFii8XFeOzQuH_8aaNmGzhLx5QhYzpdFoV1wgAGXPrpTz6yhGZiFXuPT0fFpPHZ_NnsR8rOTvVG5U6PeyKa-ZJr1HF7n7TW34oB3hnDRO6wqvqvxu55VNJOuiZgGA7xyaTu4p6_1YoNDsdLYIFTdbZla9p3bW5joEJa9xo12YjKGF8EZay5YHPTHPrAKusqfGwbvIPtvnArn0Of4Q6jXps5YyJntme0sS8yhdhYxkgjeRcewmShJDr05OtkmHM_3EwMdLdBGOx8_zTKzGbb4i1olMavcT5pEX5swYjK&_su_rec_id=52469a3d-d039-435d-ae8e-2dc40458f8da-1791462191",
                 "host": "coffeekeys.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:14.810936+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.191592+00:00",
                 "price_low": 1800,
                 "price_high": 13000,
                 "available": true
@@ -5266,7 +5276,7 @@
                 "vendor": "Keebz N Cables",
                 "url": "https://www.keebzncables.com/products/gmk-cyl-rainy-day-r3?_su_rec=VqZ3x08MsADhG4LV_NKqRkyqgS_MG-8EnJA3gZvvT6IG1Kc23WjiaRXASX2ljhpuDVRKi0Z8L9E01WWHrIphD9ONRYN5eXBTiTN0RK-_omOxc0rsWgAqZp2CwyuJX9XU4D0LltjspyeOhzaU8CEGRbcHpfDA0Nr7ZRrZQMqOdZxFi2nQywVrxXd1lMp7YeuxZmZ5gWPZSx3me9P07QUBFWcbT884AF4TkyWQx1976Cifr50FFt2Q9dMJkz1AeR_X0YgziIGjiuc_EvB99WOAsG1Ji6QL5kYrLgMB6BPMC_Awm8_h-ufvMg3kwXkw_AabNZ3GlMSPaBVF8j5NWHaE_7aYXns&_su_rec_id=735bc4a5-2feb-4a49-8696-63f6de16c19a-1791462227",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:14.957686+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.294364+00:00",
                 "price_low": 3000,
                 "price_high": 25000,
                 "currency": "AUD",
@@ -5276,7 +5286,7 @@
                 "vendor": "KBDFans",
                 "url": "https://kbdfans.com/products/gmk-cyl-rainy-day-r3?srsltid=AU7gw4XV7z8UIm3PxLlarw3RG4KFz4j8Qy6QH3aZ8W67jOvpSRTy8HP5",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.090946+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.392982+00:00",
                 "price_low": 2900,
                 "price_high": 14500,
                 "currency": "USD",
@@ -5286,7 +5296,7 @@
                 "vendor": "Geon",
                 "url": "https://geon.works/products/group-buy-gmk-cyl-rainy-day-r3",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:15.226108+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.490401+00:00",
                 "price_low": 1800,
                 "price_high": 13500,
                 "currency": "USD",
@@ -5296,7 +5306,7 @@
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/products/group-buy-gmk-rainy-day-r3?_su_rec=I2r4krfUPKthZmRCwMgGWEmxA0cvb1NazC5rIzEeK4KZtT4AoFixWt9ns2Q0oTtFyfc6wlv8UEbKsG3lEFNHi9VeW_Dmvz4e9fC-TlsF1TKbW08124SUNpgo0BPsPi7YHoTsNKBYtPIDRWB3w0OnxwpTN72LRTxBQ2zs6j94jed5czdYz2lgj32vBuFguPz77CW0sngKFuZIPK6bNOtNn3FEoCjP99ZsPomE4RzLJ_G1SNNAk-5uRlUcdtp2i5fCU_u-RAB2xATRylmpY4JRi8dUnOdiRBWEa-OU94Xvh3gYL-FSCVuqEPWCiFfbLVmoKoTk92BY7oruohJykbI&_su_rec_id=64f53fc5-b447-4b8f-a54d-26b34f56b7f2-1791462314",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.368185+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.591704+00:00",
                 "price_low": 2600,
                 "price_high": 18900,
                 "currency": "SGD",
@@ -5306,7 +5316,7 @@
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/products/group-buy-gmk-cyl-rainy-day-r3",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587306+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.691294+00:00",
                 "price_low": 1333,
                 "price_high": 10250,
                 "currency": "GBP",
@@ -5633,7 +5643,7 @@
                 "vendor": "Interactive Kits",
                 "url": "https://bord.design/moonwake",
                 "host": "bord.design",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587355+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691364+00:00"
               }
             ]
           },
@@ -5840,31 +5850,31 @@
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587372+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691385+00:00"
               },
               {
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587380+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691394+00:00"
               },
               {
                 "vendor": "Qwertyqop",
                 "url": "https://qwertyqop.com",
                 "host": "qwertyqop.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587387+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691402+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587394+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691409+00:00"
               },
               {
                 "vendor": "KeyBay.tech",
                 "url": "https://keybay.tech",
                 "host": "keybay.tech",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587401+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691417+00:00"
               }
             ]
           },
@@ -6465,13 +6475,13 @@
                 "vendor": "https://www.twitch.tv/videos/792335918",
                 "url": "https://www.twitch.tv/videos/792335918",
                 "host": "www.twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:15.587424+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.691451+00:00"
               },
               {
                 "vendor": "https://cannonkeys.com/collections/featured/products/gb-sagittarius-keyboard-reference",
                 "url": "https://cannonkeys.com/collections/featured/products/gb-sagittarius-keyboard-reference",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.755202+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.796564+00:00",
                 "price_low": 48500,
                 "currency": "USD",
                 "available": false
@@ -6480,7 +6490,7 @@
                 "vendor": "https://dailyclack.com/products/sagittarius-keyboard-kit",
                 "url": "https://dailyclack.com/products/sagittarius-keyboard-kit",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.898884+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.893490+00:00",
                 "price_low": 900,
                 "price_high": 67900,
                 "currency": "AUD",
@@ -6560,13 +6570,13 @@
                 "vendor": "WEBSITE |",
                 "url": "https://sxmdesigns.com/gmk-medusa/",
                 "host": "sxmdesigns.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.898959+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.893559+00:00"
               },
               {
                 "vendor": "DISCORD |",
                 "url": "https://discord.sxmdesigns.com/",
                 "host": "discord.sxmdesigns.com",
-                "metadata_fetched_at": "2026-12-07T13:06:15.898987+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.893575+00:00"
               }
             ]
           },
@@ -6651,7 +6661,7 @@
                 "vendor": "Novelkeys",
                 "url": "http://x",
                 "host": "x",
-                "metadata_fetched_at": "2026-12-07T13:06:15.899014+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.893595+00:00"
               }
             ],
             "starts_at": "2026-10-02",
@@ -6916,13 +6926,13 @@
                 "vendor": "GSD Store",
                 "url": "https://godsson-designs.co",
                 "host": "godsson-designs.co",
-                "metadata_fetched_at": "2026-12-07T13:06:15.899056+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.893612+00:00"
               },
               {
                 "vendor": "Twitch",
                 "url": "https://twitch.tv/godsson-designs",
                 "host": "twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:15.899078+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:16.893621+00:00"
               }
             ],
             "photo_credit": "NoNumbers"
@@ -6988,7 +6998,7 @@
                 "vendor": "Bowl Keyboards",
                 "url": "https://bowlkeyboards.com/products/gb-gmk-dinokidz",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:16.038315+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:16.993680+00:00",
                 "price_low": 3700,
                 "price_high": 11200,
                 "currency": "USD",
@@ -6998,7 +7008,7 @@
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com/products/gmk-cyl-dinokidz",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:16.179854+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:17.093761+00:00",
                 "price_low": 4800,
                 "price_high": 14500,
                 "available": true
@@ -7007,7 +7017,7 @@
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-gmk-cyl-dinokidz",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:16.889302+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:17.841644+00:00",
                 "price_low": 3500,
                 "price_high": 10333,
                 "currency": "GBP",
@@ -7017,7 +7027,7 @@
                 "vendor": "KLC",
                 "url": "https://klc-playground.com/products/keycap-gmk-cyl-dinokidz",
                 "host": "klc-playground.com",
-                "metadata_fetched_at": "2026-12-07T13:06:17.020773+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:17.958176+00:00",
                 "price_low": 4600,
                 "price_high": 13700,
                 "available": true
@@ -7026,7 +7036,7 @@
                 "vendor": "KBDFans",
                 "url": "https://kbdfans.com/products/gmk-cyl-dinokidz",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:17.184609+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:18.060290+00:00",
                 "price_low": 4500,
                 "price_high": 14500,
                 "currency": "USD",
@@ -7036,7 +7046,7 @@
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/products/group-buy-gmk-cyl-dinokidz",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:17.312462+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:18.207005+00:00",
                 "price_low": 6500,
                 "price_high": 18900,
                 "currency": "SGD",
@@ -7046,7 +7056,7 @@
                 "vendor": "Keebz N Cables",
                 "url": "https://www.keebzncables.com/collections/live-group-buys/products/gmk-cyl-dinokidz",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:17.453080+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:18.311876+00:00",
                 "price_low": 7400,
                 "price_high": 23500,
                 "currency": "AUD",
@@ -7214,13 +7224,13 @@
                 "vendor": "KeebSupply",
                 "url": "https://keeb.supply/products/dcs-smrt-r2",
                 "host": "keeb.supply",
-                "metadata_fetched_at": "2026-12-07T13:06:18.017283+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:18.866968+00:00"
               },
               {
                 "vendor": "Toro Studio",
                 "url": "https://torokeeb.store/products/gb-dcs-smrt-r2",
                 "host": "torokeeb.store",
-                "metadata_fetched_at": "2026-12-07T13:06:18.156744+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:18.970089+00:00",
                 "price_low": 1400,
                 "price_high": 17500,
                 "currency": "EUR",
@@ -7230,7 +7240,7 @@
                 "vendor": "GeonWorks",
                 "url": "https://geon.works/products/group-buy-dcs-smrt-r2",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:18.299458+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:19.087698+00:00",
                 "price_low": 700,
                 "price_high": 11000,
                 "currency": "USD",
@@ -7240,7 +7250,7 @@
                 "vendor": "IlumKb",
                 "url": "https://ilumkb.com/products/group-buy-dcs-smrt-r2",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:18.447417+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:19.193981+00:00",
                 "price_low": 1000,
                 "price_high": 15300,
                 "currency": "SGD",
@@ -7250,7 +7260,7 @@
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/products/group-buy-dcs-smrt-r2",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:18.609931+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:19.297861+00:00",
                 "price_low": 500,
                 "price_high": 9000,
                 "currency": "GBP",
@@ -7260,7 +7270,7 @@
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/collections/keycap-sets/products/sp-dcs-smrt-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:18.779664+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:19.391553+00:00",
                 "price_low": 700,
                 "price_high": 11000,
                 "available": false
@@ -7269,7 +7279,7 @@
                 "vendor": "in their store",
                 "url": "https://sneakbox.com/products/signature-plastics-dcs-bae?_pos=1&_psq=bae&_psid=1dddb48d8&_ss=e",
                 "host": "sneakbox.com",
-                "metadata_fetched_at": "2026-12-07T13:06:19.072388+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:19.610749+00:00",
                 "price_low": 390,
                 "available": true
               }
@@ -7349,13 +7359,13 @@
                 "vendor": "https://www.jackylab.com/products/rhino60",
                 "url": "https://www.jackylab.com/products/rhino60",
                 "host": "www.jackylab.com",
-                "metadata_fetched_at": "2026-12-07T13:06:19.213930+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:19.728187+00:00"
               },
               {
                 "vendor": "https://bit.ly/4dQM2Mw",
                 "url": "https://bit.ly/4dQM2Mw",
                 "host": "bit.ly",
-                "metadata_fetched_at": "2026-12-07T13:06:19.213985+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:19.728266+00:00"
               }
             ],
             "designer": "shifting to a sharper"
@@ -7421,7 +7431,7 @@
                 "vendor": "SPKeyboards.com",
                 "url": "https://spkeyboards.com/products/dcs-smrt-keycaps",
                 "host": "spkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:19.471285+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:19.900255+00:00",
                 "price_low": 500,
                 "price_high": 9900,
                 "available": false
@@ -7430,7 +7440,7 @@
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/products/sp-dcs-smrt-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:20.283283+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:20.545557+00:00",
                 "price_low": 700,
                 "price_high": 11000,
                 "available": false
@@ -7439,13 +7449,13 @@
                 "vendor": "Keeb.supply",
                 "url": "https://keeb.supply/products/dcs-smrt",
                 "host": "keeb.supply",
-                "metadata_fetched_at": "2026-12-07T13:06:20.710842+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:20.811305+00:00"
               },
               {
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/products/pre-order-dcs-smrt",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:20.879514+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:20.925784+00:00",
                 "price_low": 1500,
                 "price_high": 7833,
                 "currency": "GBP",
@@ -7455,7 +7465,7 @@
                 "vendor": "ZFrontier",
                 "url": "https://www.zfrontier.com/app/mch/lWrYdwGvk8Q1",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:20.880027+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:20.925857+00:00"
               }
             ],
             "related_threads": [
@@ -8200,13 +8210,13 @@
                 "vendor": "https://www.nbcuni.co.jp/rondorobe/anime/lain/ttl/",
                 "url": "https://www.nbcuni.co.jp/rondorobe/anime/lain/ttl/",
                 "host": "www.nbcuni.co.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:20.942709+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:20.925896+00:00"
               },
               {
                 "vendor": "https://prototypist.net/collections/live-group-buys/products/group-buy-navi60",
                 "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-navi60",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:21.969578+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:22.073688+00:00",
                 "price_low": 17417,
                 "currency": "GBP",
                 "available": false
@@ -8215,13 +8225,13 @@
                 "vendor": "https://www.ashkeebs.com/product/navi60-keyboard/",
                 "url": "https://www.ashkeebs.com/product/navi60-keyboard/",
                 "host": "www.ashkeebs.com",
-                "metadata_fetched_at": "2026-12-07T13:06:21.980710+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:22.073743+00:00"
               },
               {
                 "vendor": "https://basekeys.jp/en/products/navi60",
                 "url": "https://basekeys.jp/en/products/navi60",
                 "host": "basekeys.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:22.231743+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:22.190927+00:00",
                 "price_low": 3300000,
                 "price_high": 3825000,
                 "available": false
@@ -8230,25 +8240,25 @@
                 "vendor": "https://keebsforall.com/products/navi-60",
                 "url": "https://keebsforall.com/products/navi-60",
                 "host": "keebsforall.com",
-                "metadata_fetched_at": "2026-12-07T13:06:22.606639+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:22.330330+00:00"
               },
               {
                 "vendor": "https://keygem.com/products/navi60-keyboard-kit-group-buy",
                 "url": "https://keygem.com/products/navi60-keyboard-kit-group-buy",
                 "host": "keygem.com",
-                "metadata_fetched_at": "2026-12-07T13:06:22.808919+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:22.517712+00:00"
               },
               {
                 "vendor": "https://allcaps.store/products/gb-navi60",
                 "url": "https://allcaps.store/products/gb-navi60",
                 "host": "allcaps.store",
-                "metadata_fetched_at": "2026-12-07T13:06:24.058120+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:24.127437+00:00"
               },
               {
                 "vendor": "https://pantheonkeys.com/collections/ongoing-group-buys/products/gb-psychetype-navi60",
                 "url": "https://pantheonkeys.com/collections/ongoing-group-buys/products/gb-psychetype-navi60",
                 "host": "pantheonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:24.241248+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:36.158844+00:00",
                 "price_low": 29500,
                 "price_high": 35650,
                 "available": false
@@ -8257,7 +8267,7 @@
                 "vendor": "https://thekeebs.store/products/groupbuy-navi60-keyboard-kit",
                 "url": "https://thekeebs.store/products/groupbuy-navi60-keyboard-kit",
                 "host": "thekeebs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:25.875285+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:37.342460+00:00",
                 "price_low": 525000000,
                 "price_high": 612500000,
                 "available": false
@@ -8266,13 +8276,13 @@
                 "vendor": "https://navi60.deskdaily.design/",
                 "url": "https://navi60.deskdaily.design/",
                 "host": "navi60.deskdaily.design",
-                "metadata_fetched_at": "2026-12-07T13:06:25.875330+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:37.342508+00:00"
               },
               {
                 "vendor": "pisca",
                 "url": "https://pisca.bandcamp.com/",
                 "host": "pisca.bandcamp.com",
-                "metadata_fetched_at": "2026-12-07T13:06:25.875341+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:37.342521+00:00"
               }
             ]
           },
@@ -8359,25 +8369,25 @@
                 "vendor": "Kono Store",
                 "url": "https://kono.store/collections/all-products-list/products/gmk-boho",
                 "host": "kono.store",
-                "metadata_fetched_at": "2026-12-07T13:06:27.465227+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.060200+00:00"
               },
               {
                 "vendor": "Ashkeebs",
                 "url": "https://www.ashkeebs.com/product/gmk-boho-keycaps-deskmat/",
                 "host": "www.ashkeebs.com",
-                "metadata_fetched_at": "2026-12-07T13:06:27.465290+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.060261+00:00"
               },
               {
                 "vendor": "SwitchKeys",
                 "url": "https://www.switchkeys.com.au/products/gmk-boho-group-buy",
                 "host": "www.switchkeys.com.au",
-                "metadata_fetched_at": "2026-12-07T13:06:27.619663+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.170008+00:00"
               },
               {
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-gmk-boho",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:27.765442+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:39.283216+00:00",
                 "price_low": 1583,
                 "price_high": 8833,
                 "currency": "GBP",
@@ -8387,25 +8397,25 @@
                 "vendor": "MyKeyboard",
                 "url": "https://mykeyboard.eu/catalogue/category/group-buys/keycaps/gmk-boho_513/",
                 "host": "mykeyboard.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:27.765483+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.283273+00:00"
               },
               {
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/search?q=GMK+Boho",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:27.765497+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.283286+00:00"
               },
               {
                 "vendor": "zFrontier",
                 "url": "https://www.zfrontier.com/app/mch/BdkRmq7eP0No",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:27.765506+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.283295+00:00"
               },
               {
                 "vendor": "Nerd Cables",
                 "url": "https://www.nerdcables.com/product-page/vagabond-gmk-boho",
                 "host": "www.nerdcables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:27.765551+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.283304+00:00"
               }
             ],
             "starts_at": "2027-06-08",
@@ -8473,7 +8483,7 @@
                 "vendor": "Data General 6246",
                 "url": "https://deskthority.net/wiki/Data_General_6246",
                 "host": "deskthority.net",
-                "metadata_fetched_at": "2026-12-07T13:06:27.765573+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:39.283316+00:00"
               }
             ],
             "related_threads": [
@@ -8710,7 +8720,7 @@
                 "vendor": "Swagkeys",
                 "url": "https://swagkeys.com/products/group-buy-swg-hypermix",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:27.899027+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:39.374890+00:00",
                 "price_low": 1200,
                 "price_high": 6700,
                 "available": true
@@ -8719,7 +8729,7 @@
                 "vendor": "Bowlkeyboards",
                 "url": "https://bowlkeyboards.com/products/gb-swg-hypermix",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:28.035153+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:39.461358+00:00",
                 "price_low": 1200,
                 "price_high": 6700,
                 "currency": "USD",
@@ -8729,7 +8739,7 @@
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com/products/swg-hypermix",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:28.174311+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:39.570265+00:00",
                 "price_low": 1500,
                 "price_high": 7500,
                 "available": true
@@ -8738,7 +8748,7 @@
                 "vendor": "Yushakobo",
                 "url": "https://shop.yushakobo.jp/collections/group-buy/products/18366",
                 "host": "shop.yushakobo.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:28.502633+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:39.794917+00:00",
                 "price_low": 220000,
                 "price_high": 1155000,
                 "currency": "JPY",
@@ -8748,7 +8758,7 @@
                 "vendor": "proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-swg-hypermix",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:28.844595+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:40.426536+00:00",
                 "price_low": 917,
                 "price_high": 5083,
                 "currency": "GBP",
@@ -8758,7 +8768,7 @@
                 "vendor": "KeyBay",
                 "url": "https://keybay.tech/products/gb-swg-hypermix",
                 "host": "keybay.tech",
-                "metadata_fetched_at": "2026-12-07T13:06:28.981275+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:40.529412+00:00",
                 "price_low": 1900,
                 "price_high": 9900,
                 "available": false
@@ -8767,7 +8777,7 @@
                 "vendor": "Qwertyqop",
                 "url": "https://qwertyqop.com/products/swg-hypermix-keycaps",
                 "host": "qwertyqop.com",
-                "metadata_fetched_at": "2026-12-07T13:06:29.130451+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:40.627770+00:00",
                 "price_low": 1600,
                 "price_high": 8700,
                 "available": true
@@ -8776,7 +8786,7 @@
                 "vendor": "Aiglatson",
                 "url": "https://aiglatsonstudio.com/products/gb-swg-hypermix",
                 "host": "aiglatsonstudio.com",
-                "metadata_fetched_at": "2026-12-07T13:06:29.267568+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:40.737757+00:00",
                 "price_low": 65000,
                 "price_high": 265000,
                 "available": true
@@ -8911,7 +8921,7 @@
                 "vendor": "https://mtlab.work/",
                 "url": "https://mtlab.work/",
                 "host": "mtlab.work",
-                "metadata_fetched_at": "2026-12-07T13:06:29.267657+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:40.737818+00:00"
               }
             ]
           },
@@ -8960,7 +8970,7 @@
                 "vendor": "Page Link",
                 "url": "https://kbdfans.com/products/gmk-cyl-draco",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:29.406756+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:40.839952+00:00",
                 "price_low": 2300,
                 "price_high": 12900,
                 "currency": "USD",
@@ -9037,7 +9047,7 @@
                 "vendor": "https://www.gmk.net/shop/gmk-cyl-ishtar-r2-keycaps/gmk10098.5",
                 "url": "https://www.gmk.net/shop/gmk-cyl-ishtar-r2-keycaps/gmk10098.5",
                 "host": "www.gmk.net",
-                "metadata_fetched_at": "2026-12-07T13:06:29.406819+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:40.840017+00:00"
               }
             ]
           },
@@ -9220,7 +9230,7 @@
                 "vendor": "Saberkeebs",
                 "url": "https://saberkeebs.com/products/group-buy-dcs-holy-caster",
                 "host": "saberkeebs.com",
-                "metadata_fetched_at": "2026-12-07T13:06:29.562867+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:40.940921+00:00",
                 "price_low": 2100,
                 "price_high": 14600,
                 "currency": "USD",
@@ -9230,19 +9240,19 @@
                 "vendor": "Nyxkeys",
                 "url": "https://www.nyxkeys.com/store/product/YYBJ51UOciSxI6Vzh1RB",
                 "host": "www.nyxkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:29.562939+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:40.941000+00:00"
               },
               {
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/collections/live-group-buys",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:29.562965+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:40.941040+00:00"
               },
               {
                 "vendor": "CoffeeKeys",
                 "url": "https://coffeekeys.eu/it-us/collections/upcoming/products/group-buy-dcs-holy-caster",
                 "host": "coffeekeys.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:29.728765+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:41.047273+00:00",
                 "price_low": 1800,
                 "price_high": 12700,
                 "available": false
@@ -9251,7 +9261,7 @@
                 "vendor": "Ktechs",
                 "url": "https://ktechs.store/collections/keycaps/products/dcs-holy-caster?_pos=1&_fid=453871dee&_ss=c",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:29.929075+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:41.199364+00:00",
                 "price_low": 1550,
                 "price_high": 16000,
                 "currency": "SGD",
@@ -9434,7 +9444,7 @@
                 "vendor": "DeltaKeyCo",
                 "url": "https://deltakeyco.com/products/kkb-cobalt",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:30.064426+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:41.302376+00:00",
                 "price_low": 2100,
                 "price_high": 11500,
                 "available": true
@@ -9443,7 +9453,7 @@
                 "vendor": "Monacokeys",
                 "url": "https://monacokeys.de/products/kkb-cobalt-cherry-profile-abs-double-shot-keycap-set",
                 "host": "monacokeys.de",
-                "metadata_fetched_at": "2026-12-07T13:06:30.239505+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:41.400945+00:00",
                 "price_low": 1790,
                 "price_high": 9900,
                 "available": false
@@ -9452,7 +9462,7 @@
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/products/keykobo-cobalt-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:30.377068+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:41.497421+00:00",
                 "price_low": 2000,
                 "price_high": 9900,
                 "available": true
@@ -9461,7 +9471,7 @@
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-kkb-cobalt",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:30.533907+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:41.593166+00:00",
                 "price_low": 1250,
                 "price_high": 7000,
                 "currency": "GBP",
@@ -9471,25 +9481,25 @@
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com/",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:30.533970+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:41.593232+00:00"
               },
               {
                 "vendor": "Zfrontier",
                 "url": "https://www.zfrontier.com/",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:30.533991+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:41.593244+00:00"
               },
               {
                 "vendor": "Geon",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:30.534007+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:41.593253+00:00"
               },
               {
                 "vendor": "Ktechs.store",
                 "url": "https://ktechs.store/products/keykobo-cobalt",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:30.950450+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:42.275461+00:00",
                 "price_low": 2200,
                 "price_high": 11400,
                 "currency": "SGD",
@@ -9499,7 +9509,7 @@
                 "vendor": "Unikeys",
                 "url": "https://unikeyboards.com/collections/keyboard-keycaps/products/gb-keykobo-cobalt-abs-double-shot-keycap-set",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.096351+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:42.385947+00:00",
                 "price_low": 1700,
                 "price_high": 8900,
                 "available": true
@@ -9508,13 +9518,13 @@
                 "vendor": "Keykobo",
                 "url": "https://www.keykobo.com/",
                 "host": "www.keykobo.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.096408+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:42.386008+00:00"
               },
               {
                 "vendor": "Khor",
                 "url": "https://khor.store/",
                 "host": "khor.store",
-                "metadata_fetched_at": "2026-12-07T13:06:31.096428+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:42.386020+00:00"
               }
             ],
             "status": "ended"
@@ -9744,7 +9754,7 @@
                 "vendor": "https://cannonkeys.com/",
                 "url": "https://cannonkeys.com/",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.096480+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:42.386073+00:00"
               }
             ]
           },
@@ -9893,7 +9903,7 @@
                 "vendor": "https://mtnkbd.com/products/split60",
                 "url": "https://mtnkbd.com/products/split60",
                 "host": "mtnkbd.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.150232+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:42.436320+00:00",
                 "price_low": 60000,
                 "available": false,
                 "price_high": 80000
@@ -9958,19 +9968,19 @@
                 "vendor": "kbd0.com/item/curve0",
                 "url": "https://kbd0.com/item/curve0",
                 "host": "kbd0.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.150307+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:42.436495+00:00"
               },
               {
                 "vendor": "their site",
                 "url": "https://usevia.app/",
                 "host": "usevia.app",
-                "metadata_fetched_at": "2026-12-07T13:06:31.150321+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:42.436512+00:00"
               },
               {
                 "vendor": "component",
                 "url": "https://www.physicsclassroom.com/class/vectors/u3l1d",
                 "host": "www.physicsclassroom.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.150330+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:42.436544+00:00"
               }
             ],
             "related_threads": [
@@ -10038,7 +10048,7 @@
                 "vendor": "Mekibo",
                 "url": "https://mekibo.com/products/dcs-hangul-pbt",
                 "host": "mekibo.com",
-                "metadata_fetched_at": "2026-12-07T13:06:31.299784+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:42.531733+00:00",
                 "price_low": 13000,
                 "price_high": 15000,
                 "available": false
@@ -10047,7 +10057,7 @@
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-dcs-hangul-pbt",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:31.590853+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:42.624748+00:00",
                 "price_low": 9083,
                 "price_high": 10667,
                 "currency": "GBP",
@@ -10057,7 +10067,7 @@
                 "vendor": "ktechs",
                 "url": "https://ktechs.store/products/dcs-hangul-pbt",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:32.016495+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:43.415575+00:00",
                 "price_low": 19000,
                 "price_high": 20700,
                 "currency": "SGD",
@@ -10184,7 +10194,7 @@
                 "vendor": "Bowlkeyboards.com",
                 "url": "https://bowlkeyboards.com/products/dcs-clown",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:32.172828+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:43.510013+00:00",
                 "price_low": 6500,
                 "currency": "USD",
                 "available": false
@@ -10522,7 +10532,7 @@
                 "vendor": "Novelkeys",
                 "url": "https://novelkeys.com/collections/top-dogs/products/gmk-cyl-power-2048-keycaps",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:32.313932+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:43.621026+00:00",
                 "price_low": 5500,
                 "price_high": 16500,
                 "currency": "USD",
@@ -10532,7 +10542,7 @@
                 "vendor": "Oblotzky Industries",
                 "url": "https://oblotzky.industries/products/gmk-cyl-power-2048",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:32.468960+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:43.763412+00:00",
                 "price_low": 3900,
                 "price_high": 13900,
                 "currency": "EUR",
@@ -10542,7 +10552,7 @@
                 "vendor": "Ilumkb",
                 "url": "https://ilumkb.com/products/gmk-cyl-power-2048",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:32.619159+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:43.858715+00:00",
                 "price_low": 7900,
                 "price_high": 22900,
                 "currency": "SGD",
@@ -10552,7 +10562,7 @@
                 "vendor": "KBDfans",
                 "url": "https://kbdfans.com/products/gmk-cyl-power-2048?sacode=shn6n9",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:32.785199+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:43.958438+00:00",
                 "price_low": 4800,
                 "price_high": 26400,
                 "currency": "USD",
@@ -10562,7 +10572,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-gmk-cyl-power-2048?_pos=1&_sid=6481de5b7&_ss=r",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:32.966327+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:44.064687+00:00",
                 "price_low": 3417,
                 "price_high": 11083,
                 "currency": "GBP",
@@ -10572,7 +10582,7 @@
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/products/gmk-cyl-power-2048",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:33.119186+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:44.167961+00:00",
                 "price_low": 7400,
                 "price_high": 23900,
                 "currency": "CAD",
@@ -10582,7 +10592,7 @@
                 "vendor": "Geon",
                 "url": "https://geon.works/products/group-buy-gmk-cyl-power-2048",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:33.275140+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:44.284008+00:00"
               }
             ],
             "starts_at": "2027-04-03",
@@ -10758,7 +10768,7 @@
                 "vendor": "Saber Keebs",
                 "url": "https://saberkeebs.com/products/dcs-after-school-1992-40s-kit",
                 "host": "saberkeebs.com",
-                "metadata_fetched_at": "2026-12-07T13:06:33.462444+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:44.377884+00:00",
                 "price_low": 1000,
                 "price_high": 14000,
                 "currency": "USD",
@@ -10768,13 +10778,13 @@
                 "vendor": "KeebSupply",
                 "url": "https://keeb.supply/products/dcs-after-school-1992",
                 "host": "keeb.supply",
-                "metadata_fetched_at": "2026-12-07T13:06:33.999705+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:44.938073+00:00"
               },
               {
                 "vendor": "Keebz N Cables",
                 "url": "https://www.keebzncables.com/products/dcs-after-school",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:34.144579+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:45.059441+00:00",
                 "price_low": 21500,
                 "currency": "AUD",
                 "available": false
@@ -10783,7 +10793,7 @@
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/products/group-buy-dcs-after-school-1992-40s-keycap-set",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:34.308656+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:45.208210+00:00",
                 "price_low": 750,
                 "price_high": 10583,
                 "currency": "GBP",
@@ -10793,7 +10803,7 @@
                 "vendor": "Yushakobo",
                 "url": "https://shop.yushakobo.jp/products/11897",
                 "host": "shop.yushakobo.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:34.461171+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:45.317531+00:00",
                 "price_low": 176000,
                 "price_high": 2420000,
                 "currency": "JPY",
@@ -11555,7 +11565,7 @@
                 "vendor": "severe.design",
                 "url": "http://severe.design",
                 "host": "severe.design",
-                "metadata_fetched_at": "2026-12-07T13:06:34.461298+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:45.317652+00:00"
               }
             ]
           },
@@ -12010,7 +12020,7 @@
                 "vendor": "Divinikeys",
                 "url": "https://divinikey.com/collections/keycap-sets/products/mw-virtual-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:34.622492+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:45.427673+00:00",
                 "price_low": 1500,
                 "price_high": 9000,
                 "available": true
@@ -12019,7 +12029,7 @@
                 "vendor": "Unikeys",
                 "url": "https://unikeyboards.com/products/mw-virtual-abs-doubleshot-keycap-set-group-buy",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:34.795567+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:45.531284+00:00",
                 "price_low": 1500,
                 "price_high": 9000,
                 "available": true
@@ -12028,13 +12038,13 @@
                 "vendor": "Inputgearstore",
                 "url": "https://inputgear.com/",
                 "host": "inputgear.com",
-                "metadata_fetched_at": "2026-12-07T13:06:34.795615+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:45.531344+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-mw-virtual",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:35.382622+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:46.312886+00:00",
                 "price_low": 1167,
                 "price_high": 7250,
                 "currency": "GBP",
@@ -12044,7 +12054,7 @@
                 "vendor": "Keebzncables",
                 "url": "https://www.keebzncables.com/products/mw-virtual",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:35.541711+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:46.408719+00:00",
                 "price_low": 2400,
                 "price_high": 14500,
                 "currency": "AUD",
@@ -12054,13 +12064,13 @@
                 "vendor": "Geon.works",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:35.541807+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:46.408780+00:00"
               },
               {
                 "vendor": "Ktechs.store",
                 "url": "https://ktechs.store/products/mw-virtual",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:35.700201+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:46.510771+00:00",
                 "price_low": 1950,
                 "price_high": 11700,
                 "currency": "SGD",
@@ -12070,7 +12080,7 @@
                 "vendor": "Mecha",
                 "url": "https://www.mecha.com.my/products/gb-mw-virtual-abs-double-shot-keycap-set?variant=49804970524810",
                 "host": "www.mecha.com.my",
-                "metadata_fetched_at": "2026-12-07T13:06:35.910513+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:46.653331+00:00",
                 "price_low": 6900,
                 "price_high": 38900,
                 "available": false
@@ -12079,7 +12089,7 @@
                 "vendor": "Mokbstore",
                 "url": "https://mokbstore.com/mw-virtual-keycap-set",
                 "host": "mokbstore.com",
-                "metadata_fetched_at": "2026-12-07T13:06:35.910574+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:46.653451+00:00"
               }
             ]
           },
@@ -12237,7 +12247,7 @@
                 "vendor": "https://mtlab.work/",
                 "url": "https://mtlab.work/",
                 "host": "mtlab.work",
-                "metadata_fetched_at": "2026-12-07T13:06:35.910613+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:46.653476+00:00"
               }
             ],
             "designer": "streamli"
@@ -12318,13 +12328,13 @@
                 "vendor": "WEBSITE |",
                 "url": "https://sxmdesigns.com/gmk-cleopatra/",
                 "host": "sxmdesigns.com",
-                "metadata_fetched_at": "2026-12-07T13:06:35.910639+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:46.653545+00:00"
               },
               {
                 "vendor": "DISCORD |",
                 "url": "https://discord.sxmdesigns.com/",
                 "host": "discord.sxmdesigns.com",
-                "metadata_fetched_at": "2026-12-07T13:06:35.910658+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:46.653557+00:00"
               }
             ]
           },
@@ -12445,7 +12455,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-gmk-cyl-arcade",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:36.456904+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:47.441862+00:00",
                 "price_low": 2667,
                 "price_high": 10250,
                 "currency": "GBP",
@@ -12455,7 +12465,7 @@
                 "vendor": "KbdFans",
                 "url": "https://kbdfans.com/products/gmk-cyl-arcade",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618403+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:47.554010+00:00",
                 "price_low": 3800,
                 "price_high": 13500,
                 "currency": "USD",
@@ -12532,49 +12542,49 @@
                 "vendor": "Milkyway Keys",
                 "url": "https://www.mwkeys.com/",
                 "host": "www.mwkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618449+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554075+00:00"
               },
               {
                 "vendor": "ktechs",
                 "url": "https://ktechs.store/",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618464+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554091+00:00"
               },
               {
                 "vendor": "Coffeekeys",
                 "url": "https://coffeekeys.eu/en",
                 "host": "coffeekeys.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618473+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554101+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618482+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554110+00:00"
               },
               {
                 "vendor": "Unikeys",
                 "url": "https://unikeyboards.com/",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618490+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554118+00:00"
               },
               {
                 "vendor": "Keybay",
                 "url": "https://keybay.tech/",
                 "host": "keybay.tech",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618497+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554125+00:00"
               },
               {
                 "vendor": "Geonworks",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618504+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554132+00:00"
               },
               {
                 "vendor": "Keebz N Cables",
                 "url": "https://www.keebzncables.com/",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618511+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554139+00:00"
               }
             ],
             "designer": "Misonoworks MW Jirai is a cute keycap set"
@@ -12674,13 +12684,13 @@
                 "vendor": "Blackdrop",
                 "url": "http://blackdrop.net",
                 "host": "blackdrop.net",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618520+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554151+00:00"
               },
               {
                 "vendor": "Blackdrop",
                 "url": "https://blackdrop.net/projects/xteeeeeeeeeeeeeeeeeeeeeeeee",
                 "host": "blackdrop.net",
-                "metadata_fetched_at": "2026-12-07T13:06:36.618529+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:47.554168+00:00"
               }
             ],
             "related_threads": [
@@ -12834,7 +12844,7 @@
                 "vendor": "Bowl",
                 "url": "https://bowlkeyboards.com/collections/gb-preorder/products/gb-swg-heartbreaker",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:36.801970+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:47.654103+00:00",
                 "price_low": 1200,
                 "price_high": 6500,
                 "currency": "USD",
@@ -12844,7 +12854,7 @@
                 "vendor": "Swagkeys",
                 "url": "https://swagkeys.com/products/group-buy-swg-heartbreaker?_su_rec=t0f2ndcTw0qCrGavFttjYIBiJtiw5KqP9n4t3kZFTX5gpAHhuaL0VfssIBLaHOU4EHKzW5pDoiRQhGvgWL1gBV-Y2LgXLNNyKcxMW_kBK_8bzNUY4QCUW8lvl6oxsNFvk45PVwz_kAykZkza6OvtoOPb4kuCsXbRHMFiBsSDjBTbIFxCNOpG3gCCYcpnd6Yp1oYpItKMUn4KP7LPcxPPkppGOHauFyfykO9lzUUcpwLiMltc123_GAB6ZJ0URS6BLxAmLnBl_Vt22X0TXIdjCDSSvDg3qCPdXCcnvZrKjKuQwueir2GIw5GteQiG7XR3gxNG0cZZHJ0a9uBVwmXmWCHHY1sLWwd4amF9zWc3WuvnwQ&_su_rec_id=c0b34540-74cc-47e8-9bb1-3f3438fab10c-1784599323",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:36.941281+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:47.767901+00:00",
                 "price_low": 1200,
                 "price_high": 6500,
                 "available": true
@@ -12853,7 +12863,7 @@
                 "vendor": "Delta",
                 "url": "https://deltakeyco.com/products/swg-heartbreaker-pre-order",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:37.074578+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:47.873352+00:00",
                 "price_low": 1400,
                 "price_high": 7250,
                 "available": true
@@ -12862,7 +12872,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-swg-heartbreaker",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:37.542446+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:48.580829+00:00",
                 "price_low": 917,
                 "price_high": 5000,
                 "currency": "GBP",
@@ -12872,7 +12882,7 @@
                 "vendor": "Keybay",
                 "url": "https://keybay.tech/products/gb-swg-heartbreaker?variant=54220966134035",
                 "host": "keybay.tech",
-                "metadata_fetched_at": "2026-12-07T13:06:37.689263+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:48.674800+00:00",
                 "price_low": 1900,
                 "price_high": 9900,
                 "available": false
@@ -12881,7 +12891,7 @@
                 "vendor": "Aiglatson",
                 "url": "https://aiglatsonstudio.com/products/gb-swg-heartbreaker",
                 "host": "aiglatsonstudio.com",
-                "metadata_fetched_at": "2026-12-07T13:06:37.844579+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:48.771396+00:00",
                 "price_low": 49000,
                 "price_high": 335000,
                 "available": true
@@ -12890,7 +12900,7 @@
                 "vendor": "KTechs",
                 "url": "https://ktechs.store/products/swg-heartbreaker?_su_rec=Lo8M-cdIRz3zv8RUpdQ-jRCZ16mGFyT4O_J84wXJ2biPhno5Xrruk_HODa6PQuYG3pUJk6nUS-rloMRRrZj4jdQLO8C8DqSGFSofS3nIt_In8j53lGLwlfDQzjfrjo3UMK95yTKdzO0UQp14tgBlfzUKIzccSiCLlMe9isk0SbWrb_dtC9LKSNwdajBfcNEfV6gslSepf1oZUkhWJOKsO2Bjq5RHZ7qa_Np-A2BOkzDFDXf82kZVNP09jV-wBxiIDYVhtuELGUHWoKNwDCuUqZt2a9m1lpbvPBPS7ajklihhGIuqp0Q091Y7aE12tUu_PWPEzzpXV5u674xIAIAqMzUSVMwQt0gXpQo&_su_rec_id=49daa596-ef8d-4645-9d0c-09b2739f2ec6-1784599275",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:37.992735+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:48.869604+00:00",
                 "price_low": 1590,
                 "price_high": 8490,
                 "currency": "SGD",
@@ -13055,31 +13065,31 @@
                 "vendor": "Carolina Mech",
                 "url": "https://www.carolinamech.com",
                 "host": "www.carolinamech.com",
-                "metadata_fetched_at": "2026-12-07T13:06:37.992818+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:48.869706+00:00"
               },
               {
                 "vendor": "Van Dusen",
                 "url": "https://www.vdmfg.com/",
                 "host": "www.vdmfg.com",
-                "metadata_fetched_at": "2026-12-07T13:06:37.992834+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:48.869720+00:00"
               },
               {
                 "vendor": "Buy your kit @ carolinamech.com",
                 "url": "https://carolinamech.com/collections/gb-fossil-r2",
                 "host": "carolinamech.com",
-                "metadata_fetched_at": "2026-12-07T13:06:37.992866+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:48.869730+00:00"
               },
               {
                 "vendor": "Gunmetal Grey Cerakote",
                 "url": "https://www.cerakote.com/shop/cerakote-coating/H-219/gun-metal-grey",
                 "host": "www.cerakote.com",
-                "metadata_fetched_at": "2026-12-07T13:06:37.992877+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:48.869738+00:00"
               },
               {
                 "vendor": "Mongoose Gun Candy Color Changing",
                 "url": "https://www.guncandy.com/products/mongoose?srsltid=AfmBOoo7xWai5czsqoah9VJX6IdPterdvdQIwHeLmMk1FQPUUsSqoAfX",
                 "host": "www.guncandy.com",
-                "metadata_fetched_at": "2026-12-07T13:06:38.192499+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:48.986657+00:00",
                 "price_low": 2000,
                 "price_high": 14080,
                 "available": true
@@ -13088,13 +13098,13 @@
                 "vendor": "Northern Lights Cerakote",
                 "url": "https://www.cerakote.com/shop/cerakote-coating/H-315/northern-lights",
                 "host": "www.cerakote.com",
-                "metadata_fetched_at": "2026-12-07T13:06:38.192569+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:48.986713+00:00"
               },
               {
                 "vendor": "Pegasus Gun Candy Color Changing",
                 "url": "https://www.guncandy.com/products/pegasus?srsltid=AfmBOooMSKlxcsDXoxNtRGf3SQKRONVSegoeZILD-oYmyMep5wBPpwqH",
                 "host": "www.guncandy.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190095+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:50.112323+00:00",
                 "price_low": 2000,
                 "price_high": 14080,
                 "available": true
@@ -13150,7 +13160,7 @@
                 "vendor": "KeyAtlas Project Page",
                 "url": "https://keyatlas.io/projects/kap-deez-nuts?ref=geekhack",
                 "host": "keyatlas.io",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190167+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112397+00:00"
               }
             ]
           },
@@ -13420,7 +13430,7 @@
                 "vendor": "Toro Studio",
                 "url": "https://www.torokeeb.store/",
                 "host": "www.torokeeb.store",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190244+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112422+00:00"
               }
             ],
             "related_threads": [
@@ -13564,13 +13574,13 @@
                 "vendor": "Geonworks",
                 "url": "https://geon.works",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190269+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112462+00:00"
               },
               {
                 "vendor": "Keycult",
                 "url": "https://keycult.com",
                 "host": "keycult.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190281+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112473+00:00"
               }
             ],
             "related_threads": [
@@ -13729,73 +13739,73 @@
                 "vendor": "Delta Key Co (Lead vendor)",
                 "url": "https://deltakeyco.com",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190293+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112483+00:00"
               },
               {
                 "vendor": "Bowl Keyboards",
                 "url": "https://bowlkeyboards.com/",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190303+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112491+00:00"
               },
               {
                 "vendor": "Swagkeys",
                 "url": "https://swagkeys.com/",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190313+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112499+00:00"
               },
               {
                 "vendor": "Ktechs.store",
                 "url": "https://ktechs.store",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190322+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112506+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190332+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112514+00:00"
               },
               {
                 "vendor": "ZFrontier",
                 "url": "https://en.zfrontier.com/",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190342+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112522+00:00"
               },
               {
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190352+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112529+00:00"
               },
               {
                 "vendor": "Minokeys",
                 "url": "https://minokeys.com",
                 "host": "minokeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190362+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112536+00:00"
               },
               {
                 "vendor": "LatamKeys",
                 "url": "https://latamkeys.com/",
                 "host": "latamkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190371+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112555+00:00"
               },
               {
                 "vendor": "All files available on Notion. Click here.",
                 "url": "https://sugar-ziconium-b2d.notion.site/NP-R-e5eb835aa0d0483fa2fd4eac29b96b12",
                 "host": "sugar-ziconium-b2d.notion.site",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190383+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112564+00:00"
               },
               {
                 "vendor": "https://www.twitch.tv/videos/2704708658?t=0h0m1s",
                 "url": "https://www.twitch.tv/videos/2704708658?t=0h0m1s",
                 "host": "www.twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190394+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112574+00:00"
               },
               {
                 "vendor": "https://www.twitch.tv/videos/2717377288?t=0h0m1s",
                 "url": "https://www.twitch.tv/videos/2717377288?t=0h0m1s",
                 "host": "www.twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:39.190405+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.112582+00:00"
               }
             ],
             "related_threads": [
@@ -13995,25 +14005,25 @@
                 "vendor": "Cannonkeys",
                 "url": "https://cannonkeys.com/collections/featured/products/gb-gmk-foundation",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.374549+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.208140+00:00"
               },
               {
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/products/gmk-foundation",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:39.519148+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.353656+00:00"
               },
               {
                 "vendor": "Candykeys",
                 "url": "https://candykeys.com/product/gmk-foundation-base-kit/",
                 "host": "candykeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.519203+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.353714+00:00"
               },
               {
                 "vendor": "Proto[typist]",
                 "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-gmk-foundation/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:39.699393+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:50.470688+00:00",
                 "price_low": 1583,
                 "price_high": 9583,
                 "currency": "GBP",
@@ -14023,31 +14033,31 @@
                 "vendor": "zFrontier",
                 "url": "https://en.zfrontier.com/products/gmk-foundation",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.853644+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.574996+00:00"
               },
               {
                 "vendor": "zFrontier CHN",
                 "url": "https://www.zfrontier.com/app/mch/l3nWrMEYVRL1",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:39.853793+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.575054+00:00"
               },
               {
                 "vendor": "Monokei",
                 "url": "https://monokei.co/products/gmk-foundation",
                 "host": "monokei.co",
-                "metadata_fetched_at": "2026-12-07T13:06:40.046827+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.684797+00:00"
               },
               {
                 "vendor": "SWAGKeys",
                 "url": "https://swagkeys.com/products/gb-gmk-foundation",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:40.223823+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.783522+00:00"
               },
               {
                 "vendor": "Dailyclack",
                 "url": "https://dailyclack.com/products/gmk-foundation",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:40.381658+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:50.881195+00:00",
                 "price_low": 6800,
                 "price_high": 27000,
                 "currency": "AUD",
@@ -14057,19 +14067,19 @@
                 "vendor": "1st Garden",
                 "url": "https://1st.garden/",
                 "host": "1st.garden",
-                "metadata_fetched_at": "2026-12-07T13:06:40.381737+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.881257+00:00"
               },
               {
                 "vendor": "Monokei",
                 "url": "https://monokei.co/",
                 "host": "monokei.co",
-                "metadata_fetched_at": "2026-12-07T13:06:40.381766+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.881274+00:00"
               },
               {
                 "vendor": "Y-CP Keyboard Sleeve",
                 "url": "https://ycpkeyboards.id/",
                 "host": "ycpkeyboards.id",
-                "metadata_fetched_at": "2026-12-07T13:06:40.381787+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:50.881285+00:00"
               }
             ],
             "related_threads": [
@@ -14407,7 +14417,7 @@
                 "vendor": "https://omnitype.com/products/enso-e",
                 "url": "https://omnitype.com/products/enso-e",
                 "host": "omnitype.com",
-                "metadata_fetched_at": "2026-12-07T13:06:40.581483+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:50.994272+00:00",
                 "price_low": 44999,
                 "price_high": 51999,
                 "available": false
@@ -14416,7 +14426,7 @@
                 "vendor": "https://omnitype.com/products/enso-e-titan-edition",
                 "url": "https://omnitype.com/products/enso-e-titan-edition",
                 "host": "omnitype.com",
-                "metadata_fetched_at": "2026-12-07T13:06:41.612695+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.127619+00:00",
                 "price_low": 154999,
                 "available": false
               }
@@ -14543,7 +14553,7 @@
                 "vendor": "JOIN THE GB HERE",
                 "url": "https://koboisshi.com",
                 "host": "koboisshi.com",
-                "metadata_fetched_at": "2026-12-07T13:06:41.612837+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:52.127681+00:00"
               }
             ]
           },
@@ -14599,7 +14609,7 @@
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/products/swg-neowell-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:41.765648+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.223430+00:00",
                 "price_low": 1500,
                 "price_high": 6900,
                 "available": true
@@ -14608,7 +14618,7 @@
                 "vendor": "Unikey",
                 "url": "https://unikeyboards.com/products/swg-neowell-abs-double-shot-keycap-set",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:41.934176+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.320869+00:00",
                 "price_low": 1200,
                 "price_high": 6500,
                 "available": true
@@ -14617,7 +14627,7 @@
                 "vendor": "Monacokey",
                 "url": "https://monacokeys.de/products/swg-neowell-cherry-profile-abs-double-shot-keycap-set",
                 "host": "monacokeys.de",
-                "metadata_fetched_at": "2026-12-07T13:06:42.101641+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.424106+00:00",
                 "price_low": 1300,
                 "price_high": 7500,
                 "available": true
@@ -14626,7 +14636,7 @@
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/products/group-buy-swg-neowell",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:42.257744+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.565754+00:00",
                 "price_low": 917,
                 "price_high": 5000,
                 "currency": "GBP",
@@ -14636,7 +14646,7 @@
                 "vendor": "Toro Studios",
                 "url": "https://torokeeb.store/products/gb-swg-neowell",
                 "host": "torokeeb.store",
-                "metadata_fetched_at": "2026-12-07T13:06:42.440494+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.658510+00:00",
                 "price_low": 2000,
                 "price_high": 11000,
                 "currency": "EUR",
@@ -14646,7 +14656,7 @@
                 "vendor": "SwagKeys",
                 "url": "https://swagkeys.com/products/group-buy-swg-neowell",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:42.581870+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.754397+00:00",
                 "price_low": 1200,
                 "price_high": 6500,
                 "available": true
@@ -14655,7 +14665,7 @@
                 "vendor": "KTechs",
                 "url": "https://ktechs.store/products/swg-neowell",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:42.726725+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:52.858967+00:00",
                 "price_low": 1950,
                 "price_high": 9000,
                 "currency": "SGD",
@@ -14665,7 +14675,7 @@
                 "vendor": "Keycapepe",
                 "url": "https://keycapepe.com/products/group-buy-swg-neowell-abs-keycap-set",
                 "host": "keycapepe.com",
-                "metadata_fetched_at": "2026-12-07T13:06:42.928286+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:53.091160+00:00",
                 "price_low": 45000,
                 "price_high": 220000,
                 "available": false
@@ -14727,31 +14737,31 @@
                 "vendor": "GEONWORKS",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:42.928356+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.091235+00:00"
               },
               {
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:42.928382+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.091256+00:00"
               },
               {
                 "vendor": "Aiglatson Studio",
                 "url": "https://aiglatsonstudio.com/",
                 "host": "aiglatsonstudio.com",
-                "metadata_fetched_at": "2026-12-07T13:06:42.928401+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.091269+00:00"
               },
               {
                 "vendor": "Ktechs",
                 "url": "https://ktechs.store/",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:42.928419+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.091281+00:00"
               },
               {
                 "vendor": "QwertyQop",
                 "url": "https://qwertyqop.com/",
                 "host": "qwertyqop.com",
-                "metadata_fetched_at": "2026-12-07T13:06:42.928436+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.091291+00:00"
               }
             ],
             "designer": "your"
@@ -14823,13 +14833,13 @@
                 "vendor": "https://unikeyboards.com/products/bsun-usagi-537-linear-switch-factory-lubed-10pcs?srsltid=AfmBOooB0P-QJyHHWmApHn0nlVXOV-nx7qMdf1Iqvdr2BdlEwgmMvJWz",
                 "url": "https://unikeyboards.com/products/bsun-usagi-537-linear-switch-factory-lubed-10pcs?srsltid=AfmBOooB0P-QJyHHWmApHn0nlVXOV-nx7qMdf1Iqvdr2BdlEwgmMvJWz",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.057783+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.469102+00:00"
               },
               {
                 "vendor": "https://unikeyboards.com/collections/keygeek-switch?srsltid=AfmBOoq69TufydlixpJvHw8Zb7wCKP8VapLmA4XTPQjZKeWyvRmOL_zK",
                 "url": "https://unikeyboards.com/collections/keygeek-switch?srsltid=AfmBOoq69TufydlixpJvHw8Zb7wCKP8VapLmA4XTPQjZKeWyvRmOL_zK",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.057849+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.469161+00:00"
               }
             ]
           },
@@ -14942,13 +14952,13 @@
                 "vendor": "【Dyad proto typing test】",
                 "url": "https://www.bilibili.com/video/BV1hXwBzEEBx/?share_source=copy_web&vd_source=7c43928d664d70363a5c3f7fe483e4b5",
                 "host": "www.bilibili.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.057873+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.469177+00:00"
               },
               {
                 "vendor": "keyspensory",
                 "url": "https://keyspensory.store",
                 "host": "keyspensory.store",
-                "metadata_fetched_at": "2026-12-07T13:06:43.057888+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.469186+00:00"
               }
             ]
           },
@@ -15175,7 +15185,7 @@
                 "vendor": "CannonKeys",
                 "url": "https://cannonkeys.com/products/dcs-handarbeit?variant=44527881125999",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.207721+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:53.567475+00:00",
                 "price_low": 800,
                 "price_high": 11500,
                 "currency": "USD",
@@ -15185,13 +15195,13 @@
                 "vendor": "OBLOTZKY",
                 "url": "https://oblotzky.industries//",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:43.207762+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:53.567565+00:00"
               },
               {
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/products/group-buy-dcs-handarbeit",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:43.355985+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:53.659615+00:00",
                 "price_low": 583,
                 "price_high": 9083,
                 "currency": "GBP",
@@ -15201,7 +15211,7 @@
                 "vendor": "Ktechs",
                 "url": "https://ktechs.store/products/dcs-handarbeit?variant=47901267689702",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:43.795366+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:54.041606+00:00",
                 "price_low": 1150,
                 "price_high": 17150,
                 "currency": "SGD",
@@ -15211,7 +15221,7 @@
                 "vendor": "GEONWORKS",
                 "url": "https://geon.works/products/group-buy-dcs-handarbeit",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933247+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:54.142695+00:00",
                 "price_low": 800,
                 "price_high": 12000,
                 "currency": "USD",
@@ -15397,31 +15407,31 @@
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933393+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.142910+00:00"
               },
               {
                 "vendor": "KEYGEM",
                 "url": "https://keygem.com/",
                 "host": "keygem.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933427+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.142946+00:00"
               },
               {
                 "vendor": "Switchkeys",
                 "url": "https://www.switchkeys.com.au/",
                 "host": "www.switchkeys.com.au",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933450+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.142959+00:00"
               },
               {
                 "vendor": "KBDFANS",
                 "url": "https://kbdfans.com/",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933470+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.142967+00:00"
               },
               {
                 "vendor": "mecha.store",
                 "url": "https://mecha.store/",
                 "host": "mecha.store",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933488+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.142975+00:00"
               }
             ]
           },
@@ -15469,7 +15479,7 @@
                 "vendor": "https://unikeyboards.com/",
                 "url": "https://unikeyboards.com/",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933536+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.142983+00:00"
               }
             ],
             "designer": "the"
@@ -15536,37 +15546,37 @@
                 "vendor": "Project Keyboard",
                 "url": "https://store.projectkeyboard.com/",
                 "host": "store.projectkeyboard.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933580+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.143001+00:00"
               },
               {
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca//",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933613+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.143010+00:00"
               },
               {
                 "vendor": "Oblotzky Industries",
                 "url": "https://oblotzky.industries/",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933632+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.143017+00:00"
               },
               {
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/iLumkb",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933651+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.143025+00:00"
               },
               {
                 "vendor": "Daily Clack",
                 "url": "https://dailyclack.com/",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:43.933669+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.143031+00:00"
               },
               {
                 "vendor": "Space Cables",
                 "url": "https://spaceholdings.net/collections/live-sales/products/noire-cable",
                 "host": "spaceholdings.net",
-                "metadata_fetched_at": "2026-12-07T13:06:43.974209+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.162304+00:00"
               }
             ]
           },
@@ -15808,25 +15818,25 @@
                 "vendor": "US - Mechs & Co.",
                 "url": "https://mechsandco.com/collections/current-group-buys/products/gb-mw-stone-age",
                 "host": "mechsandco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:44.047808+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.225205+00:00"
               },
               {
                 "vendor": "CA - KanataKeys",
                 "url": "https://kanatakeys.co/products/milkyway-stone-age",
                 "host": "kanatakeys.co",
-                "metadata_fetched_at": "2026-12-07T13:06:44.230791+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.367194+00:00"
               },
               {
                 "vendor": "EU - mykeyboard.eu",
                 "url": "https://mykeyboard.eu/catalogue/category/group-buys/keycaps/mw-stone-age_708/",
                 "host": "mykeyboard.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:44.230882+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.367306+00:00"
               },
               {
                 "vendor": "UK - Proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-mw-stone-age",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:44.410033+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:54.825768+00:00",
                 "price_low": 1667,
                 "price_high": 7500,
                 "currency": "GBP",
@@ -15836,19 +15846,19 @@
                 "vendor": "SEA - iLumkb",
                 "url": "https://ilumkb.com/collections/live/products/mw-stone-age?variant=39879623901266",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:44.556771+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:54.925164+00:00"
               },
               {
                 "vendor": "KR - KLC",
                 "url": "https://klc-playground.com/products/gb-mw-stone-age",
                 "host": "klc-playground.com",
-                "metadata_fetched_at": "2026-12-07T13:06:44.690176+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.021117+00:00"
               },
               {
                 "vendor": "OCE - DailyClack",
                 "url": "https://dailyclack.com/collections/group-buy-keycaps/products/mw-stone-age",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:44.845854+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:55.141971+00:00",
                 "price_low": 3200,
                 "price_high": 12600,
                 "currency": "AUD",
@@ -15858,31 +15868,31 @@
                 "vendor": "MX - Rheset",
                 "url": "https://rheset.mx/product/mw-stone-age-group-buy/",
                 "host": "rheset.mx",
-                "metadata_fetched_at": "2026-12-07T13:06:44.845903+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.142031+00:00"
               },
               {
                 "vendor": "Worldwide - zFrontier",
                 "url": "https://en.zfrontier.com/products/mw-stone-age",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:45.000849+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.250503+00:00"
               },
               {
                 "vendor": "QwertyKeys",
                 "url": "https://www.qwertykeys.com/",
                 "host": "www.qwertykeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:45.001684+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.250557+00:00"
               },
               {
                 "vendor": "Accurate GB time in your region",
                 "url": "https://everytimezone.com/s/8702ece1",
                 "host": "everytimezone.com",
-                "metadata_fetched_at": "2026-12-07T13:06:45.001725+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.250569+00:00"
               },
               {
                 "vendor": "Sales Information",
                 "url": "https://mars-universe.notion.site/QK65-Stone-Age-Edition-Sale-Info-7be69600ef604d2b89c5e2ce2423b827",
                 "host": "mars-universe.notion.site",
-                "metadata_fetched_at": "2026-12-07T13:06:45.001747+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.250578+00:00"
               }
             ],
             "starts_at": "2027-04-09",
@@ -15960,13 +15970,13 @@
                 "vendor": "MelonBred Keyboards",
                 "url": "https://shop.melonbred.dev/products/mb-44-v2-keyboard-kit",
                 "host": "shop.melonbred.dev",
-                "metadata_fetched_at": "2026-12-07T13:06:45.092767+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.348419+00:00"
               },
               {
                 "vendor": "Yushakobo",
                 "url": "https://shop.yushakobo.jp/products/11291",
                 "host": "shop.yushakobo.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:45.244008+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:55.446391+00:00",
                 "price_low": 550000,
                 "price_high": 5500000,
                 "currency": "JPY",
@@ -15976,7 +15986,7 @@
                 "vendor": "Keeb.Supply",
                 "url": "https://keeb.supply/products/mb-44-v2",
                 "host": "keeb.supply",
-                "metadata_fetched_at": "2026-12-07T13:06:45.807522+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.996069+00:00"
               }
             ],
             "related_threads": [
@@ -16216,31 +16226,31 @@
                 "vendor": "updates",
                 "url": "https://omnitype.com/blogs/timelines/gmk-thinkcaps",
                 "host": "omnitype.com",
-                "metadata_fetched_at": "2026-12-07T13:06:45.807677+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.996372+00:00"
               },
               {
                 "vendor": "Dixie Mech",
                 "url": "https://dixiemech.store/collections/gmk-thinkcaps",
                 "host": "dixiemech.store",
-                "metadata_fetched_at": "2026-12-07T13:06:45.807711+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.996401+00:00"
               },
               {
                 "vendor": "CandyKeys",
                 "url": "https://candykeys.com/group-buys/ThinkCaps",
                 "host": "candykeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:45.807736+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:55.996413+00:00"
               },
               {
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/products/gmk-thinkcaps",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:45.975491+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.091701+00:00"
               },
               {
                 "vendor": "Daily Clack",
                 "url": "https://dailyclack.com/collections/group-buys/products/gmk-thinkcaps",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.114311+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:56.202477+00:00",
                 "price_low": 3499,
                 "price_high": 25000,
                 "currency": "AUD",
@@ -16250,25 +16260,25 @@
                 "vendor": "zFrontier (EN)",
                 "url": "https://en.zfrontier.com/collections/gmk/products/gmk-thinkcaps",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.276700+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.314252+00:00"
               },
               {
                 "vendor": "zFrontier (CN)",
                 "url": "https://www.zfrontier.com/app/mch/BpV267ZGQqxl",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.276759+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.314311+00:00"
               },
               {
                 "vendor": "IlumKB",
                 "url": "https://ilumkb.com/products/gb-gmk-thinkcaps",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.415551+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.407567+00:00"
               },
               {
                 "vendor": "ThinkPad",
                 "url": "http://www.thinkwiki.org/wiki/ThinkPad_History",
                 "host": "www.thinkwiki.org",
-                "metadata_fetched_at": "2026-12-07T13:06:46.415611+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.407626+00:00"
               }
             ],
             "related_threads": [
@@ -16339,13 +16349,13 @@
                 "vendor": "DCS Good Morning",
                 "url": "https://www.basilkeys.com/dcs-good-morning",
                 "host": "www.basilkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.415625+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.407643+00:00"
               },
               {
                 "vendor": "Buy from Yushakobo here",
                 "url": "https://shop.yushakobo.jp/products/11918?srsltid=AfmBOor_6STY9CEzv-wzyst8TUkbrZZXyd6j-D8TnCVtXTF8if3N-RA4",
                 "host": "shop.yushakobo.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559660+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:56.511534+00:00",
                 "price_low": 22000,
                 "price_high": 2200000,
                 "currency": "JPY",
@@ -16355,7 +16365,7 @@
                 "vendor": "Buy from TypistClub here",
                 "url": "https://item.taobao.com/item.htm?ft=t&id=1019884573957&spm=a21dvs.23580594.0.0.6ffb645eIlGxvH",
                 "host": "item.taobao.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559719+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511596+00:00"
               }
             ],
             "status": "ended"
@@ -16417,67 +16427,67 @@
                 "vendor": "DeltaKeyCo",
                 "url": "https://deltakeyco.com/",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559767+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511616+00:00"
               },
               {
                 "vendor": "Monacokeys",
                 "url": "https://monacokeys.de/",
                 "host": "monacokeys.de",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559784+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511627+00:00"
               },
               {
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559797+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511636+00:00"
               },
               {
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559810+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511644+00:00"
               },
               {
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com/",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559823+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511652+00:00"
               },
               {
                 "vendor": "Zfrontier",
                 "url": "https://www.zfrontier.com/",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559835+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511659+00:00"
               },
               {
                 "vendor": "Geon",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559848+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511666+00:00"
               },
               {
                 "vendor": "Ktechs.store",
                 "url": "https://ktechs.store/",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559861+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511674+00:00"
               },
               {
                 "vendor": "Unikeys",
                 "url": "https://unikeyboards.com/",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559875+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511681+00:00"
               },
               {
                 "vendor": "Keykobo",
                 "url": "https://www.keykobo.com/",
                 "host": "www.keykobo.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559888+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511696+00:00"
               },
               {
                 "vendor": "Khor",
                 "url": "https://khor.store/",
                 "host": "khor.store",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559900+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511707+00:00"
               }
             ],
             "status": "ended"
@@ -17282,13 +17292,13 @@
                 "vendor": "https://www.kickstarter.com/projects/taikohub/taiko-01-keyboard",
                 "url": "https://www.kickstarter.com/projects/taikohub/taiko-01-keyboard",
                 "host": "www.kickstarter.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.559996+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511788+00:00"
               },
               {
                 "vendor": "https://taiko.taikohub.com",
                 "url": "https://taiko.taikohub.com",
                 "host": "taiko.taikohub.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.560025+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:56.511799+00:00"
               }
             ],
             "status": "live",
@@ -17344,7 +17354,7 @@
                 "vendor": "Divinikey",
                 "url": "https://divinikey.com/products/gmk-cyl-gonzales-keycaps",
                 "host": "divinikey.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.707650+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:56.613907+00:00",
                 "price_low": 3500,
                 "price_high": 15000,
                 "available": true
@@ -17353,7 +17363,7 @@
                 "vendor": "KBDfans",
                 "url": "https://kbdfans.com/collections/group-buy-live/products/gmk-cyl-gonzales",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:46.864641+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:56.709089+00:00",
                 "price_low": 3300,
                 "price_high": 28100,
                 "currency": "USD",
@@ -17363,7 +17373,7 @@
                 "vendor": "proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-gmk-cyl-gonzales",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:47.012295+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:56.816211+00:00",
                 "price_low": 2250,
                 "price_high": 10250,
                 "currency": "GBP",
@@ -17373,7 +17383,7 @@
                 "vendor": "eloquentclicks",
                 "url": "https://eloquentclicks.com/products/gmk-cyl-gonzales-keycaps",
                 "host": "eloquentclicks.com",
-                "metadata_fetched_at": "2026-12-07T13:06:47.165577+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:56.977559+00:00",
                 "price_low": 2900,
                 "price_high": 13500,
                 "available": false
@@ -17382,7 +17392,7 @@
                 "vendor": "Deskhero",
                 "url": "https://www.deskhero.ca/products/gmk-cyl-gonzales-keycaps",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:47.333836+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:57.233583+00:00",
                 "price_low": 5400,
                 "price_high": 23400,
                 "currency": "CAD",
@@ -17392,13 +17402,13 @@
                 "vendor": "Ktechs",
                 "url": "https://ktechs.store/products/gmk-gonzales",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:47.460313+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.330988+00:00"
               },
               {
                 "vendor": "Switchkeys",
                 "url": "https://www.switchkeys.com.au/products/gmk-cyl-gonzales-group-buy",
                 "host": "www.switchkeys.com.au",
-                "metadata_fetched_at": "2026-12-07T13:06:47.598292+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:57.429541+00:00",
                 "price_low": 3500,
                 "price_high": 21000,
                 "available": true
@@ -17407,7 +17417,7 @@
                 "vendor": "Swagkeys",
                 "url": "https://swagkeys.com/products/group-buy-gmk-gonzales?_pos=1&_psq=gmk+gon&_ss=e&_v=1.0",
                 "host": "swagkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:47.736301+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.530660+00:00"
               }
             ],
             "starts_at": "2026-05-04",
@@ -17499,13 +17509,13 @@
                 "vendor": "Rukia's Build VOD",
                 "url": "https://m.twitch.tv/videos/2790746571",
                 "host": "m.twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:47.736385+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.530751+00:00"
               },
               {
                 "vendor": "Twitch",
                 "url": "https://twitch.tv/godsson-designs",
                 "host": "twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:47.736452+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.530767+00:00"
               }
             ]
           },
@@ -17669,13 +17679,13 @@
                 "vendor": "NovelKeys",
                 "url": "https://novelkeys.com/products/dcs-mudbeam-keycapst",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:47.873685+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.633820+00:00"
               },
               {
                 "vendor": "KBDFans",
                 "url": "https://kbdfans.com/products/dcs-mudbeam",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.016616+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:57.729208+00:00",
                 "price_low": 17500,
                 "currency": "USD",
                 "available": false
@@ -17684,7 +17694,7 @@
                 "vendor": "Proto[Typist]",
                 "url": "https://prototypist.net/products/group-buy-dcs-mudbeam",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:48.151967+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:57.829530+00:00",
                 "price_low": 11000,
                 "currency": "GBP",
                 "available": false
@@ -17693,7 +17703,7 @@
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/products/group-buy-dcs-mudbeam/",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299853+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:57.931308+00:00",
                 "price_low": 20500,
                 "currency": "SGD",
                 "available": false
@@ -17702,7 +17712,7 @@
                 "vendor": "Oblotzky",
                 "url": "https://oblotzky.industries/",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299899+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931380+00:00"
               }
             ],
             "starts_at": "2026-06-17",
@@ -18089,31 +18099,31 @@
                 "vendor": "Example 1",
                 "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MLA22J?wid=1144&hei=1144&fmt=jpeg&qlt=95&op_usm=0.5%2C0.5&.v=1496943883242",
                 "host": "store.storeimages.cdn-apple.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299952+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931450+00:00"
               },
               {
                 "vendor": "Example 2",
                 "url": "https://qph.fs.quoracdn.net/main-qimg-6643b9868c6b9e8dee790a72448664e9-c",
                 "host": "qph.fs.quoracdn.net",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299966+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931463+00:00"
               },
               {
                 "vendor": "Example 3",
                 "url": "http://s3.amazonaws.com/dotclue.org/kybard.jpg",
                 "host": "s3.amazonaws.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299974+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931473+00:00"
               },
               {
                 "vendor": "Example 4",
                 "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MRMH2J?wid=2000&hei=2000&fmt=jpeg&qlt=95&op_usm=0.5,0.5&.v=1520717502224",
                 "host": "store.storeimages.cdn-apple.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299983+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931482+00:00"
               },
               {
                 "vendor": "https://www.zeuscables.store/masterpiece",
                 "url": "https://www.zeuscables.store/masterpiece",
                 "host": "www.zeuscables.store",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299990+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931490+00:00"
               }
             ],
             "related_threads": [
@@ -18176,73 +18186,73 @@
                 "vendor": "www.empty.technology",
                 "url": "http://www.empty.technology",
                 "host": "www.empty.technology",
-                "metadata_fetched_at": "2026-12-07T13:06:48.299998+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931499+00:00"
               },
               {
                 "vendor": "NovelKeys",
                 "url": "https://novelkeys.com/",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300022+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931507+00:00"
               },
               {
                 "vendor": "Dangkeebs",
                 "url": "https://dangkeebs.com/",
                 "host": "dangkeebs.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300042+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931514+00:00"
               },
               {
                 "vendor": "Yushakobo",
                 "url": "https://shop.yushakobo.jp/en",
                 "host": "shop.yushakobo.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300080+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931522+00:00"
               },
               {
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300108+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931529+00:00"
               },
               {
                 "vendor": "DeskHeroCA",
                 "url": "https://www.deskhero.ca/",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300115+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931536+00:00"
               },
               {
                 "vendor": "UniKeys",
                 "url": "https://unikeyboards.com/",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300122+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931542+00:00"
               },
               {
                 "vendor": "EloquentClicks",
                 "url": "https://eloquentclicks.com/",
                 "host": "eloquentclicks.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300129+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931549+00:00"
               },
               {
                 "vendor": "KeyGem",
                 "url": "https://keygem.com/",
                 "host": "keygem.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300137+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931556+00:00"
               },
               {
                 "vendor": "ZFrontier",
                 "url": "https://en.zfrontier.com/",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300144+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931563+00:00"
               },
               {
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300151+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931570+00:00"
               },
               {
                 "vendor": "Cafege",
                 "url": "https://cafege.com.au/",
                 "host": "cafege.com.au",
-                "metadata_fetched_at": "2026-12-07T13:06:48.300158+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:57.931577+00:00"
               }
             ],
             "price_low": 29900,
@@ -18332,7 +18342,7 @@
                 "vendor": "Bowl Keyboards",
                 "url": "https://bowlkeyboards.com/products/gb-dcs-vintage-motorsport",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:48.428314+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:58.029566+00:00",
                 "price_low": 1900,
                 "price_high": 9200,
                 "currency": "USD",
@@ -18342,7 +18352,7 @@
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/products/group-buy-dcs-vintage-motorsport",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:49.245806+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:58.991497+00:00",
                 "price_low": 2167,
                 "price_high": 8667,
                 "currency": "GBP",
@@ -18352,7 +18362,7 @@
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com/products/dcs-vintage-motorsport-keycaps",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.390482+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:59.102035+00:00",
                 "price_low": 2500,
                 "price_high": 10000,
                 "available": true
@@ -18361,13 +18371,13 @@
                 "vendor": "Geon works",
                 "url": "https://geonworks.kr/surl/P/654",
                 "host": "geonworks.kr",
-                "metadata_fetched_at": "2026-12-07T13:06:49.390546+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.102095+00:00"
               },
               {
                 "vendor": "KTechs",
                 "url": "https://ktechs.store/products/dcs-vintage-motorsport",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:49.532362+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:59.201951+00:00",
                 "price_low": 3770,
                 "price_high": 12610,
                 "currency": "SGD",
@@ -18377,7 +18387,7 @@
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com/products/dcs-vintage-motorsport",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.696502+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:59.295309+00:00",
                 "price_low": 4500,
                 "price_high": 17500,
                 "currency": "AUD",
@@ -18488,7 +18498,7 @@
                 "vendor": "https://sensy.click/",
                 "url": "https://sensy.click/",
                 "host": "sensy.click",
-                "metadata_fetched_at": "2026-12-07T13:06:49.696568+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.295371+00:00"
               }
             ],
             "designer": "SENSY"
@@ -18546,7 +18556,7 @@
                 "vendor": "https://unikeyboards.com/products/pixtendo-pixel-67-wireless-keyboard-pre-order",
                 "url": "https://unikeyboards.com/products/pixtendo-pixel-67-wireless-keyboard-pre-order",
                 "host": "unikeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859175+00:00",
+                "metadata_fetched_at": "2026-12-08T13:07:59.391267+00:00",
                 "price_low": 14900,
                 "price_high": 18900,
                 "available": true
@@ -18838,43 +18848,43 @@
                 "vendor": "here.",
                 "url": "https://www.gulfoilltd.com/gulf-livery",
                 "host": "www.gulfoilltd.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859225+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391422+00:00"
               },
               {
                 "vendor": "Bowl Keyboards",
                 "url": "https://bowlkeyboards.com/",
                 "host": "bowlkeyboards.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859236+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391445+00:00"
               },
               {
                 "vendor": "ProtoTypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859244+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391455+00:00"
               },
               {
                 "vendor": "Delta Key Co.",
                 "url": "https://deltakeyco.com/",
                 "host": "deltakeyco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859252+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391463+00:00"
               },
               {
                 "vendor": "Geon works",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859261+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391471+00:00"
               },
               {
                 "vendor": "KTechs",
                 "url": "https://ktechs.store/",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859268+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391478+00:00"
               },
               {
                 "vendor": "KeebzNCables",
                 "url": "https://www.keebzncables.com/",
                 "host": "www.keebzncables.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859275+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391485+00:00"
               }
             ],
             "designer": "Geon works"
@@ -19396,73 +19406,73 @@
                 "vendor": "Oblotzky (Lead)",
                 "url": "https://oblotzky.industries/",
                 "host": "oblotzky.industries",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859324+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391516+00:00"
               },
               {
                 "vendor": "Prototypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859332+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391525+00:00"
               },
               {
                 "vendor": "NovelKeys",
                 "url": "https://novelkeys.com/",
                 "host": "novelkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859339+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391532+00:00"
               },
               {
                 "vendor": "DeskHero",
                 "url": "https://www.deskhero.ca/",
                 "host": "www.deskhero.ca",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859346+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391539+00:00"
               },
               {
                 "vendor": "Geonworks",
                 "url": "https://geon.works/",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859353+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391546+00:00"
               },
               {
                 "vendor": "KBDFans",
                 "url": "https://kbdfans.com/",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859360+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391553+00:00"
               },
               {
                 "vendor": "Yushakobo",
                 "url": "https://shop.yushakobo.jp/en",
                 "host": "shop.yushakobo.jp",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859367+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391561+00:00"
               },
               {
                 "vendor": "SwitchKeys",
                 "url": "https://www.switchkeys.com.au/",
                 "host": "www.switchkeys.com.au",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859374+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391568+00:00"
               },
               {
                 "vendor": "iLumkb",
                 "url": "https://ilumkb.com/",
                 "host": "ilumkb.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859381+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391603+00:00"
               },
               {
                 "vendor": "NeoMacro",
                 "url": "https://neomacro.in/",
                 "host": "neomacro.in",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859388+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391613+00:00"
               },
               {
                 "vendor": "Rationalkeys",
                 "url": "https://rationalkeys.com.tr/",
                 "host": "rationalkeys.com.tr",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859395+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391620+00:00"
               },
               {
                 "vendor": "https://nopunin10did.com/gmk-prussian-blue/",
                 "url": "https://nopunin10did.com/gmk-prussian-blue/",
                 "host": "nopunin10did.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859411+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391643+00:00"
               }
             ],
             "vendor_regions": [
@@ -19599,13 +19609,13 @@
                 "vendor": "WEBSITE",
                 "url": "https://www.captain-sterling.com/dinojungle",
                 "host": "www.captain-sterling.com",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859420+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391654+00:00"
               },
               {
                 "vendor": "Twitch",
                 "url": "https://www.twitch.tv/thecaptainsterling",
                 "host": "www.twitch.tv",
-                "metadata_fetched_at": "2026-12-07T13:06:49.859428+00:00"
+                "metadata_fetched_at": "2026-12-08T13:07:59.391661+00:00"
               }
             ],
             "designer": "the"
@@ -19661,7 +19671,7 @@
                 "vendor": "https://ktechs.store/products/rf-8x",
                 "url": "https://ktechs.store/products/rf-8x",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:50.630427+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:00.354345+00:00",
                 "price_low": 45500,
                 "price_high": 46800,
                 "currency": "SGD",
@@ -19671,7 +19681,7 @@
                 "vendor": "https://torokeeb.store/products/rf-8x-housings",
                 "url": "https://torokeeb.store/products/rf-8x-housings",
                 "host": "torokeeb.store",
-                "metadata_fetched_at": "2026-12-07T13:06:50.777507+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:00.459345+00:00",
                 "price_low": 54000,
                 "price_high": 55500,
                 "currency": "EUR",
@@ -19681,13 +19691,13 @@
                 "vendor": "https://omnitype.com/collections/rf-8x",
                 "url": "https://omnitype.com/collections/rf-8x",
                 "host": "omnitype.com",
-                "metadata_fetched_at": "2026-12-07T13:06:50.777594+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:00.459429+00:00"
               },
               {
                 "vendor": "https://coffeekeys.eu/en/collections/group-buys/products/rf-8x-keyboard-kit-eng",
                 "url": "https://coffeekeys.eu/en/collections/group-buys/products/rf-8x-keyboard-kit-eng",
                 "host": "coffeekeys.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:50.950695+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:00.554233+00:00",
                 "price_low": 31000,
                 "price_high": 32000,
                 "available": false
@@ -19696,13 +19706,13 @@
                 "vendor": "https://geon.works/collections/rf-8x",
                 "url": "https://geon.works/collections/rf-8x",
                 "host": "geon.works",
-                "metadata_fetched_at": "2026-12-07T13:06:50.950735+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:00.554319+00:00"
               },
               {
                 "vendor": "https://prototypist.net/products/group-buy-rf-8x-keyboard-kit",
                 "url": "https://prototypist.net/products/group-buy-rf-8x-keyboard-kit",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:51.109791+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:00.660094+00:00",
                 "price_low": 26417,
                 "price_high": 27167,
                 "currency": "GBP",
@@ -19712,7 +19722,7 @@
                 "vendor": "https://kbdfans.com/products/rf-8x",
                 "url": "https://kbdfans.com/products/rf-8x",
                 "host": "kbdfans.com",
-                "metadata_fetched_at": "2026-12-07T13:06:51.276549+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:00.757683+00:00",
                 "price_low": 35000,
                 "price_high": 36000,
                 "currency": "USD",
@@ -19722,7 +19732,7 @@
                 "vendor": "https://mokbstore.com/gb-rf-8x-keyboard-case",
                 "url": "https://mokbstore.com/gb-rf-8x-keyboard-case",
                 "host": "mokbstore.com",
-                "metadata_fetched_at": "2026-12-07T13:06:51.276598+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:00.757743+00:00"
               }
             ],
             "price_low": 4000,
@@ -20592,25 +20602,25 @@
                 "vendor": "Mechs & Co",
                 "url": "https://mechsandco.com/products/gb-gmk-iconographic",
                 "host": "mechsandco.com",
-                "metadata_fetched_at": "2026-12-07T13:06:51.302506+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:00.782748+00:00"
               },
               {
                 "vendor": "MyKeyboard",
                 "url": "https://mykeyboard.eu/catalogue/category/group-buys/gmk-iconographic_394/",
                 "host": "mykeyboard.eu",
-                "metadata_fetched_at": "2026-12-07T13:06:51.302587+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:00.782819+00:00"
               },
               {
                 "vendor": "Dailyclack",
                 "url": "https://dailyclack.com/products/gmk-iconographic/",
                 "host": "dailyclack.com",
-                "metadata_fetched_at": "2026-12-07T13:06:51.449871+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:00.875931+00:00"
               },
               {
                 "vendor": "Monokei",
                 "url": "https://monokei.co/collections/current/products/gmk-iconographic/",
                 "host": "monokei.co",
-                "metadata_fetched_at": "2026-12-07T13:06:51.591392+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:01.085952+00:00"
               },
               {
                 "vendor": "Deskhero",
@@ -20619,20 +20629,20 @@
                 "price_low": 3300,
                 "price_high": 19100,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:51.764960+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:01.190677+00:00",
                 "currency": "CAD"
               },
               {
                 "vendor": "Zfrontier EN",
                 "url": "https://en.zfrontier.com/products/gmk-iconographic",
                 "host": "en.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:51.899404+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:01.285086+00:00"
               },
               {
                 "vendor": "Zfrontier CN",
                 "url": "https://www.zfrontier.com/app/mch/lZ2N9dv5Mr6l",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:51.899476+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:01.285147+00:00"
               }
             ]
           },
@@ -20686,19 +20696,19 @@
                 "vendor": "ktechs (lead)",
                 "url": "https://ktechs.store/",
                 "host": "ktechs.store",
-                "metadata_fetched_at": "2026-12-07T13:06:51.899489+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:01.285212+00:00"
               },
               {
                 "vendor": "prototypist",
                 "url": "https://prototypist.net/",
                 "host": "prototypist.net",
-                "metadata_fetched_at": "2026-12-07T13:06:51.899498+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:01.285224+00:00"
               },
               {
                 "vendor": "toro studios",
                 "url": "https://www.torokeeb.store/",
                 "host": "www.torokeeb.store",
-                "metadata_fetched_at": "2026-12-07T13:06:51.899505+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:01.285232+00:00"
               }
             ]
           },
@@ -20866,7 +20876,7 @@
                 "host": "saberkeebs.com",
                 "price_low": 11000,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:52.051814+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:01.390370+00:00",
                 "currency": "USD"
               },
               {
@@ -20875,14 +20885,14 @@
                 "host": "prototypist.net",
                 "price_low": 8833,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:52.182638+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:01.801259+00:00",
                 "currency": "GBP"
               },
               {
                 "vendor": "Keeb.Supply",
                 "url": "https://keeb.supply/products/dss-distortion-40s",
                 "host": "keeb.supply",
-                "metadata_fetched_at": "2026-12-07T13:06:52.492143+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:02.833133+00:00"
               },
               {
                 "vendor": "Keebz N Cables",
@@ -20890,7 +20900,7 @@
                 "host": "www.keebzncables.com",
                 "price_low": 17500,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:52.701626+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:02.932361+00:00",
                 "currency": "AUD"
               }
             ],
@@ -21000,7 +21010,7 @@
                 "vendor": "https://touhou-project.news/news/16738/",
                 "url": "https://touhou-project.news/news/16738/",
                 "host": "touhou-project.news",
-                "metadata_fetched_at": "2026-12-07T13:06:52.701669+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:02.932424+00:00"
               },
               {
                 "vendor": "CannonKeys",
@@ -21008,7 +21018,7 @@
                 "host": "cannonkeys.com",
                 "price_low": 9000,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:53.002402+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.041829+00:00",
                 "currency": "USD"
               },
               {
@@ -21017,20 +21027,20 @@
                 "host": "shop.yushakobo.jp",
                 "price_low": 1408000,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:53.156660+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.141933+00:00",
                 "currency": "JPY"
               },
               {
                 "vendor": "zFrontier",
                 "url": "https://www.zfrontier.com/app/mch/BbdPaL80ZW8D",
                 "host": "www.zfrontier.com",
-                "metadata_fetched_at": "2026-12-07T13:06:53.156717+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:03.141993+00:00"
               },
               {
                 "vendor": "FAQ",
                 "url": "https://cannonkeys.com/pages/FAQs",
                 "host": "cannonkeys.com",
-                "metadata_fetched_at": "2026-12-07T13:06:53.156736+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:03.142009+00:00"
               }
             ],
             "photo_credit": "keima"
@@ -21114,7 +21124,7 @@
                 "price_low": 300,
                 "price_high": 10000,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:53.311289+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.239826+00:00",
                 "currency": "USD"
               },
               {
@@ -21124,7 +21134,7 @@
                 "price_low": 400,
                 "price_high": 13000,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:53.542527+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.410800+00:00",
                 "currency": "USD"
               },
               {
@@ -21134,14 +21144,14 @@
                 "price_low": 650,
                 "price_high": 14900,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:53.691820+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.503412+00:00",
                 "currency": "USD"
               },
               {
                 "vendor": "Typist Club",
                 "url": "https://item.taobao.com/item.htm?id=1046621159604&mi_id=0000Hxc0wLncnmKsmYKEpV0uoO23uP8Ch0_5cI9hsPpkfBI&spm=a21xtw.29178619.0.0&xxc=shop",
                 "host": "item.taobao.com",
-                "metadata_fetched_at": "2026-12-07T13:06:53.691920+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:03.503471+00:00"
               },
               {
                 "vendor": "Proto[Typist]",
@@ -21150,7 +21160,7 @@
                 "price_low": 417,
                 "price_high": 10667,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:53.842719+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.608770+00:00",
                 "currency": "GBP"
               },
               {
@@ -21160,7 +21170,7 @@
                 "price_low": 850,
                 "price_high": 15750,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:53.996757+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.725066+00:00",
                 "currency": "SGD"
               },
               {
@@ -21170,7 +21180,7 @@
                 "price_low": 536,
                 "price_high": 12976,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:54.142469+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:03.841248+00:00"
               }
             ]
           },
@@ -21261,7 +21271,7 @@
                 "price_low": 6500,
                 "price_high": 18500,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:54.347348+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:03.950109+00:00",
                 "currency": "USD"
               },
               {
@@ -21271,7 +21281,7 @@
                 "price_low": 2000,
                 "price_high": 10250,
                 "available": false,
-                "metadata_fetched_at": "2026-12-07T13:06:54.907223+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:04.744660+00:00",
                 "currency": "GBP"
               },
               {
@@ -21281,7 +21291,7 @@
                 "price_low": 3500,
                 "price_high": 13900,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:55.045368+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:04.840807+00:00",
                 "currency": "EUR"
               },
               {
@@ -21291,7 +21301,7 @@
                 "price_low": 2500,
                 "price_high": 13500,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:55.181576+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:04.939737+00:00",
                 "currency": "USD"
               },
               {
@@ -21301,7 +21311,7 @@
                 "price_low": 2500,
                 "price_high": 19500,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:55.334513+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:05.035865+00:00",
                 "currency": "USD"
               },
               {
@@ -21311,7 +21321,7 @@
                 "price_low": 3600,
                 "price_high": 18900,
                 "available": true,
-                "metadata_fetched_at": "2026-12-07T13:06:55.476820+00:00",
+                "metadata_fetched_at": "2026-12-08T13:08:05.128686+00:00",
                 "currency": "SGD"
               }
             ],
@@ -21372,7 +21382,7 @@
                 "vendor": "Moyu.studio",
                 "url": "https://moyustudio.world/",
                 "host": "moyustudio.world",
-                "metadata_fetched_at": "2026-12-07T13:06:55.477027+00:00"
+                "metadata_fetched_at": "2026-12-08T13:08:05.128743+00:00"
               }
             ]
           },

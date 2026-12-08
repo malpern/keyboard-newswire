@@ -64,42 +64,50 @@
           {
             "vendor": "Omnitype",
             "url": "https://omnitype.com/",
-            "host": "omnitype.com"
+            "host": "omnitype.com",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595182+00:00"
           },
           {
             "vendor": "Deskhero",
             "url": "https://www.deskhero.ca/",
-            "host": "www.deskhero.ca"
+            "host": "www.deskhero.ca",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595453+00:00"
           },
           {
             "vendor": "Oblotzky",
             "url": "https://oblotzky.industries/",
-            "host": "oblotzky.industries"
+            "host": "oblotzky.industries",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595460+00:00"
           },
           {
             "vendor": "KBDfans",
             "url": "https://kbdfans.com/",
-            "host": "kbdfans.com"
+            "host": "kbdfans.com",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595463+00:00"
           },
           {
             "vendor": "Geon",
             "url": "https://geon.works/",
-            "host": "geon.works"
+            "host": "geon.works",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595466+00:00"
           },
           {
             "vendor": "Yushakobo",
             "url": "https://shop.yushakobo.jp/",
-            "host": "shop.yushakobo.jp"
+            "host": "shop.yushakobo.jp",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595468+00:00"
           },
           {
             "vendor": "Prototypist",
             "url": "https://prototypist.net/",
-            "host": "prototypist.net"
+            "host": "prototypist.net",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595473+00:00"
           },
           {
             "vendor": "Keebz n Cables",
             "url": "https://www.keebzncables.com/",
-            "host": "www.keebzncables.com"
+            "host": "www.keebzncables.com",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595476+00:00"
           }
         ],
         "designer": "pre-ordering this set"
@@ -156,12 +164,14 @@
           {
             "vendor": "WEBSITE",
             "url": "https://www.captain-sterling.com/kkbgoldenoracle",
-            "host": "www.captain-sterling.com"
+            "host": "www.captain-sterling.com",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595480+00:00"
           },
           {
             "vendor": "Twitch",
             "url": "https://www.twitch.tv/thecaptainsterling",
-            "host": "www.twitch.tv"
+            "host": "www.twitch.tv",
+            "metadata_fetched_at": "2026-12-08T13:07:08.595483+00:00"
           }
         ],
         "designer": "the"
