@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 08 Dec 2026 13:08:05 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:14:39 +0000</lastBuildDate>
   <item>
     <title>Probabilistic home-row modifiers for QMK and Linux</title>
     <link>https://github.com/joe-butler-23/hrm-kernel</link>
@@ -17,6 +17,17 @@
     <category>Remapping &amp; Layouts</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>1 pts · 1 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Omnitype opens preorder for GMK Gorp keycaps</title>
+    <link>https://omnitype.com/products/gmk-gorp</link>
+    <guid isPermaLink="false">email-1a2543dfb96d86b5</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Group Buys &amp; Vendors</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
+    <description>Omnitype has opened preorders for the GMK Gorp keycap set, with the window closing on December 14, 2026. — ✉ Omnitype</description>
   </item>
   <item>
     <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
@@ -2125,16 +2136,6 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>4 pts · 1 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Quintile – keyboard N×M grid tiling for macOS</title>
-    <link>https://github.com/stefanopineda/quintile</link>
-    <guid isPermaLink="false">hn-48886236</guid>
-    <pubDate>Mon, 13 Jul 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>2 pts · 0 comments · Hacker News</description>
   </item>
 </channel>
 </rss>

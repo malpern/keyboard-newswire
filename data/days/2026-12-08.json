@@ -238,6 +238,30 @@
         "keycap-design",
         "mechanical-keyboard"
       ]
+    },
+    {
+      "id": "email-1a2543dfb96d86b5",
+      "title": "Omnitype opens preorder for GMK Gorp keycaps",
+      "url": "https://omnitype.com/products/gmk-gorp",
+      "discussion_url": "https://omnitype.com/products/gmk-gorp",
+      "source": "email",
+      "subreddit": null,
+      "via": "Omnitype",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Omnitype has opened preorders for the GMK Gorp keycap set, with the window closing on December 14, 2026.",
+      "sender": "Omnitype <help@omnitype.com>",
+      "topics": [
+        "keycaps-aesthetics",
+        "group-buys-vendors"
+      ],
+      "tags": [
+        "keycap-design",
+        "group-buy",
+        "vendor-practices"
+      ],
+      "image": "img/email-1a2543dfb96d86b5.jpg"
     }
   ]
 }
