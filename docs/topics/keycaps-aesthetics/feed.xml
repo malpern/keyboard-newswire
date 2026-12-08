@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/topics/keycaps-aesthetics/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Keycap sets and group buys, profile discussion, switches for sound/feel, lubing, foam, lighting, finishes, photographs of finished boards.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 08 Dec 2026 13:16:20 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:21:12 +0000</lastBuildDate>
   <item>
     <title>Omnitype opens preorder for GMK Gorp keycaps</title>
     <link>https://omnitype.com/products/gmk-gorp</link>
@@ -17,6 +17,17 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
     <description>Omnitype has opened preorders for the GMK Gorp keycap set, with the window closing on December 14, 2026. — ✉ Omnitype</description>
+  </item>
+  <item>
+    <title>Best-selling keyboard switches of November 2026</title>
+    <link>https://kbd.news/Best-selling-keyboard-switches-of-November-2026-2945.html</link>
+    <guid isPermaLink="false">kbdnews-2945</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Community</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>Here are November’s top mechanical switches, the community’s favorites based on vendor sales data. — KBD.news</description>
   </item>
   <item>
     <title>Womier WD75 HE review</title>
