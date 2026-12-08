@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/qmk/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Qmk.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 13:06:55 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:03:30 +0000</lastBuildDate>
+  <item>
+    <title>Probabilistic home-row modifiers for QMK and Linux</title>
+    <link>https://github.com/joe-butler-23/hrm-kernel</link>
+    <guid isPermaLink="false">hn-50799298</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>1 pts · 1 comments · Hacker News</description>
+  </item>
   <item>
     <title>Introducing the Lazy Dragon 64!</title>
     <link>https://reddit.com/r/MechanicalKeyboards/comments/1y7bw9z/introducing_the_lazy_dragon_64/</link>

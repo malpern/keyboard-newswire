@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 13:06:55 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:03:30 +0000</lastBuildDate>
+  <item>
+    <title>Probabilistic home-row modifiers for QMK and Linux</title>
+    <link>https://github.com/joe-butler-23/hrm-kernel</link>
+    <guid isPermaLink="false">hn-50799298</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>1 pts · 1 comments · Hacker News</description>
+  </item>
   <item>
     <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
     <link>https://reddit.com/r/olkb/comments/1ydvmaj/zmkoledbrightness_v04_smooth_oled_dimming_down_to/</link>
@@ -2124,17 +2135,6 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>2 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Dkuni</title>
-    <link>https://kbd.news/Dkuni-2887.html</link>
-    <guid isPermaLink="false">kbdnews-2887</guid>
-    <pubDate>Mon, 13 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Splits &amp; Ergo</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>A Sofle-inspired unibody split keyboard: Dkuni by darkhandz. — KBD.news</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "hn-50799298",
+      "title": "Probabilistic home-row modifiers for QMK and Linux",
+      "url": "https://github.com/joe-butler-23/hrm-kernel",
+      "discussion_url": "https://news.ycombinator.com/item?id=50799298",
+      "source": "hn",
+      "subreddit": null,
+      "score": 1,
+      "comments": 1,
+      "category": "evergreen",
+      "takeaway": "",
+      "topics": [
+        "firmware",
+        "remapping-layouts"
+      ],
+      "tags": [
+        "qmk",
+        "home-row-mods",
+        "linux-utilities",
+        "open-source"
+      ],
+      "image": "img/hn-50799298.jpg"
+    }
+  ]
+}
