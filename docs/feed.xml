@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 13:06:56 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:14:55 +0000</lastBuildDate>
+  <item>
+    <title>Mode Designs opens pre-orders for Sonnet FW26 colorways</title>
+    <link>https://modedesigns.com/products/sonnet</link>
+    <guid isPermaLink="false">email-1a256a738a030fb3</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
+    <description>Mode Designs has launched pre-orders for six new colorways of the Sonnet 75% mechanical keyboard, including Maroon, Blue Mushroom, and Black Walnut, with shipments scheduled for March. — ✉ Modedesigns</description>
+  </item>
   <item>
     <title>Probabilistic home-row modifiers for QMK and Linux</title>
     <link>https://github.com/joe-butler-23/hrm-kernel</link>
@@ -2125,17 +2136,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
     <description>The Royal Kludge RK R99 is a nice mechanical keyboard in the 1800 form factor. Wireless, hotswap, with huge RGB firepower. — KBD.news</description>
-  </item>
-  <item>
-    <title>Hector</title>
-    <link>https://kbd.news/Hector-2889.html</link>
-    <guid isPermaLink="false">kbdnews-2889</guid>
-    <pubDate>Thu, 16 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Splits &amp; Ergo</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>A 38-key split Hall-effect keyboard: Hector by Rick Kross. — KBD.news</description>
   </item>
 </channel>
 </rss>
