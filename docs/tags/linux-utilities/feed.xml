@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/tags/linux-utilities/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Linux Utilities.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 13:14:55 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:16:26 +0000</lastBuildDate>
   <item>
     <title>Probabilistic home-row modifiers for QMK and Linux</title>
     <link>https://github.com/joe-butler-23/hrm-kernel</link>
