@@ -78,13 +78,13 @@
             "vendor": "Keebz N Cables",
             "url": "https://www.keebzncables.com/products/group-buy-gmk-beachy-keycaps",
             "host": "www.keebzncables.com",
-            "metadata_fetched_at": "2026-12-09T13:06:07.294710+00:00"
+            "metadata_fetched_at": "2026-12-10T13:06:43.755082+00:00"
           },
           {
             "vendor": "Divinikey",
             "url": "https://divinikey.com/products/gmk-just-beachy-keycaps",
             "host": "divinikey.com",
-            "metadata_fetched_at": "2026-12-09T13:06:07.453874+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:43.934903+00:00",
             "price_low": 3000,
             "price_high": 16000,
             "available": true
@@ -93,7 +93,7 @@
             "vendor": "Unikeys",
             "url": "https://unikeyboards.com/products/gmk-cyl-just-beachy-keycap-set-gb",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2026-12-09T13:06:07.647302+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:44.138827+00:00",
             "price_low": 3900,
             "price_high": 14300,
             "available": false
@@ -102,16 +102,16 @@
             "vendor": "Eloquent Clicks",
             "url": "https://eloquentclicks.com/products/gmk-cyl-just-beachy",
             "host": "eloquentclicks.com",
-            "metadata_fetched_at": "2026-12-09T13:06:07.848243+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:44.313776+00:00",
             "price_low": 4800,
-            "price_high": 15000,
+            "price_high": 14900,
             "available": false
           },
           {
             "vendor": "Prototypist",
             "url": "https://prototypist.net/products/group-buy-gmk-just-beachy",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-09T13:06:08.001648+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:44.461411+00:00",
             "price_low": 3000,
             "price_high": 10667,
             "currency": "GBP",
@@ -121,7 +121,7 @@
             "vendor": "Ktechs Store",
             "url": "https://ktechs.store/products/gmk-cyl-just-beachy",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-09T13:06:08.238389+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:44.660973+00:00",
             "price_low": 5600,
             "price_high": 19500,
             "currency": "SGD",
@@ -131,7 +131,7 @@
             "vendor": "KBDfans",
             "url": "https://kbdfans.com/products/gmk-cyl-just-beachy",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2026-12-09T13:06:08.479125+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:44.902881+00:00",
             "price_low": 4950,
             "price_high": 15950,
             "currency": "USD",
@@ -141,7 +141,7 @@
             "vendor": "KLC Playground",
             "url": "https://klc-playground.com/products/gb-gmk-cyl-beachy",
             "host": "klc-playground.com",
-            "metadata_fetched_at": "2026-12-09T13:06:08.661388+00:00"
+            "metadata_fetched_at": "2026-12-10T13:06:45.086281+00:00"
           }
         ],
         "designer": "inspired",

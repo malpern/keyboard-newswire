@@ -66,7 +66,7 @@
             "vendor": "Divinikeys",
             "url": "https://divinikey.com/collections/keycap-sets/products/mw-virtual-keycaps",
             "host": "divinikey.com",
-            "metadata_fetched_at": "2026-12-09T13:06:34.990272+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:10.669646+00:00",
             "price_low": 1500,
             "price_high": 9000,
             "available": true
@@ -75,7 +75,7 @@
             "vendor": "Unikeys",
             "url": "https://unikeyboards.com/products/mw-virtual-abs-doubleshot-keycap-set-group-buy",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2026-12-09T13:06:35.149260+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:10.823754+00:00",
             "price_low": 1500,
             "price_high": 9000,
             "available": true
@@ -84,13 +84,13 @@
             "vendor": "Inputgearstore",
             "url": "https://inputgear.com/",
             "host": "inputgear.com",
-            "metadata_fetched_at": "2026-12-09T13:06:35.149299+00:00"
+            "metadata_fetched_at": "2026-12-10T13:07:10.823795+00:00"
           },
           {
             "vendor": "Prototypist",
             "url": "https://prototypist.net/products/group-buy-mw-virtual",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-09T13:06:35.772726+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:11.473389+00:00",
             "price_low": 1167,
             "price_high": 7250,
             "currency": "GBP",
@@ -100,7 +100,7 @@
             "vendor": "Keebzncables",
             "url": "https://www.keebzncables.com/products/mw-virtual",
             "host": "www.keebzncables.com",
-            "metadata_fetched_at": "2026-12-09T13:06:35.911713+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:11.626098+00:00",
             "price_low": 2400,
             "price_high": 14500,
             "currency": "AUD",
@@ -110,13 +110,13 @@
             "vendor": "Geon.works",
             "url": "https://geon.works/",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-12-09T13:06:35.911790+00:00"
+            "metadata_fetched_at": "2026-12-10T13:07:11.626153+00:00"
           },
           {
             "vendor": "Ktechs.store",
             "url": "https://ktechs.store/products/mw-virtual",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-09T13:06:36.065173+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:11.785356+00:00",
             "price_low": 1950,
             "price_high": 11700,
             "currency": "SGD",
@@ -126,7 +126,7 @@
             "vendor": "Mecha",
             "url": "https://www.mecha.com.my/products/gb-mw-virtual-abs-double-shot-keycap-set?variant=49804970524810",
             "host": "www.mecha.com.my",
-            "metadata_fetched_at": "2026-12-09T13:06:36.291127+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:11.994605+00:00",
             "price_low": 6900,
             "price_high": 38900,
             "available": false
@@ -135,7 +135,7 @@
             "vendor": "Mokbstore",
             "url": "https://mokbstore.com/mw-virtual-keycap-set",
             "host": "mokbstore.com",
-            "metadata_fetched_at": "2026-12-09T13:06:36.291384+00:00"
+            "metadata_fetched_at": "2026-12-10T13:07:11.994667+00:00"
           }
         ]
       },

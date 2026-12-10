@@ -73,13 +73,13 @@
             "vendor": "https://www.nbcuni.co.jp/rondorobe/anime/lain/ttl/",
             "url": "https://www.nbcuni.co.jp/rondorobe/anime/lain/ttl/",
             "host": "www.nbcuni.co.jp",
-            "metadata_fetched_at": "2026-12-09T13:06:21.419687+00:00"
+            "metadata_fetched_at": "2026-12-10T13:06:57.726425+00:00"
           },
           {
             "vendor": "https://prototypist.net/collections/live-group-buys/products/group-buy-navi60",
             "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-navi60",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-09T13:06:22.559299+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:58.897428+00:00",
             "price_low": 17417,
             "currency": "GBP",
             "available": false
@@ -88,13 +88,13 @@
             "vendor": "https://www.ashkeebs.com/product/navi60-keyboard/",
             "url": "https://www.ashkeebs.com/product/navi60-keyboard/",
             "host": "www.ashkeebs.com",
-            "metadata_fetched_at": "2026-12-09T13:06:22.559364+00:00"
+            "metadata_fetched_at": "2026-12-10T13:06:58.897474+00:00"
           },
           {
             "vendor": "https://basekeys.jp/en/products/navi60",
             "url": "https://basekeys.jp/en/products/navi60",
             "host": "basekeys.jp",
-            "metadata_fetched_at": "2026-12-09T13:06:22.718234+00:00",
+            "metadata_fetched_at": "2026-12-10T13:06:59.090386+00:00",
             "price_low": 3300000,
             "price_high": 3825000,
             "available": false
@@ -103,25 +103,25 @@
             "vendor": "https://keebsforall.com/products/navi-60",
             "url": "https://keebsforall.com/products/navi-60",
             "host": "keebsforall.com",
-            "metadata_fetched_at": "2026-12-09T13:06:22.893574+00:00"
+            "metadata_fetched_at": "2026-12-10T13:06:59.256212+00:00"
           },
           {
             "vendor": "https://keygem.com/products/navi60-keyboard-kit-group-buy",
             "url": "https://keygem.com/products/navi60-keyboard-kit-group-buy",
             "host": "keygem.com",
-            "metadata_fetched_at": "2026-12-09T13:06:23.085212+00:00"
+            "metadata_fetched_at": "2026-12-10T13:06:59.440642+00:00"
           },
           {
             "vendor": "https://allcaps.store/products/gb-navi60",
             "url": "https://allcaps.store/products/gb-navi60",
             "host": "allcaps.store",
-            "metadata_fetched_at": "2026-12-09T13:06:24.822622+00:00"
+            "metadata_fetched_at": "2026-12-10T13:07:00.472535+00:00"
           },
           {
             "vendor": "https://pantheonkeys.com/collections/ongoing-group-buys/products/gb-psychetype-navi60",
             "url": "https://pantheonkeys.com/collections/ongoing-group-buys/products/gb-psychetype-navi60",
             "host": "pantheonkeys.com",
-            "metadata_fetched_at": "2026-12-09T13:06:24.991760+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:00.677352+00:00",
             "price_low": 29500,
             "price_high": 35650,
             "available": false
@@ -130,7 +130,7 @@
             "vendor": "https://thekeebs.store/products/groupbuy-navi60-keyboard-kit",
             "url": "https://thekeebs.store/products/groupbuy-navi60-keyboard-kit",
             "host": "thekeebs.store",
-            "metadata_fetched_at": "2026-12-09T13:06:26.123564+00:00",
+            "metadata_fetched_at": "2026-12-10T13:07:01.801025+00:00",
             "price_low": 525000000,
             "price_high": 612500000,
             "available": false
@@ -139,13 +139,13 @@
             "vendor": "https://navi60.deskdaily.design/",
             "url": "https://navi60.deskdaily.design/",
             "host": "navi60.deskdaily.design",
-            "metadata_fetched_at": "2026-12-09T13:06:26.123606+00:00"
+            "metadata_fetched_at": "2026-12-10T13:07:01.801598+00:00"
           },
           {
             "vendor": "pisca",
             "url": "https://pisca.bandcamp.com/",
             "host": "pisca.bandcamp.com",
-            "metadata_fetched_at": "2026-12-09T13:06:26.123617+00:00"
+            "metadata_fetched_at": "2026-12-10T13:07:01.801616+00:00"
           }
         ]
       },
