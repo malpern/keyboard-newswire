@@ -54,6 +54,82 @@
             "vendor-practices"
           ],
           "image": "img/email-1a26303662683021.jpg"
+        },
+        {
+          "id": "kbdnews-2948",
+          "title": "Ceremony keycaps by Milktooth",
+          "url": "https://kbd.news/Ceremony-keycaps-by-Milktooth-2948.html",
+          "discussion_url": "https://kbd.news/Ceremony-keycaps-by-Milktooth-2948.html",
+          "source": "kbdnews",
+          "subreddit": null,
+          "via": "KBD.news",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Ceremony is a new keycap brand from Milktooth. I asked Kevin about the first sets, the manufacturing process, and more.",
+          "image_hint": "https://kbd.news/pic/2026/220/480/2948.jpg",
+          "topics": [
+            "keycaps-aesthetics",
+            "group-buys-vendors"
+          ],
+          "tags": [
+            "keycap-design",
+            "vendor-practices",
+            "group-buy"
+          ],
+          "image": "img/kbdnews-2948.jpg"
+        },
+        {
+          "id": "kbdnews-2947",
+          "title": "notquiterightx releases AŌNAMI wireless split keyboard",
+          "url": "https://kbd.news/A-NAMI-2947.html",
+          "discussion_url": "https://kbd.news/A-NAMI-2947.html",
+          "source": "kbdnews",
+          "subreddit": null,
+          "via": "KBD.news",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "The AŌNAMI is a wireless split keyboard by notquiterightx.",
+          "image_hint": "https://kbd.news/pic/2026/220/480/2947.jpg",
+          "topics": [
+            "splits-ergo",
+            "builds-hardware"
+          ],
+          "tags": [
+            "split-keyboard",
+            "mechanical-keyboard",
+            "wireless"
+          ],
+          "original_title": "AŌNAMI",
+          "title_rewritten": true,
+          "title_rewrite_reason": "Original title was just the product name; rewrite adds manufacturer and product type from takeaway",
+          "image": "img/kbdnews-2947.jpg"
+        },
+        {
+          "id": "kbdnews-2946",
+          "title": "Cornison",
+          "url": "https://kbd.news/Cornison-2946.html",
+          "discussion_url": "https://kbd.news/Cornison-2946.html",
+          "source": "kbdnews",
+          "subreddit": null,
+          "via": "KBD.news",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "A split mechanical keyboard based on the Corne Cherry v3: Cornison by Nathan Lewis.",
+          "image_hint": "https://kbd.news/pic/2026/220/480/2946.jpg",
+          "topics": [
+            "splits-ergo",
+            "builds-hardware"
+          ],
+          "tags": [
+            "split-keyboard",
+            "corne",
+            "diy-build",
+            "mechanical-keyboard"
+          ],
+          "image": "img/kbdnews-2946.jpg"
         }
       ]
     },

@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/tags/mechanical-keyboard/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Mechanical Keyboard.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:17:07 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:21:52 +0000</lastBuildDate>
   <item>
     <title>Omnitype opens GMK Gorp keycap preorder and launches Cat60 Design Lab</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a26303662683021/</link>
@@ -17,6 +17,28 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
     <description>Omnitype has opened preorders for the GMK Gorp keycap set and introduced a customizable Cat60 keyboard alongside new CtrlFrek PBT keycaps and deskpads. — ✉ Omnitype</description>
+  </item>
+  <item>
+    <title>notquiterightx releases AŌNAMI wireless split keyboard</title>
+    <link>https://kbd.news/A-NAMI-2947.html</link>
+    <guid isPermaLink="false">kbdnews-2947</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>The AŌNAMI is a wireless split keyboard by notquiterightx. — KBD.news</description>
+  </item>
+  <item>
+    <title>Cornison</title>
+    <link>https://kbd.news/Cornison-2946.html</link>
+    <guid isPermaLink="false">kbdnews-2946</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>A split mechanical keyboard based on the Corne Cherry v3: Cornison by Nathan Lewis. — KBD.news</description>
   </item>
   <item>
     <title>Mode Designs opens pre-orders for Sonnet FW26 colorways</title>
