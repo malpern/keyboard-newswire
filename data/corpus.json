@@ -29,6 +29,31 @@
           "original_title": "I Built a native macOS client for ZMK Studio to edit keymaps, combos, runtime behaviors, and store profiles",
           "title_rewritten": true,
           "title_rewrite_reason": "First-person framing and verbose list"
+        },
+        {
+          "id": "email-1a26303662683021",
+          "title": "Omnitype opens GMK Gorp keycap preorder and launches Cat60 Design Lab",
+          "url": "https://omnitype.com",
+          "discussion_url": "https://omnitype.com",
+          "source": "email",
+          "subreddit": null,
+          "via": "Omnitype",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Omnitype has opened preorders for the GMK Gorp keycap set and introduced a customizable Cat60 keyboard alongside new CtrlFrek PBT keycaps and deskpads.",
+          "sender": "Omnitype <help@omnitype.com>",
+          "topics": [
+            "keycaps-aesthetics",
+            "group-buys-vendors"
+          ],
+          "tags": [
+            "group-buy",
+            "keycap-design",
+            "mechanical-keyboard",
+            "vendor-practices"
+          ],
+          "image": "img/email-1a26303662683021.jpg"
         }
       ]
     },

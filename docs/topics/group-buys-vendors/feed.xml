@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/group-buys-vendors/feed.xml" rel="self" type="application/rss+xml"/>
   <description>GB announcements and updates, vendor drops and sales, restock alerts, vendor news, marketplace discussion.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:09:41 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:15:32 +0000</lastBuildDate>
+  <item>
+    <title>Omnitype opens GMK Gorp keycap preorder and launches Cat60 Design Lab</title>
+    <link>https://omnitype.com</link>
+    <guid isPermaLink="false">email-1a26303662683021</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Group Buys &amp; Vendors</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
+    <description>Omnitype has opened preorders for the GMK Gorp keycap set and introduced a customizable Cat60 keyboard alongside new CtrlFrek PBT keycaps and deskpads. — ✉ Omnitype</description>
+  </item>
   <item>
     <title>[IC]GMK Singularity - approaching event horizon</title>
     <link>https://geekhack.org/index.php?topic=122469.0</link>
@@ -2173,17 +2184,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
     <description>KAP Deez Nuts Inspired by my daily snacks, KAP Deez Nuts pays homage to these wonderful superfoods. Blending the colours of almond, macadamia, pistachio, and red peanut skin, this set uses earthy pastel tones to bring Deez Nuts to life. A crunchy addition to any build...it's time to type on Deez Nuts. IC Form Discord IG KeyAtlas Project Page Introduction Hello! I've been sitting on the design of Deez Nuts for quite some time now. It started off as a KKB project, then entered the GMK contest, and now it's finally going to find its home as a KAP set! KAP was chosen to allow for a larger base kit — 10035 pts · 9 comments · Geekhack · Interest Checks</description>
-  </item>
-  <item>
-    <title>[IC] DCS Nights</title>
-    <link>https://geekhack.org/index.php?topic=126959.0</link>
-    <guid isPermaLink="false">geekhack-126959</guid>
-    <pubDate>Tue, 28 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
-    <description>Fill IC Form Here I would like to present: Nights DCS Nights is a dark set that pairs black keycaps with soft luminous legends and a spectrum of colors. This creates moments of color within a dark presentation, like walking through downtown at night and seeing flashes of color and light pop as you make your way. DCS Nights will hopefully be offered in both Alps and MX switch compatibility. Alps-compatible group buys are rare, and this project aims to provide the most common layout support through a TKL base kit and optional kits if you need em. If you’d like to see this project happen, please — 1072 pts · 4 comments · Geekhack · Interest Checks</description>
   </item>
 </channel>
 </rss>
