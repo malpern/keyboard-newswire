@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:06:59 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:09:40 +0000</lastBuildDate>
+  <item>
+    <title>Tempered: native macOS client for ZMK Studio keymap and profile editing</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yi9gf8/i_built_a_native_macos_client_for_zmk_studio_to/</link>
+    <guid isPermaLink="false">reddit-1yi9gf8</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Developer release of "Tempered," a native macOS client for ZMK Studio that allows editing keymaps, combos, and runtime behaviors. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Mode Designs opens pre-orders for Sonnet FW26 colorways</title>
     <link>https://modedesigns.com/products/sonnet</link>
@@ -2125,17 +2136,6 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>1 pts · 1 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Royal Kludge RK R99 review</title>
-    <link>https://kbd.news/Royal-Kludge-RK-R99-review-2890.html</link>
-    <guid isPermaLink="false">kbdnews-2890</guid>
-    <pubDate>Thu, 16 Jul 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Builds &amp; Hardware</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>The Royal Kludge RK R99 is a nice mechanical keyboard in the 1800 form factor. Wireless, hotswap, with huge RGB firepower. — KBD.news</description>
   </item>
 </channel>
 </rss>

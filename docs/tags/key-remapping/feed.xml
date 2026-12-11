@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/key-remapping/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Key Remapping.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:06:59 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:09:41 +0000</lastBuildDate>
+  <item>
+    <title>Tempered: native macOS client for ZMK Studio keymap and profile editing</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yi9gf8/i_built_a_native_macos_client_for_zmk_studio_to/</link>
+    <guid isPermaLink="false">reddit-1yi9gf8</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Developer release of "Tempered," a native macOS client for ZMK Studio that allows editing keymaps, combos, and runtime behaviors. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Vibemap 2.0 released! A Linux alternative to Keymapp, now available for Hyprland, Plasma and Gnome.</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ydivdm/vibemap_20_released_a_linux_alternative_to/</link>

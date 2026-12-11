@@ -3,6 +3,36 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "id": "reddit-1yi9gf8",
+          "title": "Tempered: native macOS client for ZMK Studio keymap and profile editing",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yi9gf8/i_built_a_native_macos_client_for_zmk_studio_to/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yi9gf8/i_built_a_native_macos_client_for_zmk_studio_to/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Developer release of \"Tempered,\" a native macOS client for ZMK Studio that allows editing keymaps, combos, and runtime behaviors.",
+          "topics": [
+            "firmware",
+            "tools-software"
+          ],
+          "tags": [
+            "zmk",
+            "macos-utilities",
+            "key-remapping",
+            "open-source"
+          ],
+          "original_title": "I Built a native macOS client for ZMK Studio to edit keymaps, combos, runtime behaviors, and store profiles",
+          "title_rewritten": true,
+          "title_rewrite_reason": "First-person framing and verbose list"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "items": [
         {
