@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "geekhack-127403",
+      "title": "[IC] GMK CYL MO(1)",
+      "url": "https://geekhack.org/index.php?topic=127403.0",
+      "discussion_url": "https://geekhack.org/index.php?topic=127403.0",
+      "source": "geekhack",
+      "subreddit": null,
+      "via": "Geekhack · Interest Checks",
+      "score": 1934,
+      "comments": 4,
+      "category": "breaking",
+      "takeaway": "GMK CYL MO(1) About pfu hhkb keycap for mx IC Form Kits Vendors USA: TBD EU: TBD UK: TBD CA: TBD CN: TBD SEA: TBD JP: TBD KR: TBD OCE: TBD Keyboard Renders ^marcy80 by baucts ^hhkb by pfu ^event horizon by mvkb ^finn60xt by baucts Updates my discord server my instagram",
+      "topics": [
+        "group-buys-vendors",
+        "keycaps-aesthetics"
+      ],
+      "type": "IC",
+      "images_remote": [
+        "https://i.postimg.cc/QdTvV8mJ/mo1-base-square.jpg",
+        "https://i.postimg.cc/kMW0nXjM/mo1-numpad.jpg",
+        "https://i.postimg.cc/jjG1bGPF/mo1-extension.jpg",
+        "https://i.postimg.cc/bNzBp0DT/mo1-accent.jpg",
+        "https://i.postimg.cc/vZT26QvP/mo1-nordeuk.jpg",
+        "https://i.postimg.cc/VNMRj50q/mo1-marcy-1.jpg",
+        "https://i.postimg.cc/8cyB16xz/mo1-hhkb-1.jpg",
+        "https://i.postimg.cc/T2kr5nNN/mo1-event-1.jpg",
+        "https://i.postimg.cc/jjrNYcCz/mo1-finn-1.jpg"
+      ],
+      "gb": {
+        "vendor_regions": [
+          {
+            "region": "US",
+            "name": "TBD"
+          },
+          {
+            "region": "EU",
+            "name": "TBD"
+          },
+          {
+            "region": "UK",
+            "name": "TBD"
+          },
+          {
+            "region": "CA",
+            "name": "TBD"
+          },
+          {
+            "region": "CN",
+            "name": "TBD"
+          },
+          {
+            "region": "SEA",
+            "name": "TBD"
+          },
+          {
+            "region": "JP",
+            "name": "TBD"
+          }
+        ],
+        "photo_credit": "baucts"
+      },
+      "tags": [
+        "keycap-design",
+        "group-buy"
+      ],
+      "images": [
+        "img/geekhack-127403-0.jpg",
+        "img/geekhack-127403-1.jpg",
+        "img/geekhack-127403-2.jpg",
+        "img/geekhack-127403-3.jpg",
+        "img/geekhack-127403-4.jpg",
+        "img/geekhack-127403-5.jpg"
+      ],
+      "image": "img/geekhack-127403-0.jpg"
+    }
+  ]
+}
