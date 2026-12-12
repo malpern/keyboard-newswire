@@ -91,13 +91,13 @@
             "vendor": "KeebSupply",
             "url": "https://keeb.supply/products/dcs-smrt-r2",
             "host": "keeb.supply",
-            "metadata_fetched_at": "2026-12-11T13:06:17.991035+00:00"
+            "metadata_fetched_at": "2026-12-12T13:06:51.580716+00:00"
           },
           {
             "vendor": "Toro Studio",
             "url": "https://torokeeb.store/products/gb-dcs-smrt-r2",
             "host": "torokeeb.store",
-            "metadata_fetched_at": "2026-12-11T13:06:18.129343+00:00",
+            "metadata_fetched_at": "2026-12-12T13:06:51.702380+00:00",
             "price_low": 1400,
             "price_high": 17500,
             "currency": "EUR",
@@ -107,7 +107,7 @@
             "vendor": "GeonWorks",
             "url": "https://geon.works/products/group-buy-dcs-smrt-r2",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-12-11T13:06:18.269518+00:00",
+            "metadata_fetched_at": "2026-12-12T13:06:51.823950+00:00",
             "price_low": 700,
             "price_high": 11000,
             "currency": "USD",
@@ -117,7 +117,7 @@
             "vendor": "IlumKb",
             "url": "https://ilumkb.com/products/group-buy-dcs-smrt-r2",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-12-11T13:06:18.407290+00:00",
+            "metadata_fetched_at": "2026-12-12T13:06:51.956066+00:00",
             "price_low": 1000,
             "price_high": 15300,
             "currency": "SGD",
@@ -127,7 +127,7 @@
             "vendor": "ProtoTypist",
             "url": "https://prototypist.net/products/group-buy-dcs-smrt-r2",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-11T13:06:18.573184+00:00",
+            "metadata_fetched_at": "2026-12-12T13:06:52.104421+00:00",
             "price_low": 500,
             "price_high": 9000,
             "currency": "GBP",
@@ -137,7 +137,7 @@
             "vendor": "Divinikey",
             "url": "https://divinikey.com/collections/keycap-sets/products/sp-dcs-smrt-keycaps",
             "host": "divinikey.com",
-            "metadata_fetched_at": "2026-12-11T13:06:18.714221+00:00",
+            "metadata_fetched_at": "2026-12-12T13:06:52.246123+00:00",
             "price_low": 700,
             "price_high": 11000,
             "available": false
@@ -146,7 +146,7 @@
             "vendor": "in their store",
             "url": "https://sneakbox.com/products/signature-plastics-dcs-bae?_pos=1&_psq=bae&_psid=1dddb48d8&_ss=e",
             "host": "sneakbox.com",
-            "metadata_fetched_at": "2026-12-11T13:06:18.963103+00:00",
+            "metadata_fetched_at": "2026-12-12T13:06:55.006647+00:00",
             "price_low": 390,
             "available": true
           }
@@ -226,13 +226,13 @@
             "vendor": "https://www.jackylab.com/products/rhino60",
             "url": "https://www.jackylab.com/products/rhino60",
             "host": "www.jackylab.com",
-            "metadata_fetched_at": "2026-12-11T13:06:19.127458+00:00"
+            "metadata_fetched_at": "2026-12-12T13:06:55.166333+00:00"
           },
           {
             "vendor": "https://bit.ly/4dQM2Mw",
             "url": "https://bit.ly/4dQM2Mw",
             "host": "bit.ly",
-            "metadata_fetched_at": "2026-12-11T13:06:19.127512+00:00"
+            "metadata_fetched_at": "2026-12-12T13:06:55.166399+00:00"
           }
         ],
         "designer": "shifting to a sharper"
