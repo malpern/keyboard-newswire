@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "hn-50888820",
+      "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "url": "https://clackety.hunvreus.workers.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50888820",
+      "source": "hn",
+      "subreddit": null,
+      "score": 5,
+      "comments": 0,
+      "category": "evergreen",
+      "takeaway": "",
+      "topics": [
+        "tools-software",
+        "keycaps-aesthetics"
+      ],
+      "tags": [
+        "sound-effects",
+        "mechanical-keyboard",
+        "visualizer"
+      ],
+      "image": "img/hn-50888820.jpg"
+    }
+  ]
+}

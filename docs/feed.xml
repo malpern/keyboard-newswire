@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 13:06:55 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 13:04:15 +0000</lastBuildDate>
+  <item>
+    <title>Show HN: Clackety – Mechanical keyboard sounds for the web</title>
+    <link>https://clackety.hunvreus.workers.dev/</link>
+    <guid isPermaLink="false">hn-50888820</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>5 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>NuPhy releases Node75 in Cement Gray</title>
     <link>https://nuphy.com/products/nuphy-node-series-low-profile?variant=68441411321965</link>
@@ -2126,17 +2137,6 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>2 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>KBDfans opens Tofu TKL R2 group buy</title>
-    <link>https://malpern.github.io/keyboard-wire/email/19f7d6c16c8ecbcc/</link>
-    <guid isPermaLink="false">email-19f7d6c16c8ecbcc</guid>
-    <pubDate>Mon, 20 Jul 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ M</source>
-    <description>KBDfans has opened a group buy for the Tofu TKL R2 keyboard, running from July 15 to August 15, 2026. — ✉ M</description>
   </item>
 </channel>
 </rss>
