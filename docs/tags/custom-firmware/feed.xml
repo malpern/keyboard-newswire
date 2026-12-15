@@ -6,7 +6,28 @@
   <atom:link href="https://keyboard-newswire.com/tags/custom-firmware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Custom Firmware.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 15 Dec 2026 13:07:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 13:10:02 +0000</lastBuildDate>
+  <item>
+    <title>Remappr: universal open-source firmware for any input device, built on Zephyr</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ykztwu/remappr_universal_opensource_firmware_for_any/</link>
+    <guid isPermaLink="false">reddit-1ykztwu</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Release of a new universal open-source firmware supporting keyboards, mice, and gamepads on any Zephyr-supported MCU. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Developer seeks testers for MM Studio m6lite+ PCB web software</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1yl4rjy/looking_m6lite_pcb_owners/</link>
+    <guid isPermaLink="false">reddit-1yl4rjy</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Developer seeking testers for web-based software designed specifically for the MM Studio m6lite+ PCB. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>zmk-oled-brightness (v0.4): Smooth OLED dimming down to 1% for 2–3 weeks of battery life</title>
     <link>https://reddit.com/r/olkb/comments/1ydvmaj/zmkoledbrightness_v04_smooth_oled_dimming_down_to/</link>

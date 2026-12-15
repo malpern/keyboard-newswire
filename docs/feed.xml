@@ -6,7 +6,28 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 15 Dec 2026 13:07:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 13:10:02 +0000</lastBuildDate>
+  <item>
+    <title>Remappr: universal open-source firmware for any input device, built on Zephyr</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ykztwu/remappr_universal_opensource_firmware_for_any/</link>
+    <guid isPermaLink="false">reddit-1ykztwu</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Release of a new universal open-source firmware supporting keyboards, mice, and gamepads on any Zephyr-supported MCU. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Developer seeks testers for MM Studio m6lite+ PCB web software</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1yl4rjy/looking_m6lite_pcb_owners/</link>
+    <guid isPermaLink="false">reddit-1yl4rjy</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Developer seeking testers for web-based software designed specifically for the MM Studio m6lite+ PCB. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>Show HN: Clackety – Mechanical keyboard sounds for the web</title>
     <link>https://clackety.hunvreus.workers.dev/</link>
@@ -2116,27 +2137,6 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>1 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Bayleaf Wireless Keyboard Build</title>
-    <link>https://www.graz.io/articles/bayleaf-wireless-keyboard/</link>
-    <guid isPermaLink="false">hn-49049847</guid>
-    <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>2 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Show HN: ScreenFocus – keyboard focus follows the pointer across Mac displays</title>
-    <link>https://github.com/therohitdas/ScreenFocus</link>
-    <guid isPermaLink="false">hn-49055525</guid>
-    <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Remapping &amp; Layouts</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>2 pts · 0 comments · Hacker News</description>
   </item>
 </channel>
 </rss>

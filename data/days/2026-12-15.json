@@ -63,6 +63,50 @@
         "img/geekhack-127411-5.jpg"
       ],
       "image": "img/geekhack-127411-0.jpg"
+    },
+    {
+      "id": "reddit-1ykztwu",
+      "title": "Remappr: universal open-source firmware for any input device, built on Zephyr",
+      "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ykztwu/remappr_universal_opensource_firmware_for_any/",
+      "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ykztwu/remappr_universal_opensource_firmware_for_any/",
+      "source": "reddit",
+      "subreddit": "ErgoMechKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "breaking",
+      "takeaway": "Release of a new universal open-source firmware supporting keyboards, mice, and gamepads on any Zephyr-supported MCU.",
+      "topics": [
+        "firmware"
+      ],
+      "tags": [
+        "open-source",
+        "custom-firmware",
+        "zmk"
+      ]
+    },
+    {
+      "id": "reddit-1yl4rjy",
+      "title": "Developer seeks testers for MM Studio m6lite+ PCB web software",
+      "url": "https://reddit.com/r/MechanicalKeyboards/comments/1yl4rjy/looking_m6lite_pcb_owners/",
+      "discussion_url": "https://reddit.com/r/MechanicalKeyboards/comments/1yl4rjy/looking_m6lite_pcb_owners/",
+      "source": "reddit",
+      "subreddit": "MechanicalKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Developer seeking testers for web-based software designed specifically for the MM Studio m6lite+ PCB.",
+      "topics": [
+        "tools-software",
+        "builds-hardware"
+      ],
+      "tags": [
+        "pcb-design",
+        "custom-firmware",
+        "mechanical-keyboard"
+      ],
+      "original_title": "Looking m6lite pcb owners",
+      "title_rewritten": true,
+      "title_rewrite_reason": "Vague fragment lacking subject and action"
     }
   ]
 }

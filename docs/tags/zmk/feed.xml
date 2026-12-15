@@ -6,7 +6,17 @@
   <atom:link href="https://keyboard-newswire.com/tags/zmk/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Zmk.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 15 Dec 2026 13:07:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 13:10:02 +0000</lastBuildDate>
+  <item>
+    <title>Remappr: universal open-source firmware for any input device, built on Zephyr</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ykztwu/remappr_universal_opensource_firmware_for_any/</link>
+    <guid isPermaLink="false">reddit-1ykztwu</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Release of a new universal open-source firmware supporting keyboards, mice, and gamepads on any Zephyr-supported MCU. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Tempered: native macOS client for ZMK Studio keymap and profile editing</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yi9gf8/i_built_a_native_macos_client_for_zmk_studio_to/</link>
