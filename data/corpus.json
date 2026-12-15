@@ -111,6 +111,30 @@
           "original_title": "Looking m6lite pcb owners",
           "title_rewritten": true,
           "title_rewrite_reason": "Vague fragment lacking subject and action"
+        },
+        {
+          "id": "email-1a2767614d62e88f",
+          "title": "Omnitype: GMK Neon Vice and Gorp preorders closing",
+          "url": "https://omnitype.com",
+          "discussion_url": "https://omnitype.com",
+          "source": "email",
+          "subreddit": null,
+          "via": "Omnitype",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Omnitype announces the final day for GMK Neon Vice and GMK Gorp preorders, noting that Gorp kits now include a Blue Accent ISO Enter and additional Tab/Shift keys.",
+          "sender": "Omnitype <help@omnitype.com>",
+          "topics": [
+            "group-buys-vendors",
+            "keycaps-aesthetics"
+          ],
+          "tags": [
+            "group-buy",
+            "keycap-design",
+            "iso-layout"
+          ],
+          "image": "img/email-1a2767614d62e88f.jpg"
         }
       ]
     },
