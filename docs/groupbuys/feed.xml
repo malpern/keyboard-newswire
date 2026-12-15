@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/groupbuys/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Live group buys and interest checks from Geekhack and partner vendors.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 13:06:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 13:06:31 +0000</lastBuildDate>
+  <item>
+    <title>[IC] DCS Sunflower</title>
+    <link>https://geekhack.org/index.php?topic=127411.0</link>
+    <guid isPermaLink="false">geekhack-127411</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
+    <description>DCS Sunflower Interest Form News December 2026: IC Launched I've been wanting to make a golden yellow DCS set for a while. Yellow wasn't included among the DCS Flex kit offerings last year, and it's been almost two years since Sport Walker's small run. Yellow is criminally underrepresented when it comes to keycaps. After experimenting with complimentary colors to see which would produce the most pleasant (and legible) combinations, I settled on a warm, rich, bright brown, and the idea for Sunflower was born. I knew I wanted the accompanying flower and critter novelties to have a charming, hand — 1412 pts · 4 comments · Geekhack · Interest Checks</description>
+  </item>
   <item>
     <title>[IC] GMK CYL MO(1)</title>
     <link>https://geekhack.org/index.php?topic=127403.0</link>
@@ -2190,17 +2201,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
     <description>INSPIRATION The inspiration for the set is the album cover for Floral Shoppe and the Iconography of ancient times that are a cornerstone of Vaporwave Aesthetics. WHERE TO BUY: North America: Mechs &amp; Co Europe: MyKeyboard Australia &amp; Oceania: Dailyclack South East Asia: Monokei Canada: Deskhero China: Zfrontier EN / Zfrontier CN A note on pricing: Following deciding kit pricing in November, the dollar has fallen from .85 to .81 to the euro, which effectively means a loss of 6 euros per basekit on the old pricing versus then. For this reason we were forced to increase US pricing in order to main — 97439 pts · 49 comments · Geekhack · Group Buys</description>
-  </item>
-  <item>
-    <title>[IC] RF8X by keyhub - A minimalist elegant housing for the Realforce R1 &amp; R2</title>
-    <link>https://geekhack.org/index.php?topic=126032.0</link>
-    <guid isPermaLink="false">geekhack-126032</guid>
-    <pubDate>Tue, 12 May 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
-    <description>Hi everyone! My name is keekeen. I’m a fellow “Topre” / rubber dome enjoyer. For me, the journey began with the HHKB, which I consider my first "end game" keyboard. Today, I am thrilled to introduce a passion project that’s been in the works: RF—8X by keyhub.design This is a custom 80% electro-capacitive keyboard housing that merges the classic design of Topre's Realforce R1 with the aesthetic legacy of the XRF by the now-defunct Noxary. The motivation of the project is deeply personal: it started as a way to support friends who were unfortunately victims of the Noxary scam, combined with my o — 23551 pts · 30 comments · Geekhack · Interest Checks</description>
   </item>
 </channel>
 </rss>
