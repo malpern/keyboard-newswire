@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/community/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Community discussion, market trends, controversies, polls, surveys, meta posts about the hobby itself.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:07:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:10:51 +0000</lastBuildDate>
+  <item>
+    <title>KeyChron launcher distributed malware between December 5 and 9</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ylthcl/psa_keychrons_official_launcher_distributed/</link>
+    <guid isPermaLink="false">reddit-1ylthcl</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Tools &amp; Software</category>
+    <category>Community</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Critical security warning that KeyChron's official software launcher was compromised to distribute malware, urging users to scan their systems. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>Best-selling keyboard switches of November 2026</title>
     <link>https://kbd.news/Best-selling-keyboard-switches-of-November-2026-2945.html</link>

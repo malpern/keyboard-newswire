@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/topics/firmware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>On-board keyboard firmware: QMK, ZMK, KMK, custom firmware development, matrix scanning, encoders, RGB, BLE, controllers.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:07:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:10:51 +0000</lastBuildDate>
+  <item>
+    <title>vialink: edit your RMK / Vial keyboard over Bluetooth with the Vial app (open source, Linux / macOS / Windows)</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/</link>
+    <guid isPermaLink="false">reddit-1ylrohs</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Rust-based background service that enables Vial/RMK keymap editing over Bluetooth by bridging the missing serial channel on Linux. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>How to debug battery life in ZMK</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ylihir/how_to_debug_battery_life_in_zmk/</link>
+    <guid isPermaLink="false">reddit-1ylihir</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Discussion on methods to diagnose and debug degraded battery performance on a ZMK-based Totem keyboard. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Remappr: universal open-source firmware for any input device, built on Zephyr</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ykztwu/remappr_universal_opensource_firmware_for_any/</link>

@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/tags/windows-utilities/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Windows Utilities.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 13:07:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:10:51 +0000</lastBuildDate>
+  <item>
+    <title>vialink: edit your RMK / Vial keyboard over Bluetooth with the Vial app (open source, Linux / macOS / Windows)</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/</link>
+    <guid isPermaLink="false">reddit-1ylrohs</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Rust-based background service that enables Vial/RMK keymap editing over Bluetooth by bridging the missing serial channel on Linux. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>KeyChron launcher distributed malware between December 5 and 9</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ylthcl/psa_keychrons_official_launcher_distributed/</link>
+    <guid isPermaLink="false">reddit-1ylthcl</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Tools &amp; Software</category>
+    <category>Community</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Critical security warning that KeyChron's official software launcher was compromised to distribute malware, urging users to scan their systems. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>ZMK Keymap Editor</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1x4a7xu/zmk_keymap_editor/</link>

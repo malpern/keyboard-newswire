@@ -3,6 +3,78 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "reddit-1ylrohs",
+          "title": "vialink: edit your RMK / Vial keyboard over Bluetooth with the Vial app (open source, Linux / macOS / Windows)",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Rust-based background service that enables Vial/RMK keymap editing over Bluetooth by bridging the missing serial channel on Linux.",
+          "topics": [
+            "tools-software",
+            "firmware"
+          ],
+          "tags": [
+            "open-source",
+            "linux-utilities",
+            "macos-utilities",
+            "windows-utilities"
+          ]
+        },
+        {
+          "id": "reddit-1ylihir",
+          "title": "How to debug battery life in ZMK",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ylihir/how_to_debug_battery_life_in_zmk/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ylihir/how_to_debug_battery_life_in_zmk/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Discussion on methods to diagnose and debug degraded battery performance on a ZMK-based Totem keyboard.",
+          "topics": [
+            "firmware",
+            "splits-ergo"
+          ],
+          "tags": [
+            "zmk",
+            "split-keyboard",
+            "battery-life",
+            "debugging"
+          ]
+        },
+        {
+          "id": "reddit-1ylthcl",
+          "title": "KeyChron launcher distributed malware between December 5 and 9",
+          "url": "https://reddit.com/r/MechanicalKeyboards/comments/1ylthcl/psa_keychrons_official_launcher_distributed/",
+          "discussion_url": "https://reddit.com/r/MechanicalKeyboards/comments/1ylthcl/psa_keychrons_official_launcher_distributed/",
+          "source": "reddit",
+          "subreddit": "MechanicalKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Critical security warning that KeyChron's official software launcher was compromised to distribute malware, urging users to scan their systems.",
+          "topics": [
+            "tools-software",
+            "community"
+          ],
+          "tags": [
+            "vendor-practices",
+            "windows-utilities"
+          ],
+          "original_title": "PSA: KeyChron's official Launcher distributed malware between December 5 and 9! Perform a deep antivirus scan on your PC if you downloaded anything from the launcher recently",
+          "title_rewritten": true,
+          "title_rewrite_reason": "Removed urgent PSA framing and imperative advice"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "items": [
         {
