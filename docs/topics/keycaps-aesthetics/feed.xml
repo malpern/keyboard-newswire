@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/topics/keycaps-aesthetics/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Keycap sets and group buys, profile discussion, switches for sound/feel, lubing, foam, lighting, finishes, photographs of finished boards.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:16:42 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 13:22:23 +0000</lastBuildDate>
   <item>
     <title>DynaCap PCBs released and GMK Gorp preorder extended</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a2825f8eb6f8e63/</link>
@@ -28,6 +28,50 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
     <description>Mode Designs announces the Prologue Mushroom Forest Edition, featuring a Forest Green top, Mushroom bottom, and Mocha anodized aluminum accents, available for pre-order with January shipping. — ✉ Modedesigns</description>
+  </item>
+  <item>
+    <title>Epomaker HE75 V2 TMR review</title>
+    <link>https://kbd.news/Epomaker-HE75-V2-TMR-review-2953.html</link>
+    <guid isPermaLink="false">kbdnews-2953</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>The HE75 V2 TMR by Epomaker is an attractive 75% magnetic keyboard with a particularly nice light diffuser. — KBD.news</description>
+  </item>
+  <item>
+    <title>Walarc: low-profile aluminum split keyboard with mini trackpads</title>
+    <link>https://kbd.news/Walarc-2952.html</link>
+    <guid isPermaLink="false">kbdnews-2952</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>Walarc is a tasty low-profile alu split with mini trackpads – by Hal Frigaard. — KBD.news</description>
+  </item>
+  <item>
+    <title>Lazy Dragon 64</title>
+    <link>https://kbd.news/Lazy-Dragon-64-2951.html</link>
+    <guid isPermaLink="false">kbdnews-2951</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>A fancy split with custom case and OLED animations: Lazy Dragon 64 by Maka8295. — KBD.news</description>
+  </item>
+  <item>
+    <title>MITO</title>
+    <link>https://kbd.news/MITO-2950.html</link>
+    <guid isPermaLink="false">kbdnews-2950</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>A cute wireless split with formidable RGB firepower: MITO by Balázs Marcell. — KBD.news</description>
   </item>
   <item>
     <title>Omnitype: GMK Neon Vice and Gorp preorders closing</title>

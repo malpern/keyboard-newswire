@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/rgb/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Rgb.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:16:43 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 13:22:24 +0000</lastBuildDate>
+  <item>
+    <title>MITO</title>
+    <link>https://kbd.news/MITO-2950.html</link>
+    <guid isPermaLink="false">kbdnews-2950</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
+    <description>A cute wireless split with formidable RGB firepower: MITO by Balázs Marcell. — KBD.news</description>
+  </item>
   <item>
     <title>Royal Kludge RK R99 review</title>
     <link>https://kbd.news/Royal-Kludge-RK-R99-review-2890.html</link>
