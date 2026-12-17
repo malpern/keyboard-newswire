@@ -67,31 +67,31 @@
             "vendor": "Example 1",
             "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MLA22J?wid=1144&hei=1144&fmt=jpeg&qlt=95&op_usm=0.5%2C0.5&.v=1496943883242",
             "host": "store.storeimages.cdn-apple.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.385946+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004175+00:00"
           },
           {
             "vendor": "Example 2",
             "url": "https://qph.fs.quoracdn.net/main-qimg-6643b9868c6b9e8dee790a72448664e9-c",
             "host": "qph.fs.quoracdn.net",
-            "metadata_fetched_at": "2026-12-16T13:06:53.385994+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004199+00:00"
           },
           {
             "vendor": "Example 3",
             "url": "http://s3.amazonaws.com/dotclue.org/kybard.jpg",
             "host": "s3.amazonaws.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386015+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004219+00:00"
           },
           {
             "vendor": "Example 4",
             "url": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MRMH2J?wid=2000&hei=2000&fmt=jpeg&qlt=95&op_usm=0.5,0.5&.v=1520717502224",
             "host": "store.storeimages.cdn-apple.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386036+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004240+00:00"
           },
           {
             "vendor": "https://www.zeuscables.store/masterpiece",
             "url": "https://www.zeuscables.store/masterpiece",
             "host": "www.zeuscables.store",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386055+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004258+00:00"
           }
         ],
         "related_threads": [
@@ -154,73 +154,73 @@
             "vendor": "www.empty.technology",
             "url": "http://www.empty.technology",
             "host": "www.empty.technology",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386075+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004279+00:00"
           },
           {
             "vendor": "NovelKeys",
             "url": "https://novelkeys.com/",
             "host": "novelkeys.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386095+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004298+00:00"
           },
           {
             "vendor": "Dangkeebs",
             "url": "https://dangkeebs.com/",
             "host": "dangkeebs.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386113+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004316+00:00"
           },
           {
             "vendor": "Yushakobo",
             "url": "https://shop.yushakobo.jp/en",
             "host": "shop.yushakobo.jp",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386132+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004421+00:00"
           },
           {
             "vendor": "ProtoTypist",
             "url": "https://prototypist.net/",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386151+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004436+00:00"
           },
           {
             "vendor": "DeskHeroCA",
             "url": "https://www.deskhero.ca/",
             "host": "www.deskhero.ca",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386174+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004447+00:00"
           },
           {
             "vendor": "UniKeys",
             "url": "https://unikeyboards.com/",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386193+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004457+00:00"
           },
           {
             "vendor": "EloquentClicks",
             "url": "https://eloquentclicks.com/",
             "host": "eloquentclicks.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386211+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004466+00:00"
           },
           {
             "vendor": "KeyGem",
             "url": "https://keygem.com/",
             "host": "keygem.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386228+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004476+00:00"
           },
           {
             "vendor": "ZFrontier",
             "url": "https://en.zfrontier.com/",
             "host": "en.zfrontier.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386245+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004486+00:00"
           },
           {
             "vendor": "iLumkb",
             "url": "https://ilumkb.com/",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386262+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004495+00:00"
           },
           {
             "vendor": "Cafege",
             "url": "https://cafege.com.au/",
             "host": "cafege.com.au",
-            "metadata_fetched_at": "2026-12-16T13:06:53.386279+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:57.004505+00:00"
           }
         ],
         "price_low": 29900,
@@ -310,7 +310,7 @@
             "vendor": "Bowl Keyboards",
             "url": "https://bowlkeyboards.com/products/gb-dcs-vintage-motorsport",
             "host": "bowlkeyboards.com",
-            "metadata_fetched_at": "2026-12-16T13:06:53.515027+00:00",
+            "metadata_fetched_at": "2026-12-17T13:06:57.152478+00:00",
             "price_low": 1900,
             "price_high": 9200,
             "currency": "USD",
@@ -320,7 +320,7 @@
             "vendor": "ProtoTypist",
             "url": "https://prototypist.net/products/group-buy-dcs-vintage-motorsport",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-16T13:06:54.271433+00:00",
+            "metadata_fetched_at": "2026-12-17T13:06:57.932062+00:00",
             "price_low": 2167,
             "price_high": 8667,
             "currency": "GBP",
@@ -330,7 +330,7 @@
             "vendor": "Delta Key Co.",
             "url": "https://deltakeyco.com/products/dcs-vintage-motorsport-keycaps",
             "host": "deltakeyco.com",
-            "metadata_fetched_at": "2026-12-16T13:06:54.405260+00:00",
+            "metadata_fetched_at": "2026-12-17T13:06:58.087481+00:00",
             "price_low": 2500,
             "price_high": 10000,
             "available": true
@@ -339,13 +339,13 @@
             "vendor": "Geon works",
             "url": "https://geonworks.kr/surl/P/654",
             "host": "geonworks.kr",
-            "metadata_fetched_at": "2026-12-16T13:06:54.405351+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:58.087633+00:00"
           },
           {
             "vendor": "KTechs",
             "url": "https://ktechs.store/products/dcs-vintage-motorsport",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-16T13:06:54.548164+00:00",
+            "metadata_fetched_at": "2026-12-17T13:06:58.233249+00:00",
             "price_low": 3770,
             "price_high": 12610,
             "currency": "SGD",
@@ -355,7 +355,7 @@
             "vendor": "KeebzNCables",
             "url": "https://www.keebzncables.com/products/dcs-vintage-motorsport",
             "host": "www.keebzncables.com",
-            "metadata_fetched_at": "2026-12-16T13:06:54.724176+00:00",
+            "metadata_fetched_at": "2026-12-17T13:06:58.407395+00:00",
             "price_low": 4500,
             "price_high": 17500,
             "currency": "AUD",
@@ -466,7 +466,7 @@
             "vendor": "https://sensy.click/",
             "url": "https://sensy.click/",
             "host": "sensy.click",
-            "metadata_fetched_at": "2026-12-16T13:06:54.724235+00:00"
+            "metadata_fetched_at": "2026-12-17T13:06:58.407557+00:00"
           }
         ],
         "designer": "SENSY"
@@ -524,7 +524,7 @@
             "vendor": "https://unikeyboards.com/products/pixtendo-pixel-67-wireless-keyboard-pre-order",
             "url": "https://unikeyboards.com/products/pixtendo-pixel-67-wireless-keyboard-pre-order",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2026-12-16T13:06:54.892206+00:00",
+            "metadata_fetched_at": "2026-12-17T13:06:58.576241+00:00",
             "price_low": 14900,
             "price_high": 18900,
             "available": false
