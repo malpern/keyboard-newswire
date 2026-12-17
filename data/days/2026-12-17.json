@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "email-1a2825f8eb6f8e63",
+      "title": "DynaCap PCBs released and GMK Gorp preorder extended",
+      "url": "https://dynacap.io",
+      "discussion_url": "https://dynacap.io",
+      "source": "email",
+      "subreddit": null,
+      "via": "Omnitype",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "DynaCap PCBs are now available, and the GMK Gorp keycap set preorder has been extended with added ISO Enter and Shift keys to the kits.",
+      "sender": "\"DynaCap / Omnitype\" <help@omnitype.com>",
+      "topics": [
+        "group-buys-vendors",
+        "keycaps-aesthetics"
+      ],
+      "tags": [
+        "group-buy",
+        "pcb-design",
+        "keycap-design",
+        "iso-layout"
+      ],
+      "image": "img/email-1a2825f8eb6f8e63.jpg"
+    },
+    {
+      "id": "email-1a2800783c7ff876",
+      "title": "Mode Designs releases Prologue Mushroom Forest Edition",
+      "url": "https://modedesigns.com/products/prologue?variant=42736025370706",
+      "discussion_url": "https://modedesigns.com/products/prologue?variant=42736025370706",
+      "source": "email",
+      "subreddit": null,
+      "via": "Modedesigns",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Mode Designs announces the Prologue Mushroom Forest Edition, featuring a Forest Green top, Mushroom bottom, and Mocha anodized aluminum accents, available for pre-order with January shipping.",
+      "sender": "Mode Designs <support@modedesigns.com>",
+      "topics": [
+        "keycaps-aesthetics",
+        "group-buys-vendors"
+      ],
+      "tags": [
+        "keycap-design",
+        "vendor-practices",
+        "mechanical-keyboard"
+      ],
+      "image": "img/email-1a2800783c7ff876.jpg"
+    }
+  ]
+}

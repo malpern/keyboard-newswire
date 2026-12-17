@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:07:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 13:15:11 +0000</lastBuildDate>
+  <item>
+    <title>DynaCap PCBs released and GMK Gorp preorder extended</title>
+    <link>https://dynacap.io</link>
+    <guid isPermaLink="false">email-1a2825f8eb6f8e63</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
+    <description>DynaCap PCBs are now available, and the GMK Gorp keycap set preorder has been extended with added ISO Enter and Shift keys to the kits. — ✉ Omnitype</description>
+  </item>
+  <item>
+    <title>Mode Designs releases Prologue Mushroom Forest Edition</title>
+    <link>https://modedesigns.com/products/prologue?variant=42736025370706</link>
+    <guid isPermaLink="false">email-1a2800783c7ff876</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Group Buys &amp; Vendors</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
+    <description>Mode Designs announces the Prologue Mushroom Forest Edition, featuring a Forest Green top, Mushroom bottom, and Mocha anodized aluminum accents, available for pre-order with January shipping. — ✉ Modedesigns</description>
+  </item>
   <item>
     <title>vialink: edit your RMK / Vial keyboard over Bluetooth with the Vial app (open source, Linux / macOS / Windows)</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/</link>
@@ -2121,26 +2143,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
     <description>The very first EC/HE dual-sensing switches: XVX Whisper 2-in-1 magnetic silent – Topre feel also for your Hall-effect keyboards. — KBD.news</description>
-  </item>
-  <item>
-    <title>Sharkfin configurator</title>
-    <link>https://kbd.news/Sharkfin-configurator-2894.html</link>
-    <guid isPermaLink="false">kbdnews-2894</guid>
-    <pubDate>Tue, 04 Aug 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>Created by JR, Sharkfin is an open-source configurator for keyboards built on ROYUAN hardware. — KBD.news</description>
-  </item>
-  <item>
-    <title>SingaKBD Stinga listed as major display model for SMKX 2026</title>
-    <link>https://www.xportsnews.com/article/2121920</link>
-    <guid isPermaLink="false">email-19fbafe2c328be0c</guid>
-    <pubDate>Sat, 01 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
-    <description>The Stinga keyboard is confirmed as a display model for SMKX 2026, but the store remains password-gated with no verified launch date or pricing. — ✉ Gmail</description>
   </item>
 </channel>
 </rss>
