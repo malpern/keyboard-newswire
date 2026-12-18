@@ -60,6 +60,78 @@
         "mechanical-keyboard"
       ],
       "image": "img/hn-50946942.jpg"
+    },
+    {
+      "id": "reddit-1ynex7i",
+      "title": "KeebHub: Visual ZMK keymap editor that opens PRs and tracks builds",
+      "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ynex7i/i_built_keebhub_a_visual_zmk_keymap_editor_that/",
+      "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ynex7i/i_built_keebhub_a_visual_zmk_keymap_editor_that/",
+      "source": "reddit",
+      "subreddit": "ErgoMechKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "A new hobby project providing a visual keymap editor for ZMK that integrates with GitHub to open PRs and track builds.",
+      "topics": [
+        "firmware",
+        "tools-software"
+      ],
+      "tags": [
+        "zmk",
+        "visualizer",
+        "open-source",
+        "key-remapping"
+      ],
+      "original_title": "I built KeebHub, a visual ZMK keymap editor that opens the PR and follows the build for you",
+      "title_rewritten": true,
+      "title_rewrite_reason": "Removes first-person framing and vague pronouns"
+    },
+    {
+      "id": "reddit-1ynum1l",
+      "title": "Sofle clip-on touchscreen adds on-glass shortcut editing and dongle-free operation",
+      "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ynum1l/my_clipon_sofle_touchscreen_now_edits_its_own/",
+      "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ynum1l/my_clipon_sofle_touchscreen_now_edits_its_own/",
+      "source": "reddit",
+      "subreddit": "ErgoMechKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Update on a custom ZMK-based touchscreen peripheral that adds on-glass shortcut editing and web-based configuration.",
+      "topics": [
+        "firmware",
+        "splits-ergo"
+      ],
+      "tags": [
+        "zmk",
+        "split-keyboard",
+        "custom-firmware",
+        "diy-build"
+      ],
+      "original_title": "My clip-on Sofle touchscreen now edits its own shortcuts, runs without a dongle, and doubles as a TV remote",
+      "title_rewritten": true,
+      "title_rewrite_reason": "First-person framing and vague 'doubles as TV remote' claim not supported by takeaway"
+    },
+    {
+      "id": "reddit-1yno55i",
+      "title": "c!n tester 2.0 — MCU testing in under a second, right from your browser",
+      "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yno55i/cn_tester_20_mcu_testing_in_under_a_second_right/",
+      "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yno55i/cn_tester_20_mcu_testing_in_under_a_second_right/",
+      "source": "reddit",
+      "subreddit": "ErgoMechKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "breaking",
+      "takeaway": "Major update to a browser-based tool for testing microcontrollers and flashing firmware before soldering.",
+      "topics": [
+        "tools-software",
+        "firmware"
+      ],
+      "tags": [
+        "custom-firmware",
+        "diy-build",
+        "open-source",
+        "visualizer"
+      ]
     }
   ]
 }

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/key-remapping/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Key Remapping.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 13:06:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:10:24 +0000</lastBuildDate>
+  <item>
+    <title>KeebHub: Visual ZMK keymap editor that opens PRs and tracks builds</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ynex7i/i_built_keebhub_a_visual_zmk_keymap_editor_that/</link>
+    <guid isPermaLink="false">reddit-1ynex7i</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>A new hobby project providing a visual keymap editor for ZMK that integrates with GitHub to open PRs and track builds. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Tempered: native macOS client for ZMK Studio keymap and profile editing</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yi9gf8/i_built_a_native_macos_client_for_zmk_studio_to/</link>

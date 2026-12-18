@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/tags/zmk/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Zmk.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 13:06:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:10:24 +0000</lastBuildDate>
+  <item>
+    <title>KeebHub: Visual ZMK keymap editor that opens PRs and tracks builds</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ynex7i/i_built_keebhub_a_visual_zmk_keymap_editor_that/</link>
+    <guid isPermaLink="false">reddit-1ynex7i</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>A new hobby project providing a visual keymap editor for ZMK that integrates with GitHub to open PRs and track builds. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Sofle clip-on touchscreen adds on-glass shortcut editing and dongle-free operation</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ynum1l/my_clipon_sofle_touchscreen_now_edits_its_own/</link>
+    <guid isPermaLink="false">reddit-1ynum1l</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Update on a custom ZMK-based touchscreen peripheral that adds on-glass shortcut editing and web-based configuration. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>How to debug battery life in ZMK</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ylihir/how_to_debug_battery_life_in_zmk/</link>

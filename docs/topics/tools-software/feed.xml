@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/topics/tools-software/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Software utilities relevant to keyboard users: launchers, shortcut managers, dotfile/config tools, productivity tools, programming tooling adjacent to the hobby.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 13:06:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:10:24 +0000</lastBuildDate>
   <item>
     <title>Raycast Agents</title>
     <link>https://www.raycast.com/agents</link>
@@ -26,6 +26,28 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>3 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>KeebHub: Visual ZMK keymap editor that opens PRs and tracks builds</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ynex7i/i_built_keebhub_a_visual_zmk_keymap_editor_that/</link>
+    <guid isPermaLink="false">reddit-1ynex7i</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>A new hobby project providing a visual keymap editor for ZMK that integrates with GitHub to open PRs and track builds. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>c!n tester 2.0 — MCU testing in under a second, right from your browser</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yno55i/cn_tester_20_mcu_testing_in_under_a_second_right/</link>
+    <guid isPermaLink="false">reddit-1yno55i</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Tools &amp; Software</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Major update to a browser-based tool for testing microcontrollers and flashing firmware before soldering. — r/ErgoMechKeyboards</description>
   </item>
   <item>
     <title>vialink: edit your RMK / Vial keyboard over Bluetooth with the Vial app (open source, Linux / macOS / Windows)</title>
