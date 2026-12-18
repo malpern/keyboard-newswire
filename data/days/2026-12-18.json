@@ -132,6 +132,30 @@
         "open-source",
         "visualizer"
       ]
+    },
+    {
+      "id": "email-1a2872d152e4b7e9",
+      "title": "Station Sciences opens pre-orders for Duo Fold MagSafe keyboard",
+      "url": "https://www.stationsciences.com/duo-fold?utm_source=email&utm_campaign=preorder-launch#preorder",
+      "discussion_url": "https://www.stationsciences.com/duo-fold?utm_source=email&utm_campaign=preorder-launch#preorder",
+      "source": "email",
+      "subreddit": null,
+      "via": "Updates",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Station Sciences launched pre-orders for the Duo Fold, a folding MagSafe keyboard for the iPhone Duo, requiring 3,000 orders to proceed to production with delivery expected in fall 2027.",
+      "sender": "Jarren at Station <hello@updates.stationsciences.com>",
+      "topics": [
+        "group-buys-vendors",
+        "builds-hardware"
+      ],
+      "tags": [
+        "vendor-practices",
+        "mechanical-keyboard",
+        "pricing"
+      ],
+      "image": "img/email-1a2872d152e4b7e9.jpg"
     }
   ]
 }
