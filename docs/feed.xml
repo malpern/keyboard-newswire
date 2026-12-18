@@ -6,7 +6,37 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:22:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:03:38 +0000</lastBuildDate>
+  <item>
+    <title>Show HN: Turn your keyboard into a mechanical keyboard</title>
+    <link>https://onekeystroke.com/sounds/cherry-mx-black</link>
+    <guid isPermaLink="false">hn-50941949</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>5 pts · 1 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Raycast Agents</title>
+    <link>https://www.raycast.com/agents</link>
+    <guid isPermaLink="false">hn-50938090</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>4 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Show HN: Clackinator – Mechanical keyboard sounds for Mac</title>
+    <link>https://clackinator.explosion.fun/</link>
+    <guid isPermaLink="false">hn-50946942</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>3 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>DynaCap PCBs released and GMK Gorp preorder extended</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a2825f8eb6f8e63/</link>
@@ -2114,37 +2144,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Kineticlabs</source>
     <description>Kinetic Labs announces the Max102 Chalk Edition, a pre-built 102-key mechanical keyboard with CNC aluminum, hot-swap sockets, and wireless connectivity, priced at $239.99. — ✉ Kineticlabs</description>
-  </item>
-  <item>
-    <title>CannonKeys extends Blaine V2: SE group buy by one week</title>
-    <link>https://malpern.github.io/keyboard-wire/email/19fe21c005d5d66f/</link>
-    <guid isPermaLink="false">email-19fe21c005d5d66f</guid>
-    <pubDate>Sun, 09 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>The group buy for the Blaine V2: SE keyboard has been extended for another week, with proxies listed for US, OCE, CN, EU, UK, and CA regions. — ✉ Cannonkeys</description>
-  </item>
-  <item>
-    <title>Show HN: I spent 2 years designing a mechanical Magic Keyboard</title>
-    <link>https://electronicmaterialsoffice.com/</link>
-    <guid isPermaLink="false">hn-49197137</guid>
-    <pubDate>Fri, 07 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>274 pts · 232 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Show HN: Keychange, macOS input source switching per keyboard, not per app</title>
-    <link>https://keychange.dev</link>
-    <guid isPermaLink="false">hn-49197968</guid>
-    <pubDate>Fri, 07 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Remapping &amp; Layouts</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>2 pts · 1 comments · Hacker News</description>
   </item>
 </channel>
 </rss>

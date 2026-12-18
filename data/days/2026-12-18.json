@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "hn-50941949",
+      "title": "Show HN: Turn your keyboard into a mechanical keyboard",
+      "url": "https://onekeystroke.com/sounds/cherry-mx-black",
+      "discussion_url": "https://news.ycombinator.com/item?id=50941949",
+      "source": "hn",
+      "subreddit": null,
+      "score": 5,
+      "comments": 1,
+      "category": "evergreen",
+      "takeaway": "",
+      "topics": [
+        "keycaps-aesthetics"
+      ],
+      "tags": [
+        "sound-effects",
+        "mechanical-keyboard"
+      ]
+    },
+    {
+      "id": "hn-50938090",
+      "title": "Raycast Agents",
+      "url": "https://www.raycast.com/agents",
+      "discussion_url": "https://news.ycombinator.com/item?id=50938090",
+      "source": "hn",
+      "subreddit": null,
+      "score": 4,
+      "comments": 0,
+      "category": "evergreen",
+      "takeaway": "",
+      "topics": [
+        "tools-software"
+      ],
+      "tags": [
+        "macos-utilities",
+        "shortcut-manager"
+      ],
+      "image": "img/hn-50938090.jpg"
+    },
+    {
+      "id": "hn-50946942",
+      "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+      "url": "https://clackinator.explosion.fun/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50946942",
+      "source": "hn",
+      "subreddit": null,
+      "score": 3,
+      "comments": 0,
+      "category": "evergreen",
+      "takeaway": "",
+      "topics": [
+        "tools-software"
+      ],
+      "tags": [
+        "macos-utilities",
+        "sound-effects",
+        "mechanical-keyboard"
+      ],
+      "image": "img/hn-50946942.jpg"
+    }
+  ]
+}
