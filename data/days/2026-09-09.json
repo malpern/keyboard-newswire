@@ -66,25 +66,25 @@
             "vendor": "Kono Store",
             "url": "https://kono.store/collections/all-products-list/products/gmk-boho",
             "host": "kono.store",
-            "metadata_fetched_at": "2026-12-18T13:06:28.700701+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:45.782280+00:00"
           },
           {
             "vendor": "Ashkeebs",
             "url": "https://www.ashkeebs.com/product/gmk-boho-keycaps-deskmat/",
             "host": "www.ashkeebs.com",
-            "metadata_fetched_at": "2026-12-18T13:06:28.700846+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:45.782338+00:00"
           },
           {
             "vendor": "SwitchKeys",
             "url": "https://www.switchkeys.com.au/products/gmk-boho-group-buy",
             "host": "www.switchkeys.com.au",
-            "metadata_fetched_at": "2026-12-18T13:06:28.883105+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:45.911937+00:00"
           },
           {
             "vendor": "Proto[Typist]",
             "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-gmk-boho",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-18T13:06:29.027426+00:00",
+            "metadata_fetched_at": "2026-12-19T13:06:46.046120+00:00",
             "price_low": 1583,
             "price_high": 8833,
             "currency": "GBP",
@@ -94,25 +94,25 @@
             "vendor": "MyKeyboard",
             "url": "https://mykeyboard.eu/catalogue/category/group-buys/keycaps/gmk-boho_513/",
             "host": "mykeyboard.eu",
-            "metadata_fetched_at": "2026-12-18T13:06:29.027499+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:46.046162+00:00"
           },
           {
             "vendor": "iLumkb",
             "url": "https://ilumkb.com/search?q=GMK+Boho",
             "host": "ilumkb.com",
-            "metadata_fetched_at": "2026-12-18T13:06:29.027530+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:46.046175+00:00"
           },
           {
             "vendor": "zFrontier",
             "url": "https://www.zfrontier.com/app/mch/BdkRmq7eP0No",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2026-12-18T13:06:29.027553+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:46.046183+00:00"
           },
           {
             "vendor": "Nerd Cables",
             "url": "https://www.nerdcables.com/product-page/vagabond-gmk-boho",
             "host": "www.nerdcables.com",
-            "metadata_fetched_at": "2026-12-18T13:06:29.027574+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:46.046191+00:00"
           }
         ],
         "starts_at": "2027-06-08",
@@ -180,7 +180,7 @@
             "vendor": "Data General 6246",
             "url": "https://deskthority.net/wiki/Data_General_6246",
             "host": "deskthority.net",
-            "metadata_fetched_at": "2026-12-18T13:06:29.027775+00:00"
+            "metadata_fetched_at": "2026-12-19T13:06:46.046200+00:00"
           }
         ],
         "related_threads": [

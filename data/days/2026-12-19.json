@@ -65,7 +65,8 @@
           {
             "vendor": "https://www.nyxkeys.com/products/scarab",
             "url": "https://www.nyxkeys.com/products/scarab",
-            "host": "www.nyxkeys.com"
+            "host": "www.nyxkeys.com",
+            "metadata_fetched_at": "2026-12-19T13:06:25.383486+00:00"
           }
         ]
       },
