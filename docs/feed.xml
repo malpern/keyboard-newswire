@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 13:09:47 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 13:17:50 +0000</lastBuildDate>
   <item>
     <title>Raycast Agents</title>
     <link>https://www.raycast.com/blog/introducing-raycast-agents</link>
@@ -37,6 +37,28 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
     <description>User shares a Kanata configuration for a YIVU Borne and laptop, utilizing Claude Code to generate the remapping setup. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Iikagen releases new keyboard with thumb unit on BOOTH</title>
+    <link>https://link.pixiv.net/ls/click?upn=u001.9d3mWisdYos-2FAHwpbW09EjiOfczP6-2BH07zgZTk1mk1QnFbMneNYeAZDoQfSaR8pgHM47kkW12z-2Buns8Csyw4Mjo1211q7PxFYw2aRI2Do-2BzccD87RefByQO1TeMBGiL-2FRbAaqOyNYHIwjcgYz5y5ibNWA95PGm7S-2FBd5kIRoOuxmOj92-2F0jkvv84oj-2BH3BEGJ-lO_gBo4CVOMEuFVQCCVCcsg-2FmJ50tTfY-2B6V4x0pi-2B9r6L4BCxEFSQPfDMBdeQtyDPr6ghlvEl6BksiBSk2Oo3q7eYGD0SXr8sTcyoTL2aMXwiaSGSunTNiVT6IXVYpefJKPkBn8ExXAZufgccZJIANn0-2FDEtIWBee93jlCjju-2B9lpzGownCgUuqlLxWhwvAgxAObvRJgkFogq5bQnIhO6IYWVe1b9qdsaL0-2FbPbixNvqHf36nm8-2FOPzyB27AIv31PWZz0YroIyvRMkFQQkvXZQ2gyhwBv032OFkkX-2B-2FlFeUW4CoCQxoDaAO0VWHmE-2FSlNUe</link>
+    <guid isPermaLink="false">email-1a28bf749c0ec5d1</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Booth</source>
+    <description>Japanese maker Iikagen has listed a new keyboard featuring a thumb unit for 12,000 yen on the BOOTH marketplace. — ✉ Booth</description>
+  </item>
+  <item>
+    <title>GMK Analog Dreams and Arcade keycaps restocked at proto[Typist]</title>
+    <link>https://prototypist.net/_t/c/v3/AADIRzIxA7ETd9MNVYeyPPX78uwin-9FKDLU3W9R8impDhnGrveT0I5PShwdeh66uSsNKWEijpHowO9ehPeMBuio5lRQYk5iSEEyEj8w-7qCZ7r9CJ0sli7S-kGuVes7iR5vNUcNjuHc9x2Oe42ZAHLqs89XLaUoRIJPEAQbPocjmDU4jqt0d8hiAXPtTKq1trOZfOxEd3ub5y-84CUNwITbz3NiXKhyHIOsE05w2T3GiXL61BVByhcnQzsyzs94PjmjFXv_aAGf-Cuic_tBAAafXVU8Z2cLx6afXErdoclJ_7day2AjENQppu29DG1foMmCymvVaFmRU-Iys_9nfaX2NUa_Udsk4LeMsOKh7miUqII2TDEGB5N23P41tPCcxy-Q5xx6AHW4ut8WkRI1A4HuRVRtAsYu7-DpNFPOazgIfFxtTdVOrHhz1S3HmIx61r4YIC20eOpVns09aRq62hxBI9juK5QgVsgSvtrP</link>
+    <guid isPermaLink="false">email-1a289a5afc977b1d</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Prototypist</source>
+    <description>GMK Analog Dreams (R3) and Arcade keycap sets have arrived in stock, with limited spares available after group buy shipments. — ✉ Prototypist</description>
   </item>
   <item>
     <title>Show HN: Turn your keyboard into a mechanical keyboard</title>
@@ -2124,27 +2146,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
     <description>Omnitype is offering a GMK Botanical keycap bundle as part of their Firsty Thursday promotion. — ✉ Omnitype</description>
-  </item>
-  <item>
-    <title>thecaptainsterling streaming Sebas TH Edition Keyboard Kit build</title>
-    <link>https://www.twitch.tv/?tt_content=twitch_favorite_up&amp;tt_email_id=8a60e5a9-be40-47c8-a757-207b1484ff7b&amp;tt_medium=email</link>
-    <guid isPermaLink="false">email-19ffb704aceccfc5</guid>
-    <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Twitch</source>
-    <description>Streamer thecaptainsterling is live building the Sebas TH Edition Keyboard Kit. — ✉ Twitch</description>
-  </item>
-  <item>
-    <title>Show HN: OpenMicroKbd: $40 open source alternative to Codex Micro Keyboard</title>
-    <link>https://openmicrokbd.org/</link>
-    <guid isPermaLink="false">hn-49272573</guid>
-    <pubDate>Thu, 13 Aug 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Builds &amp; Hardware</category>
-    <category>Firmware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>2 pts · 0 comments · Hacker News</description>
   </item>
 </channel>
 </rss>
