@@ -6,7 +6,27 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 13:17:31 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 13:03:24 +0000</lastBuildDate>
+  <item>
+    <title>Raycast Agents</title>
+    <link>https://www.raycast.com/blog/introducing-raycast-agents</link>
+    <guid isPermaLink="false">hn-50957658</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>2 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Announcing: Raycast Agents</title>
+    <link>https://www.raycast.com/agents</link>
+    <guid isPermaLink="false">hn-50952167</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>1 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>Show HN: Turn your keyboard into a mechanical keyboard</title>
     <link>https://onekeystroke.com/sounds/cherry-mx-black</link>
@@ -2125,26 +2145,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
     <description>Mode Designs has opened pre-orders for the Sonnet keyboard kit. — ✉ Modedesigns</description>
-  </item>
-  <item>
-    <title>Apiary Keyboards live stream: Building a Keycult 1800</title>
-    <link>https://www.twitch.tv/?tt_content=twitch_favorite_up&amp;tt_email_id=3085761a-cc9d-4fa5-aca7-04e9714cc076&amp;tt_medium=email</link>
-    <guid isPermaLink="false">email-19ff26cb62d8ba92</guid>
-    <pubDate>Wed, 12 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Twitch</source>
-    <description>Twitch notification for a live stream by Apiary Keyboards featuring the assembly of a Keycult 1800 keyboard. — ✉ Twitch</description>
-  </item>
-  <item>
-    <title>thecaptainsterling streaming Sensy Lab Supernova Keyboard Kit</title>
-    <link>https://www.twitch.tv/?tt_content=twitch_favorite_up&amp;tt_email_id=b5640e60-cc6e-454a-8ce9-f10062344d15&amp;tt_medium=email</link>
-    <guid isPermaLink="false">email-19ff13ae56d20c51</guid>
-    <pubDate>Wed, 12 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Twitch</source>
-    <description>Streamer thecaptainsterling is live building the Sensy Lab Supernova Keyboard Kit. — ✉ Twitch</description>
   </item>
 </channel>
 </rss>

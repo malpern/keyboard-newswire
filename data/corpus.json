@@ -3,6 +3,53 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "hn-50957658",
+          "title": "Raycast Agents",
+          "url": "https://www.raycast.com/blog/introducing-raycast-agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=50957658",
+          "source": "hn",
+          "subreddit": null,
+          "score": 2,
+          "comments": 0,
+          "category": "evergreen",
+          "takeaway": "",
+          "topics": [
+            "tools-software"
+          ],
+          "tags": [
+            "macos-utilities",
+            "shortcut-manager",
+            "ide"
+          ],
+          "image": "img/hn-50957658.jpg"
+        },
+        {
+          "id": "hn-50952167",
+          "title": "Announcing: Raycast Agents",
+          "url": "https://www.raycast.com/agents",
+          "discussion_url": "https://news.ycombinator.com/item?id=50952167",
+          "source": "hn",
+          "subreddit": null,
+          "score": 1,
+          "comments": 0,
+          "category": "evergreen",
+          "takeaway": "",
+          "topics": [
+            "tools-software"
+          ],
+          "tags": [
+            "macos-utilities",
+            "shortcut-manager",
+            "ide"
+          ],
+          "image": "img/hn-50952167.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "items": [
         {
