@@ -44,7 +44,7 @@
             "vendor": "DeltaKeyCo",
             "url": "https://deltakeyco.com/products/kkb-cobalt",
             "host": "deltakeyco.com",
-            "metadata_fetched_at": "2026-12-19T13:06:48.319455+00:00",
+            "metadata_fetched_at": "2026-12-19T19:38:32.054595+00:00",
             "price_low": 2100,
             "price_high": 11500,
             "available": true
@@ -53,7 +53,7 @@
             "vendor": "Monacokeys",
             "url": "https://monacokeys.de/products/kkb-cobalt-cherry-profile-abs-double-shot-keycap-set",
             "host": "monacokeys.de",
-            "metadata_fetched_at": "2026-12-19T13:06:48.461780+00:00",
+            "metadata_fetched_at": "2026-12-19T19:38:32.243975+00:00",
             "price_low": 1790,
             "price_high": 9900,
             "available": false
@@ -62,7 +62,7 @@
             "vendor": "Divinikey",
             "url": "https://divinikey.com/products/keykobo-cobalt-keycaps",
             "host": "divinikey.com",
-            "metadata_fetched_at": "2026-12-19T13:06:48.594646+00:00",
+            "metadata_fetched_at": "2026-12-19T19:38:32.370477+00:00",
             "price_low": 2000,
             "price_high": 9900,
             "available": true
@@ -71,7 +71,7 @@
             "vendor": "Proto[Typist]",
             "url": "https://prototypist.net/products/group-buy-kkb-cobalt",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-19T13:06:48.727501+00:00",
+            "metadata_fetched_at": "2026-12-19T19:38:32.512092+00:00",
             "price_low": 1250,
             "price_high": 7000,
             "currency": "GBP",
@@ -81,25 +81,25 @@
             "vendor": "KeebzNCables",
             "url": "https://www.keebzncables.com/",
             "host": "www.keebzncables.com",
-            "metadata_fetched_at": "2026-12-19T13:06:48.727538+00:00"
+            "metadata_fetched_at": "2026-12-19T19:38:32.512130+00:00"
           },
           {
             "vendor": "Zfrontier",
             "url": "https://www.zfrontier.com/",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2026-12-19T13:06:48.727548+00:00"
+            "metadata_fetched_at": "2026-12-19T19:38:32.512140+00:00"
           },
           {
             "vendor": "Geon",
             "url": "https://geon.works/",
             "host": "geon.works",
-            "metadata_fetched_at": "2026-12-19T13:06:48.727568+00:00"
+            "metadata_fetched_at": "2026-12-19T19:38:32.512148+00:00"
           },
           {
             "vendor": "Ktechs.store",
             "url": "https://ktechs.store/products/keykobo-cobalt",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-19T13:06:49.327831+00:00",
+            "metadata_fetched_at": "2026-12-19T19:38:32.934021+00:00",
             "price_low": 2200,
             "price_high": 11400,
             "currency": "SGD",
@@ -109,7 +109,7 @@
             "vendor": "Unikeys",
             "url": "https://unikeyboards.com/collections/keyboard-keycaps/products/gb-keykobo-cobalt-abs-double-shot-keycap-set",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2026-12-19T13:06:49.476868+00:00",
+            "metadata_fetched_at": "2026-12-19T19:38:33.073130+00:00",
             "price_low": 1700,
             "price_high": 8900,
             "available": true
@@ -118,13 +118,13 @@
             "vendor": "Keykobo",
             "url": "https://www.keykobo.com/",
             "host": "www.keykobo.com",
-            "metadata_fetched_at": "2026-12-19T13:06:49.476906+00:00"
+            "metadata_fetched_at": "2026-12-19T19:38:33.073170+00:00"
           },
           {
             "vendor": "Khor",
             "url": "https://khor.store/",
             "host": "khor.store",
-            "metadata_fetched_at": "2026-12-19T13:06:49.476916+00:00"
+            "metadata_fetched_at": "2026-12-19T19:38:33.073182+00:00"
           }
         ],
         "status": "ended"
