@@ -93,7 +93,7 @@
             "vendor": "Divinikey",
             "url": "https://divinikey.com/products/swg-retroguardia-keycaps",
             "host": "divinikey.com",
-            "metadata_fetched_at": "2026-12-19T19:38:14.179382+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:18.217466+00:00",
             "price_low": 1300,
             "price_high": 7000,
             "available": false
@@ -102,7 +102,7 @@
             "vendor": "Delta Key Co.",
             "url": "https://deltakeyco.com/products/swg-retroguardia",
             "host": "deltakeyco.com",
-            "metadata_fetched_at": "2026-12-19T19:38:14.304227+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:18.334548+00:00",
             "price_low": 1500,
             "price_high": 6750,
             "available": true
@@ -111,7 +111,7 @@
             "vendor": "Prototypist",
             "url": "https://prototypist.net/products/swg-retroguardia-keycap-set-group-buy",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-19T19:38:14.442011+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:18.456860+00:00",
             "price_low": 1000,
             "price_high": 5333,
             "currency": "GBP",
@@ -121,7 +121,7 @@
             "vendor": "KeyBay.tech",
             "url": "https://keybay.tech/products/gb-swg-retroguardia-abs-keycaps",
             "host": "keybay.tech",
-            "metadata_fetched_at": "2026-12-19T19:38:14.596179+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:18.650094+00:00",
             "price_low": 1900,
             "price_high": 9900,
             "available": false
@@ -130,7 +130,7 @@
             "vendor": "Qwertyqop",
             "url": "https://qwertyqop.com/products/swg-retroguardia-keycaps",
             "host": "qwertyqop.com",
-            "metadata_fetched_at": "2026-12-19T19:38:14.746713+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:18.817937+00:00",
             "price_low": 2100,
             "price_high": 10200,
             "available": false
@@ -139,7 +139,7 @@
             "vendor": "Switchkeys",
             "url": "https://www.switchkeys.com.au/products/swg-retroguardia",
             "host": "www.switchkeys.com.au",
-            "metadata_fetched_at": "2026-12-19T19:38:14.903169+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:19.012607+00:00",
             "price_low": 2500,
             "price_high": 10499,
             "available": true
@@ -148,7 +148,7 @@
             "vendor": "Swagkeys",
             "url": "https://swagkeys.com/products/group-buy-swg-retroguardia",
             "host": "swagkeys.com",
-            "metadata_fetched_at": "2026-12-19T19:38:15.040575+00:00",
+            "metadata_fetched_at": "2026-12-20T13:06:19.148786+00:00",
             "price_low": 1300,
             "price_high": 7000,
             "available": true
@@ -157,13 +157,13 @@
             "vendor": "KR",
             "url": "https://www.swagkey.kr/235/?idx=1970",
             "host": "www.swagkey.kr",
-            "metadata_fetched_at": "2026-12-19T19:38:15.040636+00:00"
+            "metadata_fetched_at": "2026-12-20T13:06:19.148897+00:00"
           },
           {
             "vendor": "raz.wtf",
             "url": "https://raz.wtf/projects/swg-retroguardia",
             "host": "raz.wtf",
-            "metadata_fetched_at": "2026-12-19T19:38:15.040653+00:00"
+            "metadata_fetched_at": "2026-12-20T13:06:19.148909+00:00"
           }
         ],
         "related_threads": [
