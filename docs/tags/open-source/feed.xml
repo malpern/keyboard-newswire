@@ -6,7 +6,28 @@
   <atom:link href="https://keyboard-newswire.com/tags/open-source/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Open Source.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 20 Dec 2026 13:07:01 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 13:10:33 +0000</lastBuildDate>
+  <item>
+    <title>QMK community module adds Callum-style mods with tweaked re-tapping logic</title>
+    <link>https://reddit.com/r/olkb/comments/1ypaq4x/i_made_callumstyle_mods_into_a_qmk_community/</link>
+    <guid isPermaLink="false">reddit-1ypaq4x</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Turned Callum Oakley's scripts into a cleaner QMK community module with tweaked re-tapping and hold-release logic. — r/olkb</description>
+  </item>
+  <item>
+    <title>QMK for several Redragon 8051 MCU keyboards</title>
+    <link>https://reddit.com/r/olkb/comments/1yowxpg/qmk_for_several_redragon_8051_mcu_keyboards/</link>
+    <guid isPermaLink="false">reddit-1yowxpg</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Announced new releases adding QMK support to multiple Redragon keyboards using WCH CH555-family 8051 microcontrollers. — r/olkb</description>
+  </item>
   <item>
     <title>KeebHub: Visual ZMK keymap editor that opens PRs and tracks builds</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ynex7i/i_built_keebhub_a_visual_zmk_keymap_editor_that/</link>

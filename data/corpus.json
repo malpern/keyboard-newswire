@@ -3,6 +3,56 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "reddit-1ypaq4x",
+          "title": "QMK community module adds Callum-style mods with tweaked re-tapping logic",
+          "url": "https://reddit.com/r/olkb/comments/1ypaq4x/i_made_callumstyle_mods_into_a_qmk_community/",
+          "discussion_url": "https://reddit.com/r/olkb/comments/1ypaq4x/i_made_callumstyle_mods_into_a_qmk_community/",
+          "source": "reddit",
+          "subreddit": "olkb",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Turned Callum Oakley's scripts into a cleaner QMK community module with tweaked re-tapping and hold-release logic.",
+          "topics": [
+            "firmware",
+            "remapping-layouts"
+          ],
+          "tags": [
+            "qmk",
+            "home-row-mods",
+            "key-remapping",
+            "open-source"
+          ],
+          "original_title": "I made Callum-style mods into a QMK community module",
+          "title_rewritten": true,
+          "title_rewrite_reason": "First-person framing and vague 'I made'"
+        },
+        {
+          "id": "reddit-1yowxpg",
+          "title": "QMK for several Redragon 8051 MCU keyboards",
+          "url": "https://reddit.com/r/olkb/comments/1yowxpg/qmk_for_several_redragon_8051_mcu_keyboards/",
+          "discussion_url": "https://reddit.com/r/olkb/comments/1yowxpg/qmk_for_several_redragon_8051_mcu_keyboards/",
+          "source": "reddit",
+          "subreddit": "olkb",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Announced new releases adding QMK support to multiple Redragon keyboards using WCH CH555-family 8051 microcontrollers.",
+          "topics": [
+            "firmware"
+          ],
+          "tags": [
+            "qmk",
+            "custom-firmware",
+            "open-source"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "items": [
         {

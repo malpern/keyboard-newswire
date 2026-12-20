@@ -6,7 +6,28 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 20 Dec 2026 13:07:01 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 13:10:33 +0000</lastBuildDate>
+  <item>
+    <title>QMK community module adds Callum-style mods with tweaked re-tapping logic</title>
+    <link>https://reddit.com/r/olkb/comments/1ypaq4x/i_made_callumstyle_mods_into_a_qmk_community/</link>
+    <guid isPermaLink="false">reddit-1ypaq4x</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Turned Callum Oakley's scripts into a cleaner QMK community module with tweaked re-tapping and hold-release logic. — r/olkb</description>
+  </item>
+  <item>
+    <title>QMK for several Redragon 8051 MCU keyboards</title>
+    <link>https://reddit.com/r/olkb/comments/1yowxpg/qmk_for_several_redragon_8051_mcu_keyboards/</link>
+    <guid isPermaLink="false">reddit-1yowxpg</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Announced new releases adding QMK support to multiple Redragon keyboards using WCH CH555-family 8051 microcontrollers. — r/olkb</description>
+  </item>
   <item>
     <title>Raycast Agents</title>
     <link>https://www.raycast.com/blog/introducing-raycast-agents</link>
@@ -2125,27 +2146,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
     <description>Omnitype has released a new product called PBTfans Thermal, available on their website. — ✉ Omnitype</description>
-  </item>
-  <item>
-    <title>Apiary Keyboards streams Keycult 1800 build</title>
-    <link>https://www.twitch.tv/?tt_content=twitch_favorite_up&amp;tt_email_id=ccab7468-8b77-4907-a702-0f52e4dcd5cc&amp;tt_medium=email</link>
-    <guid isPermaLink="false">email-19ffcbca5d62c9fb</guid>
-    <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Twitch</source>
-    <description>Twitch streamer Apiary Keyboards is live building a Keycult 1800 keyboard. — ✉ Twitch</description>
-  </item>
-  <item>
-    <title>Omnitype Firsty Thursday: GMK Botanical Bundle</title>
-    <link>https://malpern.github.io/keyboard-wire/email/19ffba0766e9b26a/</link>
-    <guid isPermaLink="false">email-19ffba0766e9b26a</guid>
-    <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
-    <description>Omnitype is offering a GMK Botanical keycap bundle as part of their Firsty Thursday promotion. — ✉ Omnitype</description>
   </item>
 </channel>
 </rss>
