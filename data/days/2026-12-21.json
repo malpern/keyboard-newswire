@@ -43,6 +43,55 @@
         "vendor-practices"
       ],
       "image": "img/hn-50978720.jpg"
+    },
+    {
+      "id": "geekhack-105770",
+      "title": "[GB] Rukia - polycarb - round 2",
+      "url": "https://geekhack.org/index.php?topic=105770.0",
+      "discussion_url": "https://geekhack.org/index.php?topic=105770.0",
+      "source": "geekhack",
+      "subreddit": null,
+      "via": "Geekhack · Group Buys",
+      "score": 1237154,
+      "comments": 49,
+      "category": "breaking",
+      "takeaway": "Well, this launched a while ago. There are many reasons I didn't hype it up too much, or even make a GB page. We're all going through a lot right now, and there are so many more important things than keyboards. I didn't feel right shilling super hard when people weren't even sure if they could keep their jobs. So I put something out that was manageable and fun--two special versions: my version of an \"end game\" dream machine, and a themed LE Rukia for lovers of space opera. I also made the PC version \"unlimited,\" so people don't feel like they have to compete to get and keep a slot, possibly pu",
+      "topics": [
+        "group-buys-vendors",
+        "keycaps-aesthetics"
+      ],
+      "type": "GB",
+      "images_remote": [
+        "https://geekhack.org/index.php?PHPSESSID=fiqo6qvr0blim0b1sn5k4iu1bk9ee149&action=dlattach;topic=105770.0;attach=240005;image"
+      ],
+      "gb": {
+        "vendor_links": [
+          {
+            "vendor": "https://mintautumn.com",
+            "url": "https://mintautumn.com",
+            "host": "mintautumn.com"
+          },
+          {
+            "vendor": "https://discordapp.com/invite/eJrjdtg",
+            "url": "https://discordapp.com/invite/eJrjdtg",
+            "host": "discordapp.com"
+          },
+          {
+            "vendor": "https://caniusevia.com/docs/download_firmware",
+            "url": "https://caniusevia.com/docs/download_firmware",
+            "host": "caniusevia.com"
+          }
+        ]
+      },
+      "tags": [
+        "group-buy",
+        "keycap-design",
+        "mechanical-keyboard"
+      ],
+      "images": [
+        "img/geekhack-105770-0.jpg"
+      ],
+      "image": "img/geekhack-105770-0.jpg"
     }
   ]
 }
