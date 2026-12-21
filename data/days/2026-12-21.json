@@ -69,17 +69,20 @@
           {
             "vendor": "https://mintautumn.com",
             "url": "https://mintautumn.com",
-            "host": "mintautumn.com"
+            "host": "mintautumn.com",
+            "metadata_fetched_at": "2026-12-21T13:06:30.722217+00:00"
           },
           {
             "vendor": "https://discordapp.com/invite/eJrjdtg",
             "url": "https://discordapp.com/invite/eJrjdtg",
-            "host": "discordapp.com"
+            "host": "discordapp.com",
+            "metadata_fetched_at": "2026-12-21T13:06:30.722421+00:00"
           },
           {
             "vendor": "https://caniusevia.com/docs/download_firmware",
             "url": "https://caniusevia.com/docs/download_firmware",
-            "host": "caniusevia.com"
+            "host": "caniusevia.com",
+            "metadata_fetched_at": "2026-12-21T13:06:30.722428+00:00"
           }
         ]
       },
