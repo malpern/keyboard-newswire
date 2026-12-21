@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 20 Dec 2026 13:10:33 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:03:52 +0000</lastBuildDate>
+  <item>
+    <title>Keychron Firmware Compromised</title>
+    <link>https://www.notebookcheck.net/Popular-keyboard-brand-issues-malware-warning-over-hijacked-official-download-links.1484078.0.html</link>
+    <guid isPermaLink="false">hn-50981570</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Community</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>6 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Show HN: Getkeebs, a cross-vendor search for mechanical keyboards</title>
+    <link>https://getkeebs.com</link>
+    <guid isPermaLink="false">hn-50978720</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <category>Community</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>3 pts · 2 comments · Hacker News</description>
+  </item>
   <item>
     <title>QMK community module adds Callum-style mods with tweaked re-tapping logic</title>
     <link>https://reddit.com/r/olkb/comments/1ypaq4x/i_made_callumstyle_mods_into_a_qmk_community/</link>
@@ -2126,26 +2148,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
     <description>Stinga60 raffle remains 'coming soon' with no active entry URL; pricing is $580/$585 with fulfillment expected late Q2–early Q3 2027. — ✉ Gmail</description>
-  </item>
-  <item>
-    <title>BRG Kohaku found</title>
-    <link>https://mail.google.com/mail/u/0/#all/1a000287c420f4b6</link>
-    <guid isPermaLink="false">email-1a000287c420f4b6</guid>
-    <pubDate>Sat, 15 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
-    <description>Micah Alpern reports the discovery of a BRG Kohaku keyboard. — ✉ Gmail</description>
-  </item>
-  <item>
-    <title>Omnitype releases PBTfans Thermal</title>
-    <link>https://omnitype.com/products/pbtfans-thermal</link>
-    <guid isPermaLink="false">email-19ffdf9e6854e8b9</guid>
-    <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
-    <description>Omnitype has released a new product called PBTfans Thermal, available on their website. — ✉ Omnitype</description>
   </item>
 </channel>
 </rss>

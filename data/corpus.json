@@ -3,6 +3,54 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "hn-50981570",
+          "title": "Keychron Firmware Compromised",
+          "url": "https://www.notebookcheck.net/Popular-keyboard-brand-issues-malware-warning-over-hijacked-official-download-links.1484078.0.html",
+          "discussion_url": "https://news.ycombinator.com/item?id=50981570",
+          "source": "hn",
+          "subreddit": null,
+          "score": 6,
+          "comments": 0,
+          "category": "evergreen",
+          "takeaway": "",
+          "topics": [
+            "firmware",
+            "community"
+          ],
+          "tags": [
+            "vendor-practices",
+            "custom-firmware"
+          ],
+          "image": "img/hn-50981570.jpg"
+        },
+        {
+          "id": "hn-50978720",
+          "title": "Show HN: Getkeebs, a cross-vendor search for mechanical keyboards",
+          "url": "https://getkeebs.com",
+          "discussion_url": "https://news.ycombinator.com/item?id=50978720",
+          "source": "hn",
+          "subreddit": null,
+          "score": 3,
+          "comments": 2,
+          "category": "evergreen",
+          "takeaway": "",
+          "topics": [
+            "tools-software",
+            "community"
+          ],
+          "tags": [
+            "mechanical-keyboard",
+            "pricing",
+            "vendor-practices"
+          ],
+          "image": "img/hn-50978720.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "items": [
         {
