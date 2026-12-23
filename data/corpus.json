@@ -3,6 +3,129 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "geekhack-127384",
+          "title": "[IC] SA Slopes",
+          "url": "https://geekhack.org/index.php?topic=127384.0",
+          "discussion_url": "https://geekhack.org/index.php?topic=127384.0",
+          "source": "geekhack",
+          "subreddit": null,
+          "via": "Geekhack · Interest Checks",
+          "score": 23533,
+          "comments": 3,
+          "category": "breaking",
+          "takeaway": "SA Slopes Welcome to Slopes, a ski-inspired keycap set. This set is meant to capture the serenity that we find on top of a mountain and the familiar signs we see on our way down. The SA profile helps project that feeling, with its tall caps simulating the peaks we ride and the ABS plastic slowly glossing over to emulate the sheen of sunlight hitting the snow. I hope this set embodies a bit of your love for skiing or the winter wilderness. Please enjoy. >> IC Form << > Discord < Inspiration & Color Matching Photo: Aaron Rolph . Here are some good shots for capturing the feeling I am pursuing. S",
+          "topics": [
+            "group-buys-vendors",
+            "keycaps-aesthetics"
+          ],
+          "type": "IC",
+          "images_remote": [
+            "https://i.imgur.com/FmnlDQW.jpeg",
+            "https://i.imgur.com/1Nz0o92.png",
+            "https://i.imgur.com/kPiJg7k.jpeg",
+            "https://i.imgur.com/zB6sgHF.jpeg",
+            "https://i.imgur.com/4Cjr5sv.png",
+            "https://i.imgur.com/ipo1sf5.png",
+            "https://i.imgur.com/m5b7GYU.png",
+            "https://i.imgur.com/5xJ9DMo.png",
+            "https://i.imgur.com/vicXdbM.png",
+            "https://i.imgur.com/5kgTd5W.png",
+            "https://i.imgur.com/3H67HIS.png",
+            "https://i.imgur.com/FN6jE0b.png",
+            "https://i.imgur.com/GS48qDw.png",
+            "https://i.imgur.com/wAM2fnP.png",
+            "https://i.imgur.com/eJQzneG.jpeg",
+            "https://i.imgur.com/N2NihqX.jpeg",
+            "https://i.imgur.com/hFX5miT.jpeg",
+            "https://i.imgur.com/o9P7Qjp.jpeg",
+            "https://i.imgur.com/yM59eJ1.png",
+            "https://i.imgur.com/4Zkk498.png"
+          ],
+          "gb": {
+            "vendor_links": [
+              {
+                "vendor": "Aaron Rolph",
+                "url": "https://www.sidetracked.com/shades-of-alpine-white/",
+                "host": "www.sidetracked.com"
+              }
+            ],
+            "related_threads": [
+              {
+                "type": "IC",
+                "title": "SA Slopes",
+                "url": "https://geekhack.org/index.php?topic=127384.0",
+                "topic_id": "127384"
+              }
+            ]
+          },
+          "tags": [
+            "keycap-design",
+            "group-buy",
+            "keycaps-aesthetics"
+          ],
+          "images": [
+            "img/geekhack-127384-0.jpg",
+            "img/geekhack-127384-1.jpg",
+            "img/geekhack-127384-2.jpg",
+            "img/geekhack-127384-3.jpg",
+            "img/geekhack-127384-4.jpg",
+            "img/geekhack-127384-5.jpg"
+          ],
+          "image": "img/geekhack-127384-0.jpg"
+        },
+        {
+          "id": "geekhack-127429",
+          "title": "[IC] GMK CYL Chroma-VIII",
+          "url": "https://geekhack.org/index.php?topic=127429.0",
+          "discussion_url": "https://geekhack.org/index.php?topic=127429.0",
+          "source": "geekhack",
+          "subreddit": null,
+          "via": "Geekhack · Interest Checks",
+          "score": 4115,
+          "comments": 5,
+          "category": "breaking",
+          "takeaway": "GMK CYL Chroma VIII Hey everyone. Chroma-VIII is a keycap set inspired by the color-coded keyboards of the Intecolor 8001 and Compucolor II, among the first personal computers with 8-color graphics. The name nods to that 8-color palette. The original keyboard paired a warm tan alpha block with a handful of saturated keys flagging machine functions. This set keeps that logic. Inspiration More The design system is set. The base is not. Two directions are currently on the table regarding base kit: Tan: the faithful reading. Tan alphas and modifiers, cream function row, grey arrows. Grey: the same",
+          "topics": [
+            "group-buys-vendors",
+            "keycaps-aesthetics"
+          ],
+          "type": "IC",
+          "images_remote": [
+            "https://kbd.news/pic/2023/121/2005.jpg",
+            "https://geekhack.org/index.php?PHPSESSID=5ta71jqsgu4kl43vt8fp02skdkc85d7a&action=dlattach;topic=93529.0;attach=186400;image",
+            "https://farm3.staticflickr.com/2854/10081801666_2a823f6365_b.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-8.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-9.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-1.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-2.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-5.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-6.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-Base-2.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-Base-1.jpg",
+            "https://media.biipmk.com/gmk_chroma8/GMK_Chroma8-Render-Ext.jpg",
+            "https://i.imgur.com/6UHnGqR.png"
+          ],
+          "tags": [
+            "keycap-design",
+            "group-buy",
+            "mechanical-keyboard"
+          ],
+          "images": [
+            "img/geekhack-127429-0.jpg",
+            "img/geekhack-127429-1.jpg",
+            "img/geekhack-127429-2.jpg",
+            "img/geekhack-127429-3.jpg",
+            "img/geekhack-127429-4.jpg",
+            "img/geekhack-127429-5.jpg"
+          ],
+          "image": "img/geekhack-127429-0.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "items": [
         {
