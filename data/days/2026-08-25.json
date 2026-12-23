@@ -77,7 +77,7 @@
             "vendor": "https://mtnkbd.com/products/split60",
             "url": "https://mtnkbd.com/products/split60",
             "host": "mtnkbd.com",
-            "metadata_fetched_at": "2026-12-22T13:06:37.504222+00:00",
+            "metadata_fetched_at": "2026-12-23T13:07:48.550594+00:00",
             "price_low": 60000,
             "available": false,
             "price_high": 80000
@@ -142,19 +142,19 @@
             "vendor": "kbd0.com/item/curve0",
             "url": "https://kbd0.com/item/curve0",
             "host": "kbd0.com",
-            "metadata_fetched_at": "2026-12-22T13:06:37.504476+00:00"
+            "metadata_fetched_at": "2026-12-23T13:07:48.550701+00:00"
           },
           {
             "vendor": "their site",
             "url": "https://usevia.app/",
             "host": "usevia.app",
-            "metadata_fetched_at": "2026-12-22T13:06:37.504528+00:00"
+            "metadata_fetched_at": "2026-12-23T13:07:48.550724+00:00"
           },
           {
             "vendor": "component",
             "url": "https://www.physicsclassroom.com/class/vectors/u3l1d",
             "host": "www.physicsclassroom.com",
-            "metadata_fetched_at": "2026-12-22T13:06:37.504556+00:00"
+            "metadata_fetched_at": "2026-12-23T13:07:48.550736+00:00"
           }
         ],
         "related_threads": [
@@ -222,7 +222,7 @@
             "vendor": "Mekibo",
             "url": "https://mekibo.com/products/dcs-hangul-pbt",
             "host": "mekibo.com",
-            "metadata_fetched_at": "2026-12-22T13:06:37.655421+00:00",
+            "metadata_fetched_at": "2026-12-23T13:07:48.694680+00:00",
             "price_low": 13000,
             "price_high": 15000,
             "available": false
@@ -231,7 +231,7 @@
             "vendor": "Proto[Typist]",
             "url": "https://prototypist.net/products/group-buy-dcs-hangul-pbt",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-22T13:06:38.030404+00:00",
+            "metadata_fetched_at": "2026-12-23T13:07:49.040847+00:00",
             "price_low": 9083,
             "price_high": 10667,
             "currency": "GBP",
@@ -241,7 +241,7 @@
             "vendor": "ktechs",
             "url": "https://ktechs.store/products/dcs-hangul-pbt",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-22T13:06:38.390560+00:00",
+            "metadata_fetched_at": "2026-12-23T13:07:49.521957+00:00",
             "price_low": 19000,
             "price_high": 20700,
             "currency": "SGD",
