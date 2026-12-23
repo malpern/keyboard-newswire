@@ -123,6 +123,124 @@
             "img/geekhack-127429-5.jpg"
           ],
           "image": "img/geekhack-127429-0.jpg"
+        },
+        {
+          "id": "reddit-1yr4zq9",
+          "title": "User builds native macOS app to simulate ZSA Voyager layers",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yr4zq9/i_made_a_native_macos_app_to_simulate_my_zsa/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yr4zq9/i_made_a_native_macos_app_to_simulate_my_zsa/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "User mentions getting frustrated trying to figure out Kanata, leading them to build a custom macOS app to simulate ZSA Voyager layers.",
+          "topics": [
+            "remapping-layouts",
+            "tools-software"
+          ],
+          "tags": [
+            "macos-utilities",
+            "kanata",
+            "key-remapping",
+            "visualizer"
+          ],
+          "original_title": "I made a native macOS app to simulate my ZSA Voyager’s layers. I need your feedback",
+          "title_rewritten": true,
+          "title_rewrite_reason": "removes first-person framing and request for feedback"
+        },
+        {
+          "id": "reddit-1yrkxgt",
+          "title": "QMK Gorilla Layers: invertible layer locks",
+          "url": "https://reddit.com/r/KeyboardLayouts/comments/1yrkxgt/qmk_gorilla_layers_invertible_layer_locks/",
+          "discussion_url": "https://reddit.com/r/KeyboardLayouts/comments/1yrkxgt/qmk_gorilla_layers_invertible_layer_locks/",
+          "source": "reddit",
+          "subreddit": "KeyboardLayouts",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "New QMK community module allowing locked layers to temporarily revert to base layer when held, useful for compose characters.",
+          "topics": [
+            "firmware",
+            "remapping-layouts"
+          ],
+          "tags": [
+            "qmk",
+            "layers",
+            "custom-firmware",
+            "remap"
+          ]
+        },
+        {
+          "id": "reddit-1yrkvv5",
+          "title": "QMK Gorilla Layers: invertible layer locks",
+          "url": "https://reddit.com/r/olkb/comments/1yrkvv5/qmk_gorilla_layers_invertible_layer_locks/",
+          "discussion_url": "https://reddit.com/r/olkb/comments/1yrkvv5/qmk_gorilla_layers_invertible_layer_locks/",
+          "source": "reddit",
+          "subreddit": "olkb",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Cross-post of the QMK \"Gorilla Layers\" module for invertible layer locks.",
+          "topics": [
+            "firmware",
+            "remapping-layouts"
+          ],
+          "tags": [
+            "qmk",
+            "layers",
+            "custom-firmware"
+          ]
+        },
+        {
+          "id": "reddit-1yr3ano",
+          "title": "ZMK-powered nice!nano touchscreen adds live PC dashboard and music player to Sofle",
+          "url": "https://reddit.com/r/olkb/comments/1yr3ano/the_touchscreen_on_my_sofle_now_has_a_live_pc/",
+          "discussion_url": "https://reddit.com/r/olkb/comments/1yr3ano/the_touchscreen_on_my_sofle_now_has_a_live_pc/",
+          "source": "reddit",
+          "subreddit": "olkb",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Project update on a ZMK-powered nice!nano touchscreen companion for a Sofle, featuring a live PC dashboard and music player.",
+          "topics": [
+            "firmware",
+            "splits-ergo"
+          ],
+          "tags": [
+            "zmk",
+            "split-keyboard",
+            "open-source",
+            "diy-build"
+          ],
+          "original_title": "The touchscreen on my Sofle now has a live PC dashboard and a music player (ZMK, nice!nano, open source)",
+          "title_rewritten": true,
+          "title_rewrite_reason": "First-person framing and parenthetical noise"
+        },
+        {
+          "id": "reddit-1yr3ad7",
+          "title": "NEXUS Touchpad project adds live PC dashboard and music player via ZMK and nice!nano",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yr3ad7/the_touchscreen_on_my_sofle_now_has_a_live_pc/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yr3ad7/the_touchscreen_on_my_sofle_now_has_a_live_pc/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Detailed update on the NEXUS Touchpad project using ZMK and nice!nano for dashboard and music control.",
+          "topics": [
+            "firmware",
+            "splits-ergo"
+          ],
+          "tags": [
+            "zmk",
+            "split-keyboard",
+            "open-source",
+            "diy-build"
+          ],
+          "original_title": "The touchscreen on my Sofle now has a live PC dashboard and a music player (ZMK, nice!nano, open source)",
+          "title_rewritten": true,
+          "title_rewrite_reason": "First-person framing and vague 'my' removed; entity and specific tech stack clarified"
         }
       ]
     },

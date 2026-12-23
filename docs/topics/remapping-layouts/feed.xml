@@ -6,7 +6,40 @@
   <atom:link href="https://keyboard-newswire.com/topics/remapping-layouts/feed.xml" rel="self" type="application/rss+xml"/>
   <description>User-space key remapping (kanata, Karabiner-Elements, kmonad), layout design, alternative layouts (Colemak, Workman, Dvorak), home-row mods, layers.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:08:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:12:35 +0000</lastBuildDate>
+  <item>
+    <title>User builds native macOS app to simulate ZSA Voyager layers</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yr4zq9/i_made_a_native_macos_app_to_simulate_my_zsa/</link>
+    <guid isPermaLink="false">reddit-1yr4zq9</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>User mentions getting frustrated trying to figure out Kanata, leading them to build a custom macOS app to simulate ZSA Voyager layers. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>QMK Gorilla Layers: invertible layer locks</title>
+    <link>https://reddit.com/r/KeyboardLayouts/comments/1yrkxgt/qmk_gorilla_layers_invertible_layer_locks/</link>
+    <guid isPermaLink="false">reddit-1yrkxgt</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/KeyboardLayouts</source>
+    <description>New QMK community module allowing locked layers to temporarily revert to base layer when held, useful for compose characters. — r/KeyboardLayouts</description>
+  </item>
+  <item>
+    <title>QMK Gorilla Layers: invertible layer locks</title>
+    <link>https://reddit.com/r/olkb/comments/1yrkvv5/qmk_gorilla_layers_invertible_layer_locks/</link>
+    <guid isPermaLink="false">reddit-1yrkvv5</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Cross-post of the QMK "Gorilla Layers" module for invertible layer locks. — r/olkb</description>
+  </item>
   <item>
     <title>QMK community module adds Callum-style mods with tweaked re-tapping logic</title>
     <link>https://reddit.com/r/olkb/comments/1ypaq4x/i_made_callumstyle_mods_into_a_qmk_community/</link>

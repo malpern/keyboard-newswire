@@ -6,7 +6,62 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 13:08:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:12:35 +0000</lastBuildDate>
+  <item>
+    <title>User builds native macOS app to simulate ZSA Voyager layers</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yr4zq9/i_made_a_native_macos_app_to_simulate_my_zsa/</link>
+    <guid isPermaLink="false">reddit-1yr4zq9</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>User mentions getting frustrated trying to figure out Kanata, leading them to build a custom macOS app to simulate ZSA Voyager layers. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>QMK Gorilla Layers: invertible layer locks</title>
+    <link>https://reddit.com/r/KeyboardLayouts/comments/1yrkxgt/qmk_gorilla_layers_invertible_layer_locks/</link>
+    <guid isPermaLink="false">reddit-1yrkxgt</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/KeyboardLayouts</source>
+    <description>New QMK community module allowing locked layers to temporarily revert to base layer when held, useful for compose characters. — r/KeyboardLayouts</description>
+  </item>
+  <item>
+    <title>QMK Gorilla Layers: invertible layer locks</title>
+    <link>https://reddit.com/r/olkb/comments/1yrkvv5/qmk_gorilla_layers_invertible_layer_locks/</link>
+    <guid isPermaLink="false">reddit-1yrkvv5</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Remapping &amp; Layouts</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Cross-post of the QMK "Gorilla Layers" module for invertible layer locks. — r/olkb</description>
+  </item>
+  <item>
+    <title>ZMK-powered nice!nano touchscreen adds live PC dashboard and music player to Sofle</title>
+    <link>https://reddit.com/r/olkb/comments/1yr3ano/the_touchscreen_on_my_sofle_now_has_a_live_pc/</link>
+    <guid isPermaLink="false">reddit-1yr3ano</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Project update on a ZMK-powered nice!nano touchscreen companion for a Sofle, featuring a live PC dashboard and music player. — r/olkb</description>
+  </item>
+  <item>
+    <title>NEXUS Touchpad project adds live PC dashboard and music player via ZMK and nice!nano</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yr3ad7/the_touchscreen_on_my_sofle_now_has_a_live_pc/</link>
+    <guid isPermaLink="false">reddit-1yr3ad7</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Detailed update on the NEXUS Touchpad project using ZMK and nice!nano for dashboard and music control. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Proto Typist releases Rubrehose R2 glow-in-the-dark keycap set</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a29920ed8d47157/</link>
@@ -2099,57 +2154,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
     <description>The Stinga60 raffle has ended and a groupbuy collection is now live with kits starting at MYR 2,400 and an estimated fulfillment window of mid-Q2 to early-Q3 2027. — ✉ Gmail</description>
-  </item>
-  <item>
-    <title>Raycast 2.0 Released</title>
-    <link>https://www.raycast.com/new</link>
-    <guid isPermaLink="false">hn-49372050</guid>
-    <pubDate>Thu, 20 Aug 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>3 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Raycast 2.0 Released</title>
-    <link>https://www.raycast.com/index</link>
-    <guid isPermaLink="false">hn-49372032</guid>
-    <pubDate>Thu, 20 Aug 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>1 pts · 1 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>thecaptainsterling streaming NyxKeys Eclipse Keyboard Kit build</title>
-    <link>https://www.twitch.tv/?tt_content=twitch_favorite_up&amp;tt_email_id=e27142b0-9746-4353-a1cc-939cdd236376&amp;tt_medium=email</link>
-    <guid isPermaLink="false">email-1a010262de20eb25</guid>
-    <pubDate>Tue, 18 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Builds &amp; Hardware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Twitch</source>
-    <description>Streamer thecaptainsterling is currently live building the NyxKeys Eclipse Keyboard Kit. — ✉ Twitch</description>
-  </item>
-  <item>
-    <title>CannonKeys Blaine V2 SE Group Buy Last Call</title>
-    <link>https://malpern.github.io/keyboard-wire/email/1a00b4f291170e9d/</link>
-    <guid isPermaLink="false">email-1a00b4f291170e9d</guid>
-    <pubDate>Mon, 17 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>CannonKeys announces the final deadline for the Blaine V2 SE keyboard group buy, listing proxy stores for US, OCE, CN, EU, UK, and CA regions. — ✉ Cannonkeys</description>
-  </item>
-  <item>
-    <title>CannonKeys MW Norse keycap group buy ends tonight</title>
-    <link>https://discord.com/invite/gAy6sqp</link>
-    <guid isPermaLink="false">email-1a00215708e32c68</guid>
-    <pubDate>Sat, 15 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>MW Norse keycap group buy ends Aug 16; PBS BoB group buy ends Aug 16; Chocolate Bar deskmats pre-order ends Aug 17; Cipulot EC PCBs restocked. — ✉ Cannonkeys</description>
   </item>
 </channel>
 </rss>
