@@ -51,7 +51,8 @@
           {
             "vendor": "https://sensy.click/",
             "url": "https://sensy.click/",
-            "host": "sensy.click"
+            "host": "sensy.click",
+            "metadata_fetched_at": "2026-12-24T13:06:34.596412+00:00"
           }
         ],
         "designer": "SENSY"
