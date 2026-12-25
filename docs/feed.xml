@@ -6,7 +6,27 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 13:17:19 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 13:03:35 +0000</lastBuildDate>
+  <item>
+    <title>Satisfyingly addictive mechanical keyboard sounds</title>
+    <link>https://onekeystroke.com/keyboard-sounds</link>
+    <guid isPermaLink="false">hn-51040221</guid>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>5 pts · 1 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Show HN: Carbon Mechanical Keyboard Sound</title>
+    <link>https://onekeystroke.com/sounds/carbon</link>
+    <guid isPermaLink="false">hn-51048719</guid>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>4 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>Station Sciences opens pre-orders for Duo Fold iPhone keyboard</title>
     <link>https://www.stationsciences.com/duo-fold</link>
@@ -2132,27 +2152,6 @@
     <category>Firmware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>2 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>Show HN: Kloni – Keyboard-first mind mapping for macOS with tasks built in</title>
-    <link>https://kloni.app/</link>
-    <guid isPermaLink="false">hn-49407586</guid>
-    <pubDate>Sun, 23 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Tools &amp; Software</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>1 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>CannonKeys Satisfaction75 V2, Optical Illusion Deskmats, Retro UI, GMK Rainy Day R3</title>
-    <link>http://discord.gg/gAy6sqp</link>
-    <guid isPermaLink="false">email-1a0263a2a3ef9ffc</guid>
-    <pubDate>Sat, 22 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>CannonKeys announces Satisfaction75 V2 updates, Optical Illusion and Retro UI deskmats, GMK Rainy Day R3, and a pop-up shop event. — ✉ Cannonkeys</description>
   </item>
 </channel>
 </rss>
