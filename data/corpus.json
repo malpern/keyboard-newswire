@@ -3,6 +3,31 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "hn-51057811",
+          "title": "Open-source magnetic keyboard firmware with 8k Polling rate",
+          "url": "https://mkf.gg/",
+          "discussion_url": "https://news.ycombinator.com/item?id=51057811",
+          "source": "hn",
+          "subreddit": null,
+          "score": 4,
+          "comments": 0,
+          "category": "breaking",
+          "takeaway": "",
+          "topics": [
+            "firmware"
+          ],
+          "tags": [
+            "open-source",
+            "custom-firmware"
+          ],
+          "image": "img/hn-51057811.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {

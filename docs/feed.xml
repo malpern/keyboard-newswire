@@ -6,7 +6,17 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:07:05 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:04:05 +0000</lastBuildDate>
+  <item>
+    <title>Open-source magnetic keyboard firmware with 8k Polling rate</title>
+    <link>https://mkf.gg/</link>
+    <guid isPermaLink="false">hn-51057811</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>4 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>Satisfyingly addictive mechanical keyboard sounds</title>
     <link>https://onekeystroke.com/keyboard-sounds</link>
@@ -2141,17 +2151,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
     <description>Mode Designs is opening pre-orders for the Prologue keyboard next month. — ✉ Modedesigns</description>
-  </item>
-  <item>
-    <title>Moonlander Ergonomic Keyboard</title>
-    <link>https://www.zsa.io/moonlander</link>
-    <guid isPermaLink="false">hn-49406144</guid>
-    <pubDate>Sun, 23 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Splits &amp; Ergo</category>
-    <category>Firmware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
-    <description>2 pts · 0 comments · Hacker News</description>
   </item>
 </channel>
 </rss>
