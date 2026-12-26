@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:11:58 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:15:15 +0000</lastBuildDate>
   <item>
     <title>Open-source magnetic keyboard firmware with 8k Polling rate</title>
     <link>https://mkf.gg/</link>
@@ -81,6 +81,17 @@
     <category>Tools &amp; Software</category>
     <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
     <description>Open-source Mac application created to control RK S98 lighting and screen features, bypassing Windows-only official software. — r/MechanicalKeyboards</description>
+  </item>
+  <item>
+    <title>Proto[Typist] stocks GMK CYL Orange Alert and Evil Dolch keycaps</title>
+    <link>https://prototypist.net/_t/c/v3/AAAAJpKc4yc-rKOHvzwkQs54w_fdzrTCdkvqFDm6NmDGcTHQx0HJ5celf4HfIQcaQS3hmjAjz1JZOLJT4oxNC8BNNStFi9Spdz6BOKrjEnx_1YnF9FZXDqwDlRexRasGNhDlPFdc2JdrAiJUp8S2J3eVzRRvAAKF7kuO1_zFJtrjdVxIZmNNhDG2nDJMIITh8WmmT0pmZSC8Ia0b4ek_C2Eh38dSja1S6yBqrf9QUpoCLt0mWUnPMisi83FubrAnlvLqb_XCylY30mal-W1v4oNgpR557SYKL0aZDzQo8jJftGqz0QFXPeGquRCiUjVzQbe9eEKM_kyknL-VLdWZ2AY1ACPeEX0zRI9ZJzx3tyu2X-0eBgp0_GXe8a1xFK5gEhT6X6tM6AbFFcH-4jhrhC6dIaExgiSZ1v44nTakGK-kjBRl4XcX9la4BOhre0EZMrYEYndIio1iDIf4hJKLRECYcamEyQU_QibCc8h8</link>
+    <guid isPermaLink="false">email-1a2adbc833d0af96</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <category>Group Buys &amp; Vendors</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Prototypist</source>
+    <description>Proto[Typist] reports the arrival of GMK CYL Orange Alert and Evil Dolch keycap sets in stock, alongside new group buy opportunities. — ✉ Prototypist</description>
   </item>
   <item>
     <title>Satisfyingly addictive mechanical keyboard sounds</title>
@@ -2143,16 +2154,6 @@
     <category>Keycaps &amp; Aesthetics</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Lumekeebs</source>
     <description>LumeKeebs store updated with Morkblade MK87 HE keyboard ($249), Womier Spade Cherry profile keycaps ($42.99), and WLMOUSE Ying magnesium mouse ($139). — ✉ Lumekeebs</description>
-  </item>
-  <item>
-    <title>CannonKeys Touchstone keyboard pre-order live</title>
-    <link>https://discord.com/invite/gAy6sqp</link>
-    <guid isPermaLink="false">email-1a0456294c25d04c</guid>
-    <pubDate>Fri, 28 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>The Touchstone keyboard is now available for limited pre-order at group buy pricing until September 28th. — ✉ Cannonkeys</description>
   </item>
 </channel>
 </rss>
