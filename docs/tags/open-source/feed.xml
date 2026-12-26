@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/tags/open-source/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Open Source.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:59 +0000</lastBuildDate>
   <item>
     <title>Open-source magnetic keyboard firmware with 8k Polling rate</title>
     <link>https://mkf.gg/</link>
@@ -16,6 +16,16 @@
     <category>Firmware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>4 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Open-source Mac app created to control RK S98 lighting and screen features</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytzff3/rks_software_is_windowsonly_so_i_made_a_free_mac/</link>
+    <guid isPermaLink="false">reddit-1ytzff3</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Open-source Mac application created to control RK S98 lighting and screen features, bypassing Windows-only official software. — r/MechanicalKeyboards</description>
   </item>
   <item>
     <title>ZMK-powered nice!nano touchscreen adds live PC dashboard and music player to Sofle</title>

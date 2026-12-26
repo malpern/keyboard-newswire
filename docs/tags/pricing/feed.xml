@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/pricing/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Pricing.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:59 +0000</lastBuildDate>
+  <item>
+    <title>Shuniu - a $20 ESP32-S3 ZMK central dongle, display and touchpad</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytbroi/shuniu_a_20_esp32s3_zmk_central_dongle_display/</link>
+    <guid isPermaLink="false">reddit-1ytbroi</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>DIY project turning an ESP32-S3 into a ZMK central dongle with display and touchpad support. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Station Sciences opens pre-orders for Duo Fold iPhone keyboard</title>
     <link>https://www.stationsciences.com/duo-fold</link>

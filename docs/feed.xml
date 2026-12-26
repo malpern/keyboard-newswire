@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:58 +0000</lastBuildDate>
   <item>
     <title>Open-source magnetic keyboard firmware with 8k Polling rate</title>
     <link>https://mkf.gg/</link>
@@ -16,6 +16,71 @@
     <category>Firmware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>4 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Pre-built Explorer Keyboard Blank v2, testing new firmware setup for two-trackpad-mixed split version</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yte4pd/prebuilt_explorer_keyboard_blank_v2_testing_new/</link>
+    <guid isPermaLink="false">reddit-1yte4pd</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Developer shares progress on ZMK firmware supporting dual trackpads (TM040040 and TPS43) on a split keyboard. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Shuniu - a $20 ESP32-S3 ZMK central dongle, display and touchpad</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytbroi/shuniu_a_20_esp32s3_zmk_central_dongle_display/</link>
+    <guid isPermaLink="false">reddit-1ytbroi</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>DIY project turning an ESP32-S3 into a ZMK central dongle with display and touchpad support. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Custom ZMK split keyboard with hybrid stagger and magnetic tents</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytkkb8/sharing_a_build_that_i_designed/</link>
+    <guid isPermaLink="false">reddit-1ytkkb8</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Custom ZMK split keyboard design featuring hybrid stagger layout and magnetic removable tents. — r/MechanicalKeyboards</description>
+  </item>
+  <item>
+    <title>Hybrid split keyboard design uses ZMK and pogo pins</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/</link>
+    <guid isPermaLink="false">reddit-1ytjffu</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Hybrid split keyboard design using ZMK for wireless connectivity and pogo pins for external modules. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Three update #1 – Getting my round touchscreens running at 60 FPS with custom firmware</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytl4m1/three_update_1_getting_my_round_touchscreens/</link>
+    <guid isPermaLink="false">reddit-1ytl4m1</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Progress update on custom firmware for a split keyboard with round touchscreens and haptic feedback. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Open-source Mac app created to control RK S98 lighting and screen features</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytzff3/rks_software_is_windowsonly_so_i_made_a_free_mac/</link>
+    <guid isPermaLink="false">reddit-1ytzff3</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Open-source Mac application created to control RK S98 lighting and screen features, bypassing Windows-only official software. — r/MechanicalKeyboards</description>
   </item>
   <item>
     <title>Satisfyingly addictive mechanical keyboard sounds</title>
@@ -2088,69 +2153,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
     <description>The Touchstone keyboard is now available for limited pre-order at group buy pricing until September 28th. — ✉ Cannonkeys</description>
-  </item>
-  <item>
-    <title>ZSA adds dual navigator support for Voyager and Moonlander</title>
-    <link>https://mailchi.mp/zsa/the-ergo-95</link>
-    <guid isPermaLink="false">email-1a044ddb480eba13</guid>
-    <pubDate>Fri, 28 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Firmware</category>
-    <category>Splits &amp; Ergo</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Zsa</source>
-    <description>Firmware update allows connecting two pointing devices simultaneously to Voyager and Moonlander keyboards. — ✉ Zsa</description>
-  </item>
-  <item>
-    <title>Omnitype Firsty Thursday: GMK Dualshot</title>
-    <link>https://malpern.github.io/keyboard-wire/email/1a043b7adcfce713/</link>
-    <guid isPermaLink="false">email-1a043b7adcfce713</guid>
-    <pubDate>Fri, 28 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
-    <description>Omnitype announces the GMK Dualshot keycap set as the latest Firsty Thursday release. — ✉ Omnitype</description>
-  </item>
-  <item>
-    <title>SingaKBD STINGA-60 groupbuy sold out, fulfillment Q2-Q3 2027</title>
-    <link>https://singakbd.com/collections/stinga-groupbuy</link>
-    <guid isPermaLink="false">email-1a038d1f327074a0</guid>
-    <pubDate>Wed, 26 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
-    <description>The STINGA-60 groupbuy is sold out with estimated fulfillment between mid Q2 and early Q3 2027. — ✉ Gmail</description>
-  </item>
-  <item>
-    <title>Nobuki Inoue releases bottom stand hardware gadget on BOOTH</title>
-    <link>https://booth.pm/ja/items/8737812</link>
-    <guid isPermaLink="false">email-1a03647adab828c1</guid>
-    <pubDate>Tue, 25 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Booth</source>
-    <description>Designer Nobuki Inoue has released a new hardware gadget, specifically a bottom stand, priced from 100 yen on the BOOTH marketplace. — ✉ Booth</description>
-  </item>
-  <item>
-    <title>SingaKBD Stinga60 regional pricing and groupbuy status update</title>
-    <link>https://singakbd.com/pages/stinga-60-regional-pricing</link>
-    <guid isPermaLink="false">email-1a033aae151c7342</guid>
-    <pubDate>Tue, 25 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
-    <description>Official regional pricing for EUR, GBP, AUD, and KRW is now listed; groupbuy page shows zeroed raffle counters with no confirmation on entry status. — ✉ Gmail</description>
-  </item>
-  <item>
-    <title>Mode Designs announces Prologue pre-order next month</title>
-    <link>https://drg2mhzb9zcts.cloudfront.net/events/Prologue_Cal.ics</link>
-    <guid isPermaLink="false">email-1a02ef2680421bb9</guid>
-    <pubDate>Mon, 24 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
-    <description>Mode Designs is opening pre-orders for the Prologue keyboard next month. — ✉ Modedesigns</description>
   </item>
 </channel>
 </rss>

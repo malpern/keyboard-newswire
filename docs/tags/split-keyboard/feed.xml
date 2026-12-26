@@ -6,7 +6,51 @@
   <atom:link href="https://keyboard-newswire.com/tags/split-keyboard/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Split Keyboard.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:59 +0000</lastBuildDate>
+  <item>
+    <title>Pre-built Explorer Keyboard Blank v2, testing new firmware setup for two-trackpad-mixed split version</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yte4pd/prebuilt_explorer_keyboard_blank_v2_testing_new/</link>
+    <guid isPermaLink="false">reddit-1yte4pd</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Developer shares progress on ZMK firmware supporting dual trackpads (TM040040 and TPS43) on a split keyboard. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Custom ZMK split keyboard with hybrid stagger and magnetic tents</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytkkb8/sharing_a_build_that_i_designed/</link>
+    <guid isPermaLink="false">reddit-1ytkkb8</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Custom ZMK split keyboard design featuring hybrid stagger layout and magnetic removable tents. — r/MechanicalKeyboards</description>
+  </item>
+  <item>
+    <title>Hybrid split keyboard design uses ZMK and pogo pins</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/</link>
+    <guid isPermaLink="false">reddit-1ytjffu</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Hybrid split keyboard design using ZMK for wireless connectivity and pogo pins for external modules. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Three update #1 – Getting my round touchscreens running at 60 FPS with custom firmware</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytl4m1/three_update_1_getting_my_round_touchscreens/</link>
+    <guid isPermaLink="false">reddit-1ytl4m1</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Progress update on custom firmware for a split keyboard with round touchscreens and haptic feedback. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>ZMK-powered nice!nano touchscreen adds live PC dashboard and music player to Sofle</title>
     <link>https://reddit.com/r/olkb/comments/1yr3ano/the_touchscreen_on_my_sofle_now_has_a_live_pc/</link>

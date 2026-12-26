@@ -24,6 +24,143 @@
             "custom-firmware"
           ],
           "image": "img/hn-51057811.jpg"
+        },
+        {
+          "id": "reddit-1yte4pd",
+          "title": "Pre-built Explorer Keyboard Blank v2, testing new firmware setup for two-trackpad-mixed split version",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yte4pd/prebuilt_explorer_keyboard_blank_v2_testing_new/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yte4pd/prebuilt_explorer_keyboard_blank_v2_testing_new/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Developer shares progress on ZMK firmware supporting dual trackpads (TM040040 and TPS43) on a split keyboard.",
+          "topics": [
+            "firmware",
+            "splits-ergo"
+          ],
+          "tags": [
+            "zmk",
+            "split-keyboard",
+            "custom-firmware"
+          ]
+        },
+        {
+          "id": "reddit-1ytbroi",
+          "title": "Shuniu - a $20 ESP32-S3 ZMK central dongle, display and touchpad",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ytbroi/shuniu_a_20_esp32s3_zmk_central_dongle_display/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ytbroi/shuniu_a_20_esp32s3_zmk_central_dongle_display/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "DIY project turning an ESP32-S3 into a ZMK central dongle with display and touchpad support.",
+          "topics": [
+            "firmware",
+            "builds-hardware"
+          ],
+          "tags": [
+            "zmk",
+            "diy-build",
+            "custom-firmware",
+            "pricing"
+          ]
+        },
+        {
+          "id": "reddit-1ytkkb8",
+          "title": "Custom ZMK split keyboard with hybrid stagger and magnetic tents",
+          "url": "https://reddit.com/r/MechanicalKeyboards/comments/1ytkkb8/sharing_a_build_that_i_designed/",
+          "discussion_url": "https://reddit.com/r/MechanicalKeyboards/comments/1ytkkb8/sharing_a_build_that_i_designed/",
+          "source": "reddit",
+          "subreddit": "MechanicalKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Custom ZMK split keyboard design featuring hybrid stagger layout and magnetic removable tents.",
+          "topics": [
+            "splits-ergo",
+            "builds-hardware"
+          ],
+          "tags": [
+            "split-keyboard",
+            "diy-build",
+            "zmk",
+            "3d-modeling"
+          ],
+          "original_title": "Sharing a build that I designed",
+          "title_rewritten": true,
+          "title_rewrite_reason": "First-person framing and vague subject replaced with specific artifact details"
+        },
+        {
+          "id": "reddit-1ytjffu",
+          "title": "Hybrid split keyboard design uses ZMK and pogo pins",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Hybrid split keyboard design using ZMK for wireless connectivity and pogo pins for external modules.",
+          "topics": [
+            "splits-ergo",
+            "builds-hardware"
+          ],
+          "tags": [
+            "split-keyboard",
+            "zmk",
+            "diy-build",
+            "pcb-design"
+          ],
+          "original_title": "Designing my own keyboard",
+          "title_rewritten": true,
+          "title_rewrite_reason": "vague first-person framing replaced with factual description"
+        },
+        {
+          "id": "reddit-1ytl4m1",
+          "title": "Three update #1 – Getting my round touchscreens running at 60 FPS with custom firmware",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ytl4m1/three_update_1_getting_my_round_touchscreens/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ytl4m1/three_update_1_getting_my_round_touchscreens/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Progress update on custom firmware for a split keyboard with round touchscreens and haptic feedback.",
+          "topics": [
+            "firmware",
+            "splits-ergo"
+          ],
+          "tags": [
+            "custom-firmware",
+            "split-keyboard",
+            "diy-build"
+          ]
+        },
+        {
+          "id": "reddit-1ytzff3",
+          "title": "Open-source Mac app created to control RK S98 lighting and screen features",
+          "url": "https://reddit.com/r/MechanicalKeyboards/comments/1ytzff3/rks_software_is_windowsonly_so_i_made_a_free_mac/",
+          "discussion_url": "https://reddit.com/r/MechanicalKeyboards/comments/1ytzff3/rks_software_is_windowsonly_so_i_made_a_free_mac/",
+          "source": "reddit",
+          "subreddit": "MechanicalKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Open-source Mac application created to control RK S98 lighting and screen features, bypassing Windows-only official software.",
+          "topics": [
+            "tools-software"
+          ],
+          "tags": [
+            "open-source",
+            "macos-utilities",
+            "visualizer"
+          ],
+          "original_title": "RK's software is Windows-only, so I made a free Mac app for my S98",
+          "title_rewritten": true,
+          "title_rewrite_reason": "First-person framing and subjective motivation removed"
         }
       ]
     },

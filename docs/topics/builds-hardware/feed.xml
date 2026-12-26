@@ -6,7 +6,40 @@
   <atom:link href="https://keyboard-newswire.com/topics/builds-hardware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>DIY builds and build logs, custom PCBs, hot-swap, switches and switch development, hardware design, 3D-printed cases.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:59 +0000</lastBuildDate>
+  <item>
+    <title>Shuniu - a $20 ESP32-S3 ZMK central dongle, display and touchpad</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytbroi/shuniu_a_20_esp32s3_zmk_central_dongle_display/</link>
+    <guid isPermaLink="false">reddit-1ytbroi</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>DIY project turning an ESP32-S3 into a ZMK central dongle with display and touchpad support. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>Custom ZMK split keyboard with hybrid stagger and magnetic tents</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytkkb8/sharing_a_build_that_i_designed/</link>
+    <guid isPermaLink="false">reddit-1ytkkb8</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Custom ZMK split keyboard design featuring hybrid stagger layout and magnetic removable tents. — r/MechanicalKeyboards</description>
+  </item>
+  <item>
+    <title>Hybrid split keyboard design uses ZMK and pogo pins</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/</link>
+    <guid isPermaLink="false">reddit-1ytjffu</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Hybrid split keyboard design using ZMK for wireless connectivity and pogo pins for external modules. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Lowprokb releases Sunrise silent tactile Choc v1 switch</title>
     <link>https://lowprokb.ca/_t/c/v3/AAC1FsEP_zxqTJX0JYJ9c-Itc24KKZ20nSP0LILsZmUBi_6CxyQbVB9qDhA_tAQOJIeM9aJhKQYOWu7FVJOTOqzlKAXNxvMrPjczGVwgBBWUc6ydBbs6nScW_cGEX82_IOoHFwy3jNrYr2IFQISnuYaao0LJybDVG2_HqYbEkuUZH9UITdi45_1dIUUQg0D-UAU9mjFqpQIpFgQ2fChcJPIyqge-1gRFkD4McfDic1GGp51gCG1ubYP0jx2CxIaURmXbLF0F-z8cVN10OKaabiTwQ5RCWgmdHwTim_5FnjdVM8DMUIeg1awnriZezNhwMgHYgtm15OW6AGzQcFiOl_0bhdp-zPDIarGVu49DkxRj5FTxuMx8kb3XiyX8jizdntfyLr8U6oucC_-thTqgzjxGvN3cnuPNuOybY62GVH2hfDvpTSiT1OUpmvfpTZf3IVqlaN4lSn4rGMjvjZY4qOpsTzTUdL4r2LOXs-CaVZaQBRwRqVzCwak_A2AFglHVYcqiz-WN-bO_</link>

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/3d-modeling/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged 3D Modeling.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:59 +0000</lastBuildDate>
+  <item>
+    <title>Custom ZMK split keyboard with hybrid stagger and magnetic tents</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytkkb8/sharing_a_build_that_i_designed/</link>
+    <guid isPermaLink="false">reddit-1ytkkb8</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Custom ZMK split keyboard design featuring hybrid stagger layout and magnetic removable tents. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>Lazy Dragon 64</title>
     <link>https://kbd.news/Lazy-Dragon-64-2951.html</link>

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/pcb-design/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Pcb Design.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:07:02 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:11:59 +0000</lastBuildDate>
+  <item>
+    <title>Hybrid split keyboard design uses ZMK and pogo pins</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/</link>
+    <guid isPermaLink="false">reddit-1ytjffu</guid>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Builds &amp; Hardware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Hybrid split keyboard design using ZMK for wireless connectivity and pogo pins for external modules. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>DynaCap PCBs released and GMK Gorp preorder extended</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a2825f8eb6f8e63/</link>
