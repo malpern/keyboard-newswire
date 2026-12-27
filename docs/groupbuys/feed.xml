@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/groupbuys/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Live group buys and interest checks from Geekhack and partner vendors.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:17:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:06:32 +0000</lastBuildDate>
+  <item>
+    <title>[GB] Keynex Studio NEX40 | A Cassette-Inspired 40% Keyboard</title>
+    <link>https://geekhack.org/index.php?topic=127409.0</link>
+    <guid isPermaLink="false">geekhack-127409</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
+    <description>NEX40 Designed by Rien | Keynex Studio GB Link UniKeys - NEX40 Keyboard Kit Hey everyone! This is Rien from Keynex Studio. I'm very happy to finally share the group buy information for the NEX40 with you all. The NEX40 is a project that I've been thinking about for quite some time. From the very beginning, I wanted to experiment with different combinations of materials and colors, incorporate wireless connectivity while keeping the battery and its compartment as visually unobtrusive as possible, and bring out the cassette player theme throughout the design. It's been over a year since I finish — 6643 pts · 1 comments · Geekhack · Group Buys</description>
+  </item>
   <item>
     <title>[IC]Spline-100 Normal or Southpaw | MX or Alps or NMB</title>
     <link>https://geekhack.org/index.php?topic=127446.0</link>
@@ -2190,17 +2201,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
     <description>By Chq.works Instagram IC form ***Render*** A 65% keyboard with PC case with solid copper/brass weight as a middle piece. Hi guys, this is CHQ . I'm originally trained as an interior and furniture designer, but over the past several years, I’ve immersed myself in the world of custom mechanical keyboards. Driven by my fascination with the beauty, sound, and tactile experience of keyboards, I designed this board to reflect my personal preferences and needs. During its development, I discovered the Mechanical Keyboard Design Competition (MKDC) and decided to enter and was honored as one of the wi — 9125 pts · 9 comments · Geekhack · Interest Checks</description>
-  </item>
-  <item>
-    <title>[IC] GMK CYL Blanks</title>
-    <link>https://geekhack.org/index.php?topic=126608.0</link>
-    <guid isPermaLink="false">geekhack-126608</guid>
-    <pubDate>Tue, 26 May 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
-    <description>GMK CYL Blanks Hello guys This set is pretty straightforward: no legends, no letters, no fonts. Just colored blank keycaps. IC Form Details Material: ABS Legends: TBC, I’ll check with GMK to see if they have blank molds for all the keys, and whether singleshot is doable. Colors: CR, L9, U9, V1, N7, V4, CV, TU2, DY, MG1 Profile: R1 R1 R2 R3 R4 R4 Kits - Please keep in mind that this is an IC, kitting may be cut or added depending on the response. Renders Amano by h40 Vero by AKB Petrichor by AKB Frog TKL by GEON Socials Discord Instagram Thanks You for reading — 9964 pts · 20 comments · Geekhack · Interest Checks</description>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/group-buys-vendors/feed.xml" rel="self" type="application/rss+xml"/>
   <description>GB announcements and updates, vendor drops and sales, restock alerts, vendor news, marketplace discussion.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:17:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:06:32 +0000</lastBuildDate>
+  <item>
+    <title>[GB] Keynex Studio NEX40 | A Cassette-Inspired 40% Keyboard</title>
+    <link>https://geekhack.org/index.php?topic=127409.0</link>
+    <guid isPermaLink="false">geekhack-127409</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Group Buys</source>
+    <description>NEX40 Designed by Rien | Keynex Studio GB Link UniKeys - NEX40 Keyboard Kit Hey everyone! This is Rien from Keynex Studio. I'm very happy to finally share the group buy information for the NEX40 with you all. The NEX40 is a project that I've been thinking about for quite some time. From the very beginning, I wanted to experiment with different combinations of materials and colors, incorporate wireless connectivity while keeping the battery and its compartment as visually unobtrusive as possible, and bring out the cassette player theme throughout the design. It's been over a year since I finish — 6643 pts · 1 comments · Geekhack · Group Buys</description>
+  </item>
   <item>
     <title>Proto[Typist] stocks GMK CYL Orange Alert and Evil Dolch keycaps</title>
     <link>https://malpern.github.io/keyboard-wire/email/1a2adbc833d0af96/</link>
@@ -2175,16 +2186,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Kineticlabs</source>
     <description>Kinetic Labs announces the Max102 Chalk Edition, a pre-built 102-key mechanical keyboard with CNC aluminum, hot-swap sockets, and wireless connectivity, priced at $239.99. — ✉ Kineticlabs</description>
-  </item>
-  <item>
-    <title>CannonKeys extends Blaine V2: SE group buy by one week</title>
-    <link>https://malpern.github.io/keyboard-wire/email/19fe21c005d5d66f/</link>
-    <guid isPermaLink="false">email-19fe21c005d5d66f</guid>
-    <pubDate>Sun, 09 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>The group buy for the Blaine V2: SE keyboard has been extended for another week, with proxies listed for US, OCE, CN, EU, UK, and CA regions. — ✉ Cannonkeys</description>
   </item>
 </channel>
 </rss>
