@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/visualizer/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Visualizer.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 13:07:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 13:10:19 +0000</lastBuildDate>
+  <item>
+    <title>QMK tool syncs keyboard RGB lighting to Spotify lyrics</title>
+    <link>https://reddit.com/r/olkb/comments/1ywt84a/i_made_my_keyboard_light_up_the_lyrics_as_theyre/</link>
+    <guid isPermaLink="false">reddit-1ywt84a</guid>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Developed a QMK-based tool that syncs keyboard RGB lighting to song lyrics from Spotify and other players. — r/olkb</description>
+  </item>
   <item>
     <title>Open-source Mac app created to control RK S98 lighting and screen features</title>
     <link>https://reddit.com/r/MechanicalKeyboards/comments/1ytzff3/rks_software_is_windowsonly_so_i_made_a_free_mac/</link>

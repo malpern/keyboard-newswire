@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/splits-ergo/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Split keyboards, ergonomic boards, columnar staggered, ortholinear, thumb clusters, dactyl, corne, ergodox, lily58, sofle, etc.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 13:07:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 13:10:18 +0000</lastBuildDate>
+  <item>
+    <title>Pre-release Features of Explorer Keyboard Blank v2</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ywfrs2/prerelease_features_of_explorer_keyboard_blank_v2/</link>
+    <guid isPermaLink="false">reddit-1ywfrs2</guid>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Announces ZMK firmware support, trackpad integration, and modular hardware features for the Blank v2 keyboard. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Pre-built Explorer Keyboard Blank v2, testing new firmware setup for two-trackpad-mixed split version</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yte4pd/prebuilt_explorer_keyboard_blank_v2_testing_new/</link>

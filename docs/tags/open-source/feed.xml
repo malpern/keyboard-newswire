@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/tags/open-source/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Open Source.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 13:07:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 13:10:19 +0000</lastBuildDate>
+  <item>
+    <title>QMK tool syncs keyboard RGB lighting to Spotify lyrics</title>
+    <link>https://reddit.com/r/olkb/comments/1ywt84a/i_made_my_keyboard_light_up_the_lyrics_as_theyre/</link>
+    <guid isPermaLink="false">reddit-1ywt84a</guid>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Developed a QMK-based tool that syncs keyboard RGB lighting to song lyrics from Spotify and other players. — r/olkb</description>
+  </item>
+  <item>
+    <title>Pre-release Features of Explorer Keyboard Blank v2</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ywfrs2/prerelease_features_of_explorer_keyboard_blank_v2/</link>
+    <guid isPermaLink="false">reddit-1ywfrs2</guid>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Announces ZMK firmware support, trackpad integration, and modular hardware features for the Blank v2 keyboard. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Open-source magnetic keyboard firmware with 8k Polling rate</title>
     <link>https://mkf.gg/</link>

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "reddit-1yx8y43",
+      "title": "Wired Ajazz AK820 QMK/Vial",
+      "url": "https://reddit.com/r/olkb/comments/1yx8y43/wired_ajazz_ak820_qmkvial/",
+      "discussion_url": "https://reddit.com/r/olkb/comments/1yx8y43/wired_ajazz_ak820_qmkvial/",
+      "source": "reddit",
+      "subreddit": "olkb",
+      "score": null,
+      "comments": null,
+      "category": "breaking",
+      "takeaway": "Brings QMK/Vial support to the budget wired Ajazz AK820, including 17 modules and an AI-configurable interface.",
+      "topics": [
+        "firmware"
+      ],
+      "tags": [
+        "qmk",
+        "custom-firmware",
+        "mechanical-keyboard"
+      ]
+    },
+    {
+      "id": "reddit-1ywt84a",
+      "title": "QMK tool syncs keyboard RGB lighting to Spotify lyrics",
+      "url": "https://reddit.com/r/olkb/comments/1ywt84a/i_made_my_keyboard_light_up_the_lyrics_as_theyre/",
+      "discussion_url": "https://reddit.com/r/olkb/comments/1ywt84a/i_made_my_keyboard_light_up_the_lyrics_as_theyre/",
+      "source": "reddit",
+      "subreddit": "olkb",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Developed a QMK-based tool that syncs keyboard RGB lighting to song lyrics from Spotify and other players.",
+      "topics": [
+        "firmware",
+        "tools-software"
+      ],
+      "tags": [
+        "qmk",
+        "visualizer",
+        "open-source"
+      ],
+      "original_title": "I made my keyboard light up the lyrics as they're sung",
+      "title_rewritten": true,
+      "title_rewrite_reason": "First-person framing and vague action"
+    },
+    {
+      "id": "reddit-1ywfrs2",
+      "title": "Pre-release Features of Explorer Keyboard Blank v2",
+      "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ywfrs2/prerelease_features_of_explorer_keyboard_blank_v2/",
+      "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1ywfrs2/prerelease_features_of_explorer_keyboard_blank_v2/",
+      "source": "reddit",
+      "subreddit": "ErgoMechKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "breaking",
+      "takeaway": "Announces ZMK firmware support, trackpad integration, and modular hardware features for the Blank v2 keyboard.",
+      "topics": [
+        "firmware",
+        "splits-ergo"
+      ],
+      "tags": [
+        "zmk",
+        "split-keyboard",
+        "open-source",
+        "mechanical-keyboard"
+      ]
+    }
+  ]
+}
