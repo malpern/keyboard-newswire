@@ -120,7 +120,7 @@
             "vendor": "Saberkeebs",
             "url": "https://saberkeebs.com/products/group-buy-dcs-holy-caster",
             "host": "saberkeebs.com",
-            "metadata_fetched_at": "2026-12-29T13:07:20.015168+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.623482+00:00",
             "price_low": 2100,
             "price_high": 14600,
             "currency": "USD",
@@ -130,19 +130,19 @@
             "vendor": "Nyxkeys",
             "url": "https://www.nyxkeys.com/store/product/YYBJ51UOciSxI6Vzh1RB",
             "host": "www.nyxkeys.com",
-            "metadata_fetched_at": "2026-12-29T13:07:20.015746+00:00"
+            "metadata_fetched_at": "2026-12-30T13:06:36.623579+00:00"
           },
           {
             "vendor": "ProtoTypist",
             "url": "https://prototypist.net/collections/live-group-buys",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-29T13:07:20.015776+00:00"
+            "metadata_fetched_at": "2026-12-30T13:06:36.623605+00:00"
           },
           {
             "vendor": "CoffeeKeys",
             "url": "https://coffeekeys.eu/it-us/collections/upcoming/products/group-buy-dcs-holy-caster",
             "host": "coffeekeys.eu",
-            "metadata_fetched_at": "2026-12-29T13:07:20.164567+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.790092+00:00",
             "price_low": 1800,
             "price_high": 12700,
             "available": false
@@ -151,7 +151,7 @@
             "vendor": "Ktechs",
             "url": "https://ktechs.store/collections/keycaps/products/dcs-holy-caster?_pos=1&_fid=453871dee&_ss=c",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2026-12-29T13:07:20.290561+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.933291+00:00",
             "price_low": 1550,
             "price_high": 16000,
             "currency": "SGD",

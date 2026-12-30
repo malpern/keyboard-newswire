@@ -35,22 +35,22 @@
             "vendor": "Mekibo",
             "url": "https://mekibo.com/products/gmk-dragon-witch",
             "host": "mekibo.com",
-            "metadata_fetched_at": "2026-12-29T13:06:57.422021+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:14.009067+00:00",
             "price_low": 5700,
             "price_high": 16000,
-            "available": false
+            "available": true
           },
           {
             "vendor": "DeskHero",
             "url": "https://www.deskhero.ca/products/gmk-cyl-dragon-witch-group-buy",
             "host": "www.deskhero.ca",
-            "metadata_fetched_at": "2026-12-29T13:06:57.571013+00:00"
+            "metadata_fetched_at": "2026-12-30T13:06:14.175292+00:00"
           },
           {
             "vendor": "Fancy Customs",
             "url": "https://fancycustoms.com/products/gmk-cyl-dragon-witch",
             "host": "fancycustoms.com",
-            "metadata_fetched_at": "2026-12-29T13:06:57.781829+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:14.354927+00:00",
             "price_low": 4999000,
             "price_high": 12999000,
             "available": false
@@ -59,13 +59,13 @@
             "vendor": "Oblotzky Industries",
             "url": "https://oblotzky.industries/",
             "host": "oblotzky.industries",
-            "metadata_fetched_at": "2026-12-29T13:06:57.781869+00:00"
+            "metadata_fetched_at": "2026-12-30T13:06:14.355034+00:00"
           },
           {
             "vendor": "Prototypist",
             "url": "https://prototypist.net/collections/live-group-buys/products/group-buy-gmk-cyl-dragon-witch",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-29T13:06:57.918312+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:14.523160+00:00",
             "price_low": 4083,
             "price_high": 10583,
             "currency": "GBP",
@@ -75,13 +75,13 @@
             "vendor": "Kibou",
             "url": "https://kibou.store/products/group-buy-gmk-cyl-dragon-witch",
             "host": "kibou.store",
-            "metadata_fetched_at": "2026-12-29T13:06:58.131561+00:00"
+            "metadata_fetched_at": "2026-12-30T13:06:15.690161+00:00"
           },
           {
             "vendor": "DailyClack",
             "url": "https://dailyclack.com/products/gmk-dragon-witch",
             "host": "dailyclack.com",
-            "metadata_fetched_at": "2026-12-29T13:06:58.295079+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:15.846274+00:00",
             "price_low": 10800,
             "price_high": 26000,
             "currency": "AUD",

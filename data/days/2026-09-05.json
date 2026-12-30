@@ -111,7 +111,7 @@
             "vendor": "Swagkeys",
             "url": "https://swagkeys.com/products/group-buy-swg-hypermix",
             "host": "swagkeys.com",
-            "metadata_fetched_at": "2026-12-29T13:07:18.315455+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:34.882649+00:00",
             "price_low": 1200,
             "price_high": 6700,
             "available": true
@@ -120,7 +120,7 @@
             "vendor": "Bowlkeyboards",
             "url": "https://bowlkeyboards.com/products/gb-swg-hypermix",
             "host": "bowlkeyboards.com",
-            "metadata_fetched_at": "2026-12-29T13:07:18.536074+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:35.029270+00:00",
             "price_low": 1200,
             "price_high": 6700,
             "currency": "USD",
@@ -130,7 +130,7 @@
             "vendor": "Delta Key Co.",
             "url": "https://deltakeyco.com/products/swg-hypermix",
             "host": "deltakeyco.com",
-            "metadata_fetched_at": "2026-12-29T13:07:18.917691+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:35.176546+00:00",
             "price_low": 1600,
             "price_high": 7900,
             "available": true
@@ -139,7 +139,7 @@
             "vendor": "Yushakobo",
             "url": "https://shop.yushakobo.jp/collections/group-buy/products/18366",
             "host": "shop.yushakobo.jp",
-            "metadata_fetched_at": "2026-12-29T13:07:19.175788+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:35.455301+00:00",
             "price_low": 220000,
             "price_high": 1155000,
             "currency": "JPY",
@@ -149,7 +149,7 @@
             "vendor": "proto[Typist]",
             "url": "https://prototypist.net/products/group-buy-swg-hypermix",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-29T13:07:19.330636+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:35.902339+00:00",
             "price_low": 917,
             "price_high": 5083,
             "currency": "GBP",
@@ -159,7 +159,7 @@
             "vendor": "KeyBay",
             "url": "https://keybay.tech/products/gb-swg-hypermix",
             "host": "keybay.tech",
-            "metadata_fetched_at": "2026-12-29T13:07:19.470340+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.042097+00:00",
             "price_low": 1900,
             "price_high": 9900,
             "available": false
@@ -168,7 +168,7 @@
             "vendor": "Qwertyqop",
             "url": "https://qwertyqop.com/products/swg-hypermix-keycaps",
             "host": "qwertyqop.com",
-            "metadata_fetched_at": "2026-12-29T13:07:19.605505+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.196724+00:00",
             "price_low": 1600,
             "price_high": 8700,
             "available": true
@@ -177,7 +177,7 @@
             "vendor": "Aiglatson",
             "url": "https://aiglatsonstudio.com/products/gb-swg-hypermix",
             "host": "aiglatsonstudio.com",
-            "metadata_fetched_at": "2026-12-29T13:07:19.754813+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.347304+00:00",
             "price_low": 65000,
             "price_high": 265000,
             "available": true
@@ -312,7 +312,7 @@
             "vendor": "https://mtlab.work/",
             "url": "https://mtlab.work/",
             "host": "mtlab.work",
-            "metadata_fetched_at": "2026-12-29T13:07:19.755008+00:00"
+            "metadata_fetched_at": "2026-12-30T13:06:36.347419+00:00"
           }
         ]
       },
@@ -361,7 +361,7 @@
             "vendor": "Page Link",
             "url": "https://kbdfans.com/products/gmk-cyl-draco",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2026-12-29T13:07:19.884416+00:00",
+            "metadata_fetched_at": "2026-12-30T13:06:36.485965+00:00",
             "price_low": 2300,
             "price_high": 12900,
             "currency": "USD",
