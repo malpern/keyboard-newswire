@@ -87,52 +87,62 @@
           {
             "vendor": "HIBI METAL ARTISAN",
             "url": "https://hibi.mx/collections/collaborations/products/hibi-gmk-relegendables",
-            "host": "hibi.mx"
+            "host": "hibi.mx",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686137+00:00"
           },
           {
             "vendor": "OCE - Switchkeys",
             "url": "https://www.switchkeys.com.au",
-            "host": "www.switchkeys.com.au"
+            "host": "www.switchkeys.com.au",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686324+00:00"
           },
           {
             "vendor": "US - Space",
             "url": "https://spaceholdings.net/",
-            "host": "spaceholdings.net"
+            "host": "spaceholdings.net",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686331+00:00"
           },
           {
             "vendor": "EU - CandyKeys",
             "url": "https://candykeys.com/",
-            "host": "candykeys.com"
+            "host": "candykeys.com",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686335+00:00"
           },
           {
             "vendor": "CA - Ashkeebs",
             "url": "https://www.ashkeebs.com/",
-            "host": "www.ashkeebs.com"
+            "host": "www.ashkeebs.com",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686338+00:00"
           },
           {
             "vendor": "KR - SWAG Keys",
             "url": "https://swagkeys.com/",
-            "host": "swagkeys.com"
+            "host": "swagkeys.com",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686342+00:00"
           },
           {
             "vendor": "CN - KBDFans",
             "url": "https://kbdfans.com/",
-            "host": "kbdfans.com"
+            "host": "kbdfans.com",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686344+00:00"
           },
           {
             "vendor": "SEA - iLumkb",
             "url": "https://ilumkb.com/",
-            "host": "ilumkb.com"
+            "host": "ilumkb.com",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686347+00:00"
           },
           {
             "vendor": "PH – Zion Studios",
             "url": "https://zionstudios.ph/",
-            "host": "zionstudios.ph"
+            "host": "zionstudios.ph",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686350+00:00"
           },
           {
             "vendor": "UK - Prototypist",
             "url": "https://prototypist.net/",
-            "host": "prototypist.net"
+            "host": "prototypist.net",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686352+00:00"
           }
         ],
         "starts_at": "2026-11-16",
@@ -186,7 +196,8 @@
           {
             "vendor": "Link: https://iqunix.store/products/iqunix-hitchhiker-pbt-keycaps",
             "url": "http://Link: https://iqunix.store/products/iqunix-hitchhiker-pbt-keycaps",
-            "host": "link"
+            "host": "link",
+            "metadata_fetched_at": "2026-12-31T13:07:42.686415+00:00"
           }
         ]
       },

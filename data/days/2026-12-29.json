@@ -45,7 +45,7 @@
             "vendor": "Extras at SPKeyboards",
             "url": "https://spkeyboards.com/products/sa-history-of-violets",
             "host": "spkeyboards.com",
-            "metadata_fetched_at": "2026-12-30T13:06:08.788192+00:00",
+            "metadata_fetched_at": "2026-12-31T13:07:42.877280+00:00",
             "price_low": 1000,
             "price_high": 23500,
             "available": true
@@ -54,13 +54,13 @@
             "vendor": "Presale at CoffeeKeys (Sold out)",
             "url": "https://coffeekeys.eu/en-us/products/preorder-sa-a-history-of-violets-eng?_pos=1&_sid=9e94889d7&_ss=r",
             "host": "coffeekeys.eu",
-            "metadata_fetched_at": "2026-12-30T13:06:09.159662+00:00"
+            "metadata_fetched_at": "2026-12-31T13:07:43.182671+00:00"
           },
           {
             "vendor": "Extras at ProtoTypist",
             "url": "https://prototypist.net/products/in-stock-sa-a-history-of-violets-keycaps",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2026-12-30T13:06:09.359973+00:00",
+            "metadata_fetched_at": "2026-12-31T13:07:43.343076+00:00",
             "price_low": 1917,
             "price_high": 18917,
             "currency": "GBP",
@@ -70,7 +70,7 @@
             "vendor": "Interrobang at Saber Keebs",
             "url": "https://saberkeebs.com/products/sa-history-of-violets-interrobang",
             "host": "saberkeebs.com",
-            "metadata_fetched_at": "2026-12-30T13:06:09.550651+00:00",
+            "metadata_fetched_at": "2026-12-31T13:07:43.493482+00:00",
             "price_low": 1000,
             "currency": "USD",
             "available": false
@@ -79,7 +79,7 @@
             "vendor": "switchbox.studio",
             "url": "https://switchbox.studio",
             "host": "switchbox.studio",
-            "metadata_fetched_at": "2026-12-30T13:06:09.550746+00:00"
+            "metadata_fetched_at": "2026-12-31T13:07:43.493519+00:00"
           }
         ],
         "status": "sold-out",
