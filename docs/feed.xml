@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 13:08:34 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:14:42 +0000</lastBuildDate>
   <item>
     <title>Show HN: I built my ideal keyboard</title>
     <link>https://hackaday.io/project/208016-nianzu-keyboard</link>
@@ -27,6 +27,17 @@
     <category>Community</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>2 pts · 0 comments · Hacker News</description>
+  </item>
+  <item>
+    <title>Mode Designs releases Prologue 98% and Encore 65% keyboards</title>
+    <link>https://modedesigns.com/?utm_content=fullfw26_v2_lifestyle</link>
+    <guid isPermaLink="false">email-1a2c88ce991bbb0e</guid>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Modedesigns</source>
+    <description>Mode Designs has launched its Fall/Winter 2026 collection featuring the Prologue 98% layout and Encore 65% layout keyboards, available for pre-order with Q1 2027 shipping. — ✉ Modedesigns</description>
   </item>
   <item>
     <title>Wired Ajazz AK820 QMK/Vial</title>
@@ -2143,17 +2154,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
     <description>2 pts · 0 comments · Hacker News</description>
-  </item>
-  <item>
-    <title>CannonKeys Touchstone Full Size Keyboard and Dwarf Factory Artisans</title>
-    <link>https://discord.com/invite/gAy6sqp</link>
-    <guid isPermaLink="false">email-1a06e508a407858b</guid>
-    <pubDate>Sat, 05 Sep 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <category>Keycaps &amp; Aesthetics</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Cannonkeys</source>
-    <description>CannonKeys opens pre-orders for the Touchstone full-size keyboard with solder/hotswap options and a limited-time Dwarf Factory artisan keycap collection. — ✉ Cannonkeys</description>
   </item>
 </channel>
 </rss>
