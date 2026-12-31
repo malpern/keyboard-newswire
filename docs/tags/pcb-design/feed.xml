@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/pcb-design/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Pcb Design.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 13:10:19 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:05:27 +0000</lastBuildDate>
+  <item>
+    <title>Show HN: I built my ideal keyboard</title>
+    <link>https://hackaday.io/project/208016-nianzu-keyboard</link>
+    <guid isPermaLink="false">hn-51125780</guid>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Builds &amp; Hardware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>7 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>Hybrid split keyboard design uses ZMK and pogo pins</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytjffu/designing_my_own_keyboard/</link>

@@ -3,6 +3,53 @@
   "tagline": "daily mechanical keyboards, firmware & tools",
   "days": [
     {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "id": "hn-51125780",
+          "title": "Show HN: I built my ideal keyboard",
+          "url": "https://hackaday.io/project/208016-nianzu-keyboard",
+          "discussion_url": "https://news.ycombinator.com/item?id=51125780",
+          "source": "hn",
+          "subreddit": null,
+          "score": 7,
+          "comments": 0,
+          "category": "evergreen",
+          "takeaway": "",
+          "topics": [
+            "builds-hardware",
+            "splits-ergo"
+          ],
+          "tags": [
+            "diy-build",
+            "split-keyboard",
+            "pcb-design"
+          ],
+          "image": "img/hn-51125780.jpg"
+        },
+        {
+          "id": "hn-51118919",
+          "title": "Demystifying Mechanical Keyboards",
+          "url": "https://onekeystroke.com/blog/mechanical-keyboards",
+          "discussion_url": "https://news.ycombinator.com/item?id=51118919",
+          "source": "hn",
+          "subreddit": null,
+          "score": 2,
+          "comments": 0,
+          "category": "evergreen",
+          "takeaway": "",
+          "topics": [
+            "community"
+          ],
+          "tags": [
+            "mechanical-keyboard",
+            "diy-build"
+          ],
+          "image": "img/hn-51118919.jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "items": [
         {

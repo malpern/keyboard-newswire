@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/builds-hardware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>DIY builds and build logs, custom PCBs, hot-swap, switches and switch development, hardware design, 3D-printed cases.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 13:10:18 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:05:27 +0000</lastBuildDate>
+  <item>
+    <title>Show HN: I built my ideal keyboard</title>
+    <link>https://hackaday.io/project/208016-nianzu-keyboard</link>
+    <guid isPermaLink="false">hn-51125780</guid>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Builds &amp; Hardware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Hacker News</source>
+    <description>7 pts · 0 comments · Hacker News</description>
+  </item>
   <item>
     <title>Shuniu - a $20 ESP32-S3 ZMK central dongle, display and touchpad</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ytbroi/shuniu_a_20_esp32s3_zmk_central_dongle_display/</link>
