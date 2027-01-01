@@ -6,7 +6,28 @@
   <atom:link href="https://keyboard-newswire.com/topics/firmware/feed.xml" rel="self" type="application/rss+xml"/>
   <description>On-board keyboard firmware: QMK, ZMK, KMK, custom firmware development, matrix scanning, encoders, RGB, BLE, controllers.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 13:07:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:09:45 +0000</lastBuildDate>
+  <item>
+    <title>Lofree Flow84 now runs QMK + Vial, including Bluetooth support (Beta)</title>
+    <link>https://reddit.com/r/olkb/comments/1yy6qzm/lofree_flow84_now_runs_qmk_vial_including/</link>
+    <guid isPermaLink="false">reddit-1yy6qzm</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
+    <description>Announcement that the Lofree Flow84 now supports QMK and Vial with Bluetooth capabilities in beta. — r/olkb</description>
+  </item>
+  <item>
+    <title>Wk42-v2 - early wip</title>
+    <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yy41pf/wk42v2_early_wip/</link>
+    <guid isPermaLink="false">reddit-1yy41pf</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Splits &amp; Ergo</category>
+    <category>Firmware</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
+    <description>Technical WIP post detailing a split keyboard build using ESP32-S3 and nRF52840 SuperMinis running RMK with Vial support. — r/ErgoMechKeyboards</description>
+  </item>
   <item>
     <title>Wired Ajazz AK820 QMK/Vial</title>
     <link>https://reddit.com/r/olkb/comments/1yx8y43/wired_ajazz_ak820_qmkvial/</link>

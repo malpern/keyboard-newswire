@@ -53,6 +53,47 @@
             "img/geekhack-127479-5.jpg"
           ],
           "image": "img/geekhack-127479-0.jpg"
+        },
+        {
+          "id": "reddit-1yy6qzm",
+          "title": "Lofree Flow84 now runs QMK + Vial, including Bluetooth support (Beta)",
+          "url": "https://reddit.com/r/olkb/comments/1yy6qzm/lofree_flow84_now_runs_qmk_vial_including/",
+          "discussion_url": "https://reddit.com/r/olkb/comments/1yy6qzm/lofree_flow84_now_runs_qmk_vial_including/",
+          "source": "reddit",
+          "subreddit": "olkb",
+          "score": null,
+          "comments": null,
+          "category": "breaking",
+          "takeaway": "Announcement that the Lofree Flow84 now supports QMK and Vial with Bluetooth capabilities in beta.",
+          "topics": [
+            "firmware"
+          ],
+          "tags": [
+            "qmk",
+            "custom-firmware",
+            "open-source"
+          ]
+        },
+        {
+          "id": "reddit-1yy41pf",
+          "title": "Wk42-v2 - early wip",
+          "url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yy41pf/wk42v2_early_wip/",
+          "discussion_url": "https://reddit.com/r/ErgoMechKeyboards/comments/1yy41pf/wk42v2_early_wip/",
+          "source": "reddit",
+          "subreddit": "ErgoMechKeyboards",
+          "score": null,
+          "comments": null,
+          "category": "evergreen",
+          "takeaway": "Technical WIP post detailing a split keyboard build using ESP32-S3 and nRF52840 SuperMinis running RMK with Vial support.",
+          "topics": [
+            "splits-ergo",
+            "firmware"
+          ],
+          "tags": [
+            "split-keyboard",
+            "diy-build",
+            "custom-firmware"
+          ]
         }
       ]
     },
