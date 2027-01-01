@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/group-buys-vendors/feed.xml" rel="self" type="application/rss+xml"/>
   <description>GB announcements and updates, vendor drops and sales, restock alerts, vendor news, marketplace discussion.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 13:16:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:06:25 +0000</lastBuildDate>
+  <item>
+    <title>GMK CYL Jetset</title>
+    <link>https://geekhack.org/index.php?topic=127479.0</link>
+    <guid isPermaLink="false">geekhack-127479</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <category>breaking</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
+    <description>GMK CYL Jetset Hi all, I'd like to unveil a set that has been stewing in my head for quite some time. Inspired by the golden age of air travel and a certain defunct airline, this is GMK CYL Jetset. Please do me a favor and fill out the IC Form if interested. Colors Kits Three-color novelties will be executed in a combination of doubleshot and UV printing. Renders Signature If you'd like to support this project, you can use the signature banner below: Code: [Select] [url=https://geekhack.org/index.php?topic=127479.0][img]https://i.imgur.com/QObu0Ib.png[/img][/url] — 1908 pts · 5 comments · Geekhack · Interest Checks</description>
+  </item>
   <item>
     <title>[GB] GMK Relegendables+</title>
     <link>https://geekhack.org/index.php?topic=115312.0</link>
@@ -2175,16 +2186,6 @@
     <category>Builds &amp; Hardware</category>
     <source url="https://keyboard-newswire.com/feed.xml">Geekhack · Interest Checks</source>
     <description>篆Seal Designed by XINGZHI x QIN / Co-produced by VERTEX Hello world, I’m Xingzhi, a fresh rookie in keyboard design from China. This full size newbee is brought to you by me and my friend Qin. It’s produced by the Vertex team of ‘Angle’ you might be familiar with. Qin and I are both fanatic collectors of vintage keyboards, such as IBM, Cherry. In the classic world, full size type is always the main stream. Cherry G80-3108 with a key on top right, was such an iconic design, followed by Apple and WYSE with products sharing the same idea. That’s where my debut show came from. Furthermore, what of — 47939 pts · 44 comments · Geekhack · Interest Checks</description>
-  </item>
-  <item>
-    <title>Omnitype releases PBTfans Thermal</title>
-    <link>https://omnitype.com/products/pbtfans-thermal</link>
-    <guid isPermaLink="false">email-19ffdf9e6854e8b9</guid>
-    <pubDate>Fri, 14 Aug 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Omnitype</source>
-    <description>Omnitype has released a new product called PBTfans Thermal, available on their website. — ✉ Omnitype</description>
   </item>
 </channel>
 </rss>
