@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 13:09:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:19:13 +0000</lastBuildDate>
   <item>
     <title>Lofree Flow84 now runs QMK + Vial, including Bluetooth support (Beta)</title>
     <link>https://reddit.com/r/olkb/comments/1yy6qzm/lofree_flow84_now_runs_qmk_vial_including/</link>
@@ -27,6 +27,17 @@
     <category>Firmware</category>
     <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
     <description>Technical WIP post detailing a split keyboard build using ESP32-S3 and nRF52840 SuperMinis running RMK with Vial support. — r/ErgoMechKeyboards</description>
+  </item>
+  <item>
+    <title>ZSA adds transparent layout overlay to Keymapp</title>
+    <link>https://mailchi.mp/zsa/the-ergo-99?e=7862a946ac</link>
+    <guid isPermaLink="false">email-1a2ce0e1f0fbe0eb</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Zsa</source>
+    <description>ZSA's Keymapp software now supports a transparent live view of keyboard layouts on macOS and Windows, alongside new Auto Shift and Scroll Mode indicators. — ✉ Zsa</description>
   </item>
   <item>
     <title>Show HN: I built my ideal keyboard</title>
@@ -2143,16 +2154,6 @@
     <category>Group Buys &amp; Vendors</category>
     <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
     <description>Oblotzky's regional listing is sold out with shipment by April 30, 2027; SingaKBD estimates mid Q2 to early Q3 2027. — ✉ Gmail</description>
-  </item>
-  <item>
-    <title>Xteink discontinues X4, replaces with X4 Classic</title>
-    <link>https://www.readme.club/guide/xteink-x4-classic-vs-original-x4</link>
-    <guid isPermaLink="false">email-1a08053a9d390aa3</guid>
-    <pubDate>Tue, 08 Sep 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Hey</source>
-    <description>Xteink replaced the X4 with the X4 Classic, switching from USB-C to magnetic pogo-pin charging and reducing thickness/weight. — ✉ Hey</description>
   </item>
 </channel>
 </rss>

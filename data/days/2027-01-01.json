@@ -90,6 +90,30 @@
         "diy-build",
         "custom-firmware"
       ]
+    },
+    {
+      "id": "email-1a2ce0e1f0fbe0eb",
+      "title": "ZSA adds transparent layout overlay to Keymapp",
+      "url": "https://mailchi.mp/zsa/the-ergo-99?e=7862a946ac",
+      "discussion_url": "https://mailchi.mp/zsa/the-ergo-99?e=7862a946ac",
+      "source": "email",
+      "subreddit": null,
+      "via": "Zsa",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "ZSA's Keymapp software now supports a transparent live view of keyboard layouts on macOS and Windows, alongside new Auto Shift and Scroll Mode indicators.",
+      "sender": "Erez Zukerman - ZSA <contact@zsa.io>",
+      "topics": [
+        "remapping-layouts",
+        "tools-software"
+      ],
+      "tags": [
+        "key-remapping",
+        "visualizer",
+        "macos-utilities",
+        "windows-utilities"
+      ]
     }
   ]
 }

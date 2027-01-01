@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/windows-utilities/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Windows Utilities.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 13:09:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:19:13 +0000</lastBuildDate>
+  <item>
+    <title>ZSA adds transparent layout overlay to Keymapp</title>
+    <link>https://mailchi.mp/zsa/the-ergo-99?e=7862a946ac</link>
+    <guid isPermaLink="false">email-1a2ce0e1f0fbe0eb</guid>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Zsa</source>
+    <description>ZSA's Keymapp software now supports a transparent live view of keyboard layouts on macOS and Windows, alongside new Auto Shift and Scroll Mode indicators. — ✉ Zsa</description>
+  </item>
   <item>
     <title>vialink: edit your RMK / Vial keyboard over Bluetooth with the Vial app (open source, Linux / macOS / Windows)</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1ylrohs/vialink_edit_your_rmk_vial_keyboard_over/</link>
