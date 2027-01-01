@@ -6,10 +6,10 @@
   <atom:link href="https://keyboard-newswire.com/topics/remapping-layouts/feed.xml" rel="self" type="application/rss+xml"/>
   <description>User-space key remapping (kanata, Karabiner-Elements, kmonad), layout design, alternative layouts (Colemak, Workman, Dvorak), home-row mods, layers.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 01 Jan 2027 13:19:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:20:45 +0000</lastBuildDate>
   <item>
     <title>ZSA adds transparent layout overlay to Keymapp</title>
-    <link>https://mailchi.mp/zsa/the-ergo-99?e=7862a946ac</link>
+    <link>https://mailchi.mp/zsa/the-ergo-99</link>
     <guid isPermaLink="false">email-1a2ce0e1f0fbe0eb</guid>
     <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
     <category>evergreen</category>
