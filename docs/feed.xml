@@ -6,7 +6,29 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 13:07:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:09:49 +0000</lastBuildDate>
+  <item>
+    <title>DvorakZ: Easy and powerful keyboard customizer. Not only Dvorak.</title>
+    <link>https://reddit.com/r/KeyboardLayouts/comments/1yyu7f3/dvorakz_easy_and_powerful_keyboard_customizer_not/</link>
+    <guid isPermaLink="false">reddit-1yyu7f3</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/KeyboardLayouts</source>
+    <description>New tool "DvorakZ" offers an intuitive configuration interface for Windows, explicitly positioning itself as a simpler alternative to complex Kanata and KMonad config files. — r/KeyboardLayouts</description>
+  </item>
+  <item>
+    <title>Dynamically computed Pong animation across Glove80 halves (random-seeded)</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1yyzp09/dynamically_computed_pong_animation_across/</link>
+    <guid isPermaLink="false">reddit-1yyzp09</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Technical showcase of a ZMK patch that renders a random-seeded Pong animation across wireless Glove80 halves using only ~300B of RAM. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>Lofree Flow84 now runs QMK + Vial, including Bluetooth support (Beta)</title>
     <link>https://reddit.com/r/olkb/comments/1yy6qzm/lofree_flow84_now_runs_qmk_vial_including/</link>
@@ -2134,26 +2156,6 @@
     <category>Firmware</category>
     <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
     <description>Technical troubleshooting of QMK CLI compatibility with NixOS flake inputs and repository management constraints. — r/olkb</description>
-  </item>
-  <item>
-    <title>Anti-ghosting Japanese duplex matrix</title>
-    <link>https://kbd.news/Anti-ghosting-Japanese-duplex-matrix-2906.html</link>
-    <guid isPermaLink="false">kbdnews-2906</guid>
-    <pubDate>Fri, 11 Sep 2026 12:00:00 +0000</pubDate>
-    <category>breaking</category>
-    <category>Firmware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">KBD.news</source>
-    <description>Alex Miller introduces a new method to prevent ghosting of keyboards using the Japanese duplex matrix. — KBD.news</description>
-  </item>
-  <item>
-    <title>Singa Stinga60 Group Buy Closed, Shipment Expected April 2027</title>
-    <link>https://oblotzky.industries/products/singa-stinga60</link>
-    <guid isPermaLink="false">email-1a080eaab57c6901</guid>
-    <pubDate>Wed, 09 Sep 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Group Buys &amp; Vendors</category>
-    <source url="https://keyboard-newswire.com/feed.xml">✉ Gmail</source>
-    <description>Oblotzky's regional listing is sold out with shipment by April 30, 2027; SingaKBD estimates mid Q2 to early Q3 2027. — ✉ Gmail</description>
   </item>
 </channel>
 </rss>

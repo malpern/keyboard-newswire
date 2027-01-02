@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/tags/key-remapping/feed.xml" rel="self" type="application/rss+xml"/>
   <description>All keyboard wire entries tagged Key Remapping.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 13:07:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:09:49 +0000</lastBuildDate>
+  <item>
+    <title>DvorakZ: Easy and powerful keyboard customizer. Not only Dvorak.</title>
+    <link>https://reddit.com/r/KeyboardLayouts/comments/1yyu7f3/dvorakz_easy_and_powerful_keyboard_customizer_not/</link>
+    <guid isPermaLink="false">reddit-1yyu7f3</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Remapping &amp; Layouts</category>
+    <category>Tools &amp; Software</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/KeyboardLayouts</source>
+    <description>New tool "DvorakZ" offers an intuitive configuration interface for Windows, explicitly positioning itself as a simpler alternative to complex Kanata and KMonad config files. — r/KeyboardLayouts</description>
+  </item>
   <item>
     <title>ZSA adds transparent layout overlay to Keymapp</title>
     <link>https://mailchi.mp/zsa/the-ergo-99</link>

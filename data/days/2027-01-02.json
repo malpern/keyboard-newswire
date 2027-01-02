@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "reddit-1yyu7f3",
+      "title": "DvorakZ: Easy and powerful keyboard customizer. Not only Dvorak.",
+      "url": "https://reddit.com/r/KeyboardLayouts/comments/1yyu7f3/dvorakz_easy_and_powerful_keyboard_customizer_not/",
+      "discussion_url": "https://reddit.com/r/KeyboardLayouts/comments/1yyu7f3/dvorakz_easy_and_powerful_keyboard_customizer_not/",
+      "source": "reddit",
+      "subreddit": "KeyboardLayouts",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "New tool \"DvorakZ\" offers an intuitive configuration interface for Windows, explicitly positioning itself as a simpler alternative to complex Kanata and KMonad config files.",
+      "topics": [
+        "remapping-layouts",
+        "tools-software"
+      ],
+      "tags": [
+        "windows-utilities",
+        "key-remapping",
+        "shortcut-manager"
+      ]
+    },
+    {
+      "id": "reddit-1yyzp09",
+      "title": "Dynamically computed Pong animation across Glove80 halves (random-seeded)",
+      "url": "https://reddit.com/r/MechanicalKeyboards/comments/1yyzp09/dynamically_computed_pong_animation_across/",
+      "discussion_url": "https://reddit.com/r/MechanicalKeyboards/comments/1yyzp09/dynamically_computed_pong_animation_across/",
+      "source": "reddit",
+      "subreddit": "MechanicalKeyboards",
+      "score": null,
+      "comments": null,
+      "category": "evergreen",
+      "takeaway": "Technical showcase of a ZMK patch that renders a random-seeded Pong animation across wireless Glove80 halves using only ~300B of RAM.",
+      "topics": [
+        "firmware",
+        "splits-ergo"
+      ],
+      "tags": [
+        "zmk",
+        "split-keyboard",
+        "custom-firmware",
+        "visualizer"
+      ]
+    }
+  ]
+}

@@ -6,7 +6,18 @@
   <atom:link href="https://keyboard-newswire.com/topics/splits-ergo/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Split keyboards, ergonomic boards, columnar staggered, ortholinear, thumb clusters, dactyl, corne, ergodox, lily58, sofle, etc.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 13:07:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:09:49 +0000</lastBuildDate>
+  <item>
+    <title>Dynamically computed Pong animation across Glove80 halves (random-seeded)</title>
+    <link>https://reddit.com/r/MechanicalKeyboards/comments/1yyzp09/dynamically_computed_pong_animation_across/</link>
+    <guid isPermaLink="false">reddit-1yyzp09</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Firmware</category>
+    <category>Splits &amp; Ergo</category>
+    <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
+    <description>Technical showcase of a ZMK patch that renders a random-seeded Pong animation across wireless Glove80 halves using only ~300B of RAM. — r/MechanicalKeyboards</description>
+  </item>
   <item>
     <title>Wk42-v2 - early wip</title>
     <link>https://reddit.com/r/ErgoMechKeyboards/comments/1yy41pf/wk42v2_early_wip/</link>
