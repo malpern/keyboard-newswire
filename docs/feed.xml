@@ -6,7 +6,7 @@
   <atom:link href="https://keyboard-newswire.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>daily mechanical keyboards, firmware &amp; tools</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 13:09:49 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:14:57 +0000</lastBuildDate>
   <item>
     <title>DvorakZ: Easy and powerful keyboard customizer. Not only Dvorak.</title>
     <link>https://reddit.com/r/KeyboardLayouts/comments/1yyu7f3/dvorakz_easy_and_powerful_keyboard_customizer_not/</link>
@@ -28,6 +28,17 @@
     <category>Splits &amp; Ergo</category>
     <source url="https://keyboard-newswire.com/feed.xml">r/MechanicalKeyboards</source>
     <description>Technical showcase of a ZMK patch that renders a random-seeded Pong animation across wireless Glove80 halves using only ~300B of RAM. — r/MechanicalKeyboards</description>
+  </item>
+  <item>
+    <title>Proto Typist: Agar Micro kit and GMK Noire restock</title>
+    <link>https://prototypist.net/_t/c/v3/AACWsvpCMnwyU8VxiwTp3rwgO6mm3W9F5R9muO_Iyg2Ex1LyL3qCio65gNnLGqWysL3z7LUIqbZsUEorUYiwkloemcl5XZ7XvMHf03JshEpsPJUL0nKcG6VVHbARgSOhuG0aG25Qyvvm8eQ7J59r_EZF9d83zZAVpecythIlvSR4PigM5voubbXblC1IVhJqw7A6cUMsKT7ZhG9HpOYT8-ZOPHMjZi5UO6AQbbDyDNjIOdT2wt_ldRcWlmHk6n1MXdwZvwzLTLCAx87e1lTKFhlMP0vcuc2ioZ9UtX8nzPSKAko8JEYy9-8O4MqcIMs_h86WKoT37jnWHnNnTKxrJ3qhV9L8IV_wcpH30sOn5eAwNqfaAqyOtjn7DcrL0fe5mONalI6AFf6fNURBR6uAUPkhFzgYnjD6F7Vzj_6VuzTHM-_SBfcrUmyc_TU15LWYS4wMBir-ABaf4WjUf9cZlXN4KauPi3E1z5UtTfgx</link>
+    <guid isPermaLink="false">email-1a2d1c53c5c08494</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+    <category>evergreen</category>
+    <category>Group Buys &amp; Vendors</category>
+    <category>Keycaps &amp; Aesthetics</category>
+    <source url="https://keyboard-newswire.com/feed.xml">✉ Prototypist</source>
+    <description>Proto Typist announces the arrival of the KBDfans Agar Micro 40% wireless keyboard kit and the return of GMK Noire keycaps, alongside five upcoming group buy deadlines. — ✉ Prototypist</description>
   </item>
   <item>
     <title>Lofree Flow84 now runs QMK + Vial, including Bluetooth support (Beta)</title>
@@ -2145,17 +2156,6 @@
     <category>Remapping &amp; Layouts</category>
     <source url="https://keyboard-newswire.com/feed.xml">r/ErgoMechKeyboards</source>
     <description>Detailed technical discussion on implementing VIM mode layers in ZMK, addressing state drift and host synchronization issues. — r/ErgoMechKeyboards</description>
-  </item>
-  <item>
-    <title>Setting up qmk CLI on nix</title>
-    <link>https://reddit.com/r/olkb/comments/1weiyrr/setting_up_qmk_cli_on_nix/</link>
-    <guid isPermaLink="false">reddit-1weiyrr</guid>
-    <pubDate>Sat, 12 Sep 2026 12:00:00 +0000</pubDate>
-    <category>evergreen</category>
-    <category>Tools &amp; Software</category>
-    <category>Firmware</category>
-    <source url="https://keyboard-newswire.com/feed.xml">r/olkb</source>
-    <description>Technical troubleshooting of QMK CLI compatibility with NixOS flake inputs and repository management constraints. — r/olkb</description>
   </item>
 </channel>
 </rss>
