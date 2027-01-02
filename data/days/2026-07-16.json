@@ -131,31 +131,31 @@
             "vendor": "Deskhero",
             "url": "https://www.deskhero.ca/",
             "host": "www.deskhero.ca",
-            "metadata_fetched_at": "2027-01-01T13:07:17.177753+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:48.742944+00:00"
           },
           {
             "vendor": "KEYGEM",
             "url": "https://keygem.com/",
             "host": "keygem.com",
-            "metadata_fetched_at": "2027-01-01T13:07:17.177764+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:48.742955+00:00"
           },
           {
             "vendor": "Switchkeys",
             "url": "https://www.switchkeys.com.au/",
             "host": "www.switchkeys.com.au",
-            "metadata_fetched_at": "2027-01-01T13:07:17.177773+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:48.742964+00:00"
           },
           {
             "vendor": "KBDFANS",
             "url": "https://kbdfans.com/",
             "host": "kbdfans.com",
-            "metadata_fetched_at": "2027-01-01T13:07:17.177781+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:48.742972+00:00"
           },
           {
             "vendor": "mecha.store",
             "url": "https://mecha.store/",
             "host": "mecha.store",
-            "metadata_fetched_at": "2027-01-01T13:07:17.177788+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:48.742979+00:00"
           }
         ]
       },
@@ -203,7 +203,7 @@
             "vendor": "https://unikeyboards.com/",
             "url": "https://unikeyboards.com/",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2027-01-01T13:07:17.177798+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:48.742989+00:00"
           }
         ],
         "designer": "the"

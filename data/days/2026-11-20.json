@@ -93,13 +93,13 @@
             "vendor": "https://caps-unlocked.com/gmk-doom/",
             "url": "https://caps-unlocked.com/gmk-doom/",
             "host": "caps-unlocked.com",
-            "metadata_fetched_at": "2027-01-01T13:06:45.375067+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:16.705463+00:00"
           },
           {
             "vendor": "https://cartel.ltd/gmk-doom/",
             "url": "https://cartel.ltd/gmk-doom/",
             "host": "cartel.ltd",
-            "metadata_fetched_at": "2027-01-01T13:06:45.375089+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:16.705473+00:00"
           }
         ]
       },
@@ -155,7 +155,7 @@
             "vendor": "BowlKeyboards",
             "url": "https://bowlkeyboards.com/products/gb-swg-nightshift",
             "host": "bowlkeyboards.com",
-            "metadata_fetched_at": "2027-01-01T13:06:45.553010+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:17.049224+00:00",
             "price_low": 1900,
             "price_high": 6700,
             "currency": "USD",
@@ -165,7 +165,7 @@
             "vendor": "Deltakeyco",
             "url": "https://deltakeyco.com/products/swg-nightshift",
             "host": "deltakeyco.com",
-            "metadata_fetched_at": "2027-01-01T13:06:45.770099+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:17.251387+00:00",
             "price_low": 1790,
             "price_high": 8500,
             "available": true
@@ -174,7 +174,7 @@
             "vendor": "Proto[Typist]",
             "url": "https://prototypist.net/products/group-buy-swg-nightshift",
             "host": "prototypist.net",
-            "metadata_fetched_at": "2027-01-01T13:06:45.907906+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:17.380193+00:00",
             "price_low": 1167,
             "price_high": 5167,
             "currency": "GBP",
@@ -184,7 +184,7 @@
             "vendor": "Unikeys",
             "url": "https://unikeyboards.com/products/swg-nightshift-abs-doubleshot-keycap-set",
             "host": "unikeyboards.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.053613+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:17.516590+00:00",
             "price_low": 1500,
             "price_high": 6700,
             "available": false
@@ -193,7 +193,7 @@
             "vendor": "KTechs",
             "url": "https://ktechs.store/products/swg-nightshift",
             "host": "ktechs.store",
-            "metadata_fetched_at": "2027-01-01T13:06:46.198813+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:17.675807+00:00",
             "price_low": 1950,
             "price_high": 8500,
             "currency": "SGD",
@@ -203,7 +203,7 @@
             "vendor": "Aiglatson",
             "url": "https://aiglatsonstudio.com/products/swg-nightshift/",
             "host": "aiglatsonstudio.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.378516+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:17.849267+00:00",
             "price_low": 60000,
             "price_high": 255000,
             "available": true
@@ -212,25 +212,25 @@
             "vendor": "MOKB",
             "url": "https://mokbstore.com/swg-nightshift-keycap-set",
             "host": "mokbstore.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.378618+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:17.849361+00:00"
           },
           {
             "vendor": "Swagkeys",
             "url": "https://swagkeys.com/products/group-buy-swg-nightshift/",
             "host": "swagkeys.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.528377+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.015636+00:00"
           },
           {
             "vendor": "KR",
             "url": "https://www.swagkey.kr/235/?idx=1963",
             "host": "www.swagkey.kr",
-            "metadata_fetched_at": "2027-01-01T13:06:46.528498+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.015745+00:00"
           },
           {
             "vendor": "Project page",
             "url": "https://bord.design/swgnightshift",
             "host": "bord.design",
-            "metadata_fetched_at": "2027-01-01T13:06:46.528533+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.015757+00:00"
           }
         ],
         "starts_at": "2026-10-30",

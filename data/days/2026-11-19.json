@@ -45,13 +45,13 @@
             "vendor": "GMK",
             "url": "https://www.gmk.net/shop/en/gmk-cyl-neon-vice-keycaps-pre-order/fptk2573",
             "host": "www.gmk.net",
-            "metadata_fetched_at": "2027-01-01T13:06:46.528565+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.015778+00:00"
           },
           {
             "vendor": "NovelKeys",
             "url": "https://novelkeys.com/products/gmk-cyl-neon-vice-keycaps",
             "host": "novelkeys.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.662057+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:18.186978+00:00",
             "price_low": 4500,
             "price_high": 16900,
             "currency": "USD",
@@ -61,7 +61,7 @@
             "vendor": "Omnitype",
             "url": "https://omnitype.com/products/gmk-neon-vice-cyl",
             "host": "omnitype.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.808047+00:00",
+            "metadata_fetched_at": "2027-01-02T13:06:18.335070+00:00",
             "price_low": 4500,
             "price_high": 16900,
             "available": true
@@ -70,19 +70,19 @@
             "vendor": "Geonworks",
             "url": "https://geonworks.kr/surl/P/764",
             "host": "geonworks.kr",
-            "metadata_fetched_at": "2027-01-01T13:06:46.808085+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.335162+00:00"
           },
           {
             "vendor": "zFrontier",
             "url": "https://www.zfrontier.com/app/mch/lV6bO56DPkyK",
             "host": "www.zfrontier.com",
-            "metadata_fetched_at": "2027-01-01T13:06:46.808095+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.335185+00:00"
           },
           {
             "vendor": "https://www.gmk.net/shop/en/black-weeks",
             "url": "https://www.gmk.net/shop/en/black-weeks",
             "host": "www.gmk.net",
-            "metadata_fetched_at": "2027-01-01T13:06:46.808102+00:00"
+            "metadata_fetched_at": "2027-01-02T13:06:18.335200+00:00"
           }
         ],
         "vendor_regions": [
